@@ -31,7 +31,7 @@ This project is to create Yi-Tsun's Portfolio Web Page through React.js, providi
 
 ## Installation
 
-Create a react app under the same path (folder)
+Create a react app under the same path (folder) *This is for a new React.js project, needing the base structure, scripts, and configuration and initializeing a new React app with a package.json, pre-configured tools, and a basic folder structure.
 ```
 npx create-react app .
 ```
