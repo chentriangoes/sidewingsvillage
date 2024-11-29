@@ -50,15 +50,28 @@ npm start
 
 * [Create-React-APP](https://create-react-app.dev/docs/deployment/#github-pages)
 
-Scripts added for React Project to be deployed at github page
+Install gh-pages
 ```
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d build",
+npm install gh-pages --save-dev
+```
+
+Scripts added for React Project to be deployed at github page
+
+```
+"scripts": {
+  "predeploy": "npm run build",
+  "deploy": "gh-pages -d build"
+}
 ```
 
 Also add the following
 ```
 "homepage": ""homepage": "https://myusername.github.io/my-app"",
+```
+
+Run depoly command
+```
+npm run deploy
 ```
 
 ## ⛓ Links
