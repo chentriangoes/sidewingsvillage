@@ -1,77 +1,114 @@
-import React from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
+import './Project.css';
+
+// Import images
 import Lanyu01 from '../images/Lanyu01.jpg';
 import Lanyu02 from '../images/Lanyu02.jpeg';
 import knight01 from '../images/knight_01.jpg';
 import knight02 from '../images/knight_02.jpg';
 import knight03 from '../images/knight_03.jpg';
-import knight04 from '../images/knight_03.jpg';
+import knight04 from '../images/knight_04.jpg';
 
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faGithub } from '@fortawesome/free-brands-svg-icons';
-
-import './Project.css'
-
-
+// Project Component
 export default function Project() {
-  return (
-    <div>
-      <section className="works">
-          <section className="apps">
-            <section className="top">
-                 <img src={Lanyu01} alt="This was taken at Orchid Island of Taiwan with Yi-Tsun listening to an 
-                   indigenous elderly of Dao's account about the underground house." width="100%" />
-                   <h3 className="group_a"><a rel="noreferrer" href="https://project-2-dw.herokuapp.com/" target="_blank">
-                   Junglr.
-                   </a><br/><span>Codes <FontAwesomeIcon className="socialicon" icon={faGithub} size="1x" onClick={() => window.open("https://github.com/chentriangoes/junglr./")}/></span></h3>
-            </section>
+    // Memoize the projects array
+    const projects = useMemo(() => [
+      {
+        id: 1,
+        title: 'Junglr',
+        image: Lanyu01,
+        link: 'https://project-2-dw.herokuapp.com/',
+        code: 'https://github.com/chentriangoes/junglr.',
+      },
+      {
+        id: 2,
+        title: 'Day Planner',
+        image: knight01,
+        link: 'https://chentriangoes.github.io/ScheduledDay/',
+        code: 'https://github.com/chentriangoes/ScheduledDay',
+      },
+      {
+        id: 3,
+        title: 'Coding Quiz',
+        image: knight03,
+        link: 'https://chentriangoes.github.io/CodingChallenge/',
+        code: 'https://github.com/chentriangoes/CodingChallenge',
+      },
+      {
+        id: 4,
+        title: 'Note Taker',
+        image: knight02,
+        link: 'https://mighty-woodland-73767.herokuapp.com/notes',
+        code: 'https://github.com/chentriangoes/NoteTaker',
+      },
+    {
+      id: 5,
+      title: 'Text Editor 404',
+      image: knight04,
+      link: 'https://lit-cliffs-86624.herokuapp.com/',
+      code: 'hhttps://github.com/chentriangoes/textEditor',
+      },
+    {
+      id: 6,
+      title: 'Cocktail Diversifier',
+      image: Lanyu02,
+      link: 'https://chentriangoes.github.io/Cocktail_Diversifier/index.html',
+      code: 'https://github.com/chentriangoes/Cocktail_Diversifier',
+    },
+], []);
 
-            <section className="middle">
-              <section className="left">
-                <section>
-                  <img src={knight01} alt="This is upper-left part of a giant wooshies of 4 Qingshan King's
-                     knights and 5 transformers taken at Bangka Qingshan Temple, Taiwan." width="100%" />
-                     <h3 className="individual_a"><a rel="noreferrer" href="https://chentriangoes.github.io/ScheduledDay/" target="_blank">
-                     Day Planner
-                     </a><br/><span>Codes <FontAwesomeIcon className="socialicon" icon={faGithub} size="1x" onClick={() => window.open("https://github.com/chentriangoes/ScheduledDay")}/></span></h3>
-                </section>
+const [linkStatus, setLinkStatus] = useState({});
 
-                <section>
-                  <img src={knight03} alt="This is the upper-right part of a giant wooshies of 4 Qingshan King's
-                     knights and 5 transformers taken at Bangka Qingshan Temple, Taiwan." width="100%" />
-                     <h3 className="individual_b"><a rel="noreferrer" href="https://chentriangoes.github.io/CodingChallenge/" target="_blank">
-                     Coding Quiz
-                     </a><br/><span>Codes <FontAwesomeIcon className="socialicon" icon={faGithub} size="1x" onClick={() => window.open("https://github.com/chentriangoes/CodingChallenge")}/></span></h3>
-                </section>
-              </section>
+useEffect(() => {
+  const checkLinks = async () => {
+    const status = {};
+    await Promise.all(
+      projects.map(async (project) => {
+        try {
+          const response = await fetch(project.link, { method: 'HEAD' });
+          status[project.id] = response.ok;
+        } catch (error) {
+          status[project.id] = false;
+        }
+      })
+    );
+    setLinkStatus(status);
+  };
 
-              <section className="right">
-                <section>
-                  <img src={knight02} alt="This is the bottom-left part of a giant wooshies of 4 Qingshan King's
-                     knights and 5 transformers taken at Bangka Qingshan Temple, Taiwan." width="100%" />
-                     <h3 className="individual_c"><a rel="noreferrer" href="https://mighty-woodland-73767.herokuapp.com/notes" target="_blank">
-                     Note Taker
-                     </a><br/><span>Codes <FontAwesomeIcon className="socialicon" icon={faGithub} size="1x" onClick={() => window.open("https://github.com/chentriangoes/NoteTaker")}/></span></h3>
-                </section>
+  checkLinks();
+}, [projects]);
 
-                <section>
-                  <img src={knight04} alt="This is the bottom-right part of a giant wooshies of 4 Qingshan King's
-                     knights and 5 transformers taken at Bangka Qingshan Temple, Taiwan." width="100%" />
-                     <h3 className="individual_d"><a rel="noreferrer" href="https://lit-cliffs-86624.herokuapp.com/" target="_blank">
-                     Text Editor
-                     </a><br/><span>Codes <FontAwesomeIcon className="socialicon" icon={faGithub} size="1x" onClick={() => window.open("https://github.com/chentriangoes/textEditor")}/></span></h3>
-                </section>
-              </section>
-            </section>
-
-            <section className="bottom">
-                 <img src={Lanyu02} alt="This was taken at Orchid Island of Taiwan with Yi-Tsun and his fellow international volunteers." width="100%" />
-                   <h3 className="group_b"><a rel="noreferrer" href="https://chentriangoes.github.io/Cocktail_Diversifier/index.html" target="_blank">
-                     Cocktail Diversifier
-                     </a><br/><span>Codes <FontAwesomeIcon className="socialicon" icon={faGithub} size="1x" onClick={() => window.open("https://github.com/chentriangoes/Cocktail_Diversifier")}/></span></h3>
-            </section>
-
-          </section>   
-      </section>
+return (
+  <div>
+    <h1 className="header-style">My Projects</h1>
+    <div className="contents-container">
+      {projects.map((project) => (
+        <div className="project" key={project.id}>
+          <img src={project.image} alt={`Project: ${project.title}`} />
+          <div className="project-details">
+            <h3>
+              {linkStatus[project.id] ? (
+                <a href={project.link} target="_blank" rel="noreferrer">
+                  {project.title}
+                </a>
+              ) : (
+                <span className="inactive-link">{project.title} (Unavailable)</span>
+              )}
+            </h3>
+            <span
+              className="github-link"
+              onClick={() => {
+                if (linkStatus[project.id]) {
+                  window.open(project.code, '_blank');
+                }
+              }}
+            >
+              GitHub Code
+            </span>
+          </div>
+        </div>
+      ))}
     </div>
-  )
+  </div>
+);
 }

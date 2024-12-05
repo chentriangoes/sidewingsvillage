@@ -1,171 +1,74 @@
-:root {
-    --black:black;
-    --border:6px solid red;
+
+  /* Header styles */
+  .projects-header {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 2rem;
+    color: #ff5733;
+  }
+
+/* Individual project styles */
+.project {
+  width: 100%; /* Automatically adjust to fit grid cell */
+  border: 2px solid #ff5733;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: transparent;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-h3 {
-    color: white;
+.project:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(255, 87, 51, 0.7);
 }
+  
+  .project img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  
+  /* Project details section */
+  .project-details {
+    padding: 15px;
+    text-align: center;
+  }
+  
+  .project-details h3 {
+    margin: 0 0 10px;
+    font-size: 1.5rem;
+    color: #ff5733;
+  }
+  
+  .project-details a {
+    text-decoration: none;
+    color: #ffc107;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+  
+  .project-details a:hover {
+    color: #ff5733;
+  }
+  
+  /* GitHub link styles */
+  .github-link {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 1rem;
+    color: #6c757d;
+    cursor: pointer;
+  }
+  
+  .github-link:hover {
+    color: #ffc107;
+  }
+  
 
-.works {
-    display:flex;
-    margin-top: 60px;
-}
-
-.top,
-.bottom {
-    /*define height*/
-    opacity: 50%;
-    border-style: solid;
-    border-color:cornsilk;
-    border-width: 7px;
-    margin-bottom: 24px;
-    margin-left: 5px;
-    position:relative;
-    display: flex;
-}
-
-.group_a,
-.group_b,
-.individual_a,
-.individual_b,
-.individual_c,
-.individual_d {
-    position:absolute;
-    left:0;
-    top:50%;
-    background-color: red;
-    color: white;
-    width: fit-content;
-    padding-left: 5px;
-}
-
-.group_a span,
-.group_b span,
-.individual_a span,
-.individual_b span,
-.individual_c span,
-.individual_d span {
-    font-size:large;
-    font-weight:lighter;
-}
-
-.middle {
-    display:flex;
-}
-
-.individual_a,
-.individual_b,
-.individual_c,
-.individual_d {
-    font-size:large;
-    text-decoration:none;
-}
-
-.left,
-.right {
-    display: flex;
-    flex-direction: column;
-    margin-right: 5px;
-}
-
-.right {
-    margin-right:0px;
-    margin-left:5px;
-}
-
-.left section,
-.right section {
-    /*define height*/
-    opacity: 50%;
-    border-style: solid;
-    border-color:cornsilk;
-    border-width: 7px;
-    margin-bottom: 24px;
-    margin-left: 5px;
-    position:relative;
-    display:flex;
-}
-
-/* Firefox old*/
-@-moz-keyframes blink {
-    0% {
-        opacity:1;
-    }
-    50% {
-        opacity:0.5;
-    }
-    100% {
-        opacity:0.8;
-    }
-} 
-
-@-webkit-keyframes blink {
-    0% {
-        opacity:1;
-    }
-    50% {
-        opacity:0.5;
-    }
-    100% {
-        opacity:0.8;
-    }
-}
-/* IE */
-@-ms-keyframes blink {
-    0% {
-        opacity:1;
-    }
-    50% {
-        opacity:0.5;
-    }
-    100% {
-        opacity:0.8;
-    }
-} 
-/* Opera and prob css3 final iteration */
-@keyframes blink {
-    0% {
-        opacity:1;
-    }
-    50% {
-        opacity:0.5;
-    }
-    100% {
-        opacity:0.8;
-    }
-} 
-
-.top:hover,
-.bottom:hover,
-.left section:hover,
-.right section:hover {
-    -moz-animation: blink normal 1s infinite ease-in-out; /* Firefox */
-    -webkit-animation: blink normal 1s infinite ease-in-out; /* Webkit */
-    -ms-animation: blink normal 1s infinite ease-in-out; /* IE */
-    animation: blink normal 1s infinite ease-in-out; /* Opera and prob css3 final iteration */
-}
-
-@media screen and (max-width: 992px) {
-
-    .works {
-        display:block;
-    }
-
-    .apps {
-        margin-top: 20px;
-    }
-
-    .middle {
-        flex-wrap: wrap;
-    }
-
-    .left {
-        margin-right: 0px;
-}
-
-    .right {
-        margin-left:0px;
-}
-}
-
+  .inactive-link {
+    color: gray;
+    text-decoration: none;
+    cursor: not-allowed;
+  }
+  
+  

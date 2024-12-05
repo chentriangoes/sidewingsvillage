@@ -19,14 +19,13 @@ This project is to create Yi-Tsun's Portfolio Web Page through React.js, providi
 * Contact
 ![Contact](./public/screenshots/04_contact.png)
 
-* Resume
-![Resume](./public/screenshots/05_resume.png)
+* CV
+![CV](./public/screenshots/05_CV.png)
 
 ## 🕹 Technologies
 * [gh-pages](https://www.npmjs.com/package/gh-pages)
 * [React Router](https://reactrouter.com/docs/en/v6/getting-started/installation)
 * [fontawesome](https://fontawesome.com/v6/docs/web/use-with/react/)
-* [Emailjs](https://www.emailjs.com/docs/examples/reactjs/)
 * [React-boostrap](https://react-bootstrap.github.io/getting-started/introduction/)
 
 ## Installation
