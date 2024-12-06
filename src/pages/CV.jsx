@@ -1,46 +1,42 @@
-import React from 'react';
+import React, { useState } from 'react';
 import Career from '../downloads/CV_Yi-Tsun.pdf';
+import './CV.css';
 
 export default function CV() {
+  const [downloaded, setDownloaded] = useState(false); // Track if the CV has been downloaded
 
-
-  function clickHandler() {
-    document.getElementById('message').innerHTML = 'Thank you for downloading!';
-    
-    // Create a temporary link element
+  // Function to handle the CV download
+  const handleDownload = () => {
     const link = document.createElement('a');
-    link.href = Career; // Set the link to the file
-    link.download = 'CV_Yi-Tsun.pdf'; // Set the file name for download
-    document.body.appendChild(link); // Append the link to the body
-    link.click(); // Programmatically click the link
-    document.body.removeChild(link); // Remove the link after the download
-  }
+    link.href = Career;
+    link.download = 'CV_Yi-Tsun.pdf';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+
+    setDownloaded(true); // Set download state to true once the CV is downloaded
+  };
 
   return (
     <div>
-      <h1 className="header-style">Curriculum Vitae</h1>
+      <h1 className="header-style">More</h1>
       <div className="contents-container">
-      <div className="subheading-style">Dr Yi-Tsun Chen</div>
-      <ul className="page-text-style">
-        <li>Medical Anthropologist, Neuroscientist, Data Analyst, Full Stack Developer</li>
-      </ul>
-      <ul className="page-text-style">
-        <li>Ph.D. (Medical Anthropology, Health Equity, Gender/Sexualities), MPH (Health Promotion and Disease Control and Prevention)</li>
-        <li>MSc (Anatomy and Cell Biology and Neuroscience), BCs (Physiology and Life Sciences)</li>
-      </ul>
- 
-      <section>
-        <div className="page-text-style" data-aos="fade-up">
-          <h2>
-            Please Do Not Hesitate to Press{' '}
-            <button className="CV-button" onClick={clickHandler}>
-              CV
-            </button>{' '}
-            for details about Dr Chen <em id="message"></em>
-          </h2>
+        <div className="subheading-style">
+          {/* Use a div with onClick handler */}
+          <div
+            className="cv-link"
+            onClick={handleDownload} // Trigger the download on click
+            role="button" // Improves accessibility (keyboard navigation)
+            tabIndex={0} // Make it focusable with keyboard (for accessibility)
+            onKeyPress={(e) => { if (e.key === 'Enter') handleDownload(); }} // Trigger download on Enter key
+          >
+            About Dr. CHEN
+          </div>
+
+          {/* Display a message if the CV has been downloaded */}
+          {downloaded && <p>Thank you and have fun!</p>}
         </div>
-      </section>
-    </div>
+      </div>
     </div>
   );
 }

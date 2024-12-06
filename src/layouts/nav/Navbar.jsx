@@ -5,8 +5,8 @@ import React from 'react';
  
 export default function Navbar() {
     /* const navItems = [
-        { title: 'Curriculum Vitae', link: '/CV' },
-        { title: 'Work(s)', link: '/work' },
+        { title: 'More', link: '/CV' },
+        { title: 'Health in Partnership', link: '/work' },
         { title: 'Coding Project(s)', link: '/coding' },
         { title: 'Contact Dr Chen', link: '/contact' },
         { title: 'About TAIWAN', link: '/home' },

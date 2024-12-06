@@ -1,0 +1,24 @@
+.cv-link {
+    cursor: pointer;
+    color: silver;
+    font-size: 1.2em;
+    display: inline-block;
+    padding: 8px 16px;
+  }
+  
+  .cv-link:hover {
+    color: gold;
+  }
+  
+  .subheading-style {
+    margin: 20px 0;
+  }
+  
+  .contents-container {
+    padding: 20px;
+  }
+  
+  .subheading-style div {
+    display: inline-block;
+  }
+  

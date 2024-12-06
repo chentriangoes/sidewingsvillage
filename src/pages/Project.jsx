@@ -80,7 +80,7 @@ useEffect(() => {
 
 return (
   <div>
-    <h1 className="header-style">My Projects</h1>
+    <h1 className="header-style">Coding Project(s)</h1>
     <div className="contents-container">
       {projects.map((project) => (
         <div className="project" key={project.id}>

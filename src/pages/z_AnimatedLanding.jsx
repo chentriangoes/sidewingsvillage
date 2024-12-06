@@ -5,8 +5,8 @@ import portraitSketch from '../images/portrait-sketch.gif'; // Animated GIF
 import portraitStatic from '../images/portrait-static.PNG'; // Static Image
 
 const navItems = [
-  { title: 'Curriculum Vitae', link: '/CV' },
-  { title: 'Work(s)', link: '/work' },
+  { title: 'More', link: '/CV' },
+  { title: 'Health in Partnership', link: '/work' },
   { title: 'Coding Project(s)', link: '/coding' },
   { title: 'Contact Dr Chen', link: '/contact' },
   { title: 'About TAIWAN', link: '/home' },
@@ -70,8 +70,8 @@ export default function Landing() {
               // Map buttons directly to specific messages based on the index
               const button = (() => {
                 switch (index) {
-                  case 1: return navItems[0]; // Curriculum Vitae
-                  case 2: return navItems[1]; // Work(s)
+                  case 1: return navItems[0]; // More
+                  case 2: return navItems[1]; // Health in Partnership
                   case 3: return navItems[2]; // Coding Project(s)
                   case 4: return navItems[3]; // Contact Dr Chen
                   case 5: return navItems[4]; // About Taiwan
