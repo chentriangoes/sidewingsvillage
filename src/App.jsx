@@ -6,7 +6,6 @@ import Home from "./pages/Home";
 import Work from "./pages/Work";
 import Project from "./pages/Project";
 import CV from "./pages/CV";
-import Contact from "./pages/Contact";
 import Landing from "./pages/Landing";
 
 function App() {
@@ -22,7 +21,6 @@ function App() {
         <Route path="/home" element={<MainLayout showFooter={false}><Home /></MainLayout>} />
         <Route path="/work" element={<MainLayout><Work /></MainLayout>} />
         <Route path="/coding" element={<MainLayout><Project /></MainLayout>} />
-        <Route path="/contact" element={<MainLayout><Contact /></MainLayout>} />
         <Route path="/CV" element={<MainLayout><CV /></MainLayout>} />
       </Routes>
     </Router>

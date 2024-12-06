@@ -8,7 +8,6 @@ const navItems = [
   { title: 'More', link: '/CV' },
   { title: 'Health in Partnership', link: '/work' },
   { title: 'Coding Project(s)', link: '/coding' },
-  { title: 'Contact Dr Chen', link: '/contact' },
   { title: 'About TAIWAN', link: '/home' },
 ];
 
@@ -73,8 +72,7 @@ export default function Landing() {
                   case 1: return navItems[0]; // More
                   case 2: return navItems[1]; // Health in Partnership
                   case 3: return navItems[2]; // Coding Project(s)
-                  case 4: return navItems[3]; // Contact Dr Chen
-                  case 5: return navItems[4]; // About Taiwan
+                  case 4: return navItems[3]; // About Taiwan
                   default: return null;
                 }
               })();

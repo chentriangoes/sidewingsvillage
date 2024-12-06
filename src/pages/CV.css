@@ -1,24 +1,40 @@
 .cv-link {
-    cursor: pointer;
-    color: silver;
-    font-size: 1.2em;
-    display: inline-block;
-    padding: 8px 16px;
-  }
-  
-  .cv-link:hover {
-    color: gold;
-  }
-  
-  .subheading-style {
-    margin: 20px 0;
-  }
-  
-  .contents-container {
-    padding: 20px;
-  }
-  
-  .subheading-style div {
-    display: inline-block;
-  }
-  
+  cursor: pointer;
+  color: silver;
+  font-size: 1.2em;
+  display: inline-block;
+  padding: 180px 60px; /* Larger padding for a larger container */
+  position: relative;
+  overflow: hidden;
+  line-height: 100px; /* Vertically center the text in a larger container */
+}
+
+.cv-link:hover {
+  color: silver; /* Keep color unchanged, GIF will appear on hover */
+}
+
+.cv-link img {
+  display: none; /* Hide GIF by default */
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%; /* Ensure the GIF fills the container horizontally */
+  height: 100%; /* Ensure the GIF fills the container vertically */
+  object-fit: cover; /* Makes the GIF fill the container, cropping as necessary */
+}
+
+.cv-link:hover img {
+  display: block; /* Show GIF on hover */
+}
+
+.subheading-style {
+  margin: 20px 0;
+}
+
+.contents-container {
+  padding: 20px;
+}
+
+.subheading-style div {
+  display: inline-block;
+}

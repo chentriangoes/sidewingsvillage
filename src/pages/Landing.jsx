@@ -2,10 +2,9 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 
 const navItems = [
-  { title: 'More', link: '/CV' },
   { title: 'Health in Partnership', link: '/work' },
   { title: 'Coding Project(s)', link: '/coding' },
-  { title: 'Contact Dr Chen', link: '/contact' },
+  { title: 'More', link: '/CV' },
 ];
 
 export default function Landing() {

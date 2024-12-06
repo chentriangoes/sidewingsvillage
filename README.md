@@ -16,9 +16,6 @@ This project is to create Yi-Tsun's Portfolio Web Page through React.js, providi
 * Project
 ![Project](./public/screenshots/03_project.png)
 
-* Contact
-![Contact](./public/screenshots/04_contact.png)
-
 * CV
 ![CV](./public/screenshots/05_CV.png)
 
@@ -84,10 +81,7 @@ Source Codes
 https://github.com/chentriangoes/React_Portfolio
 
 ## ☎️ Questions
-For any questions about the project/repository please contact me @ [chentriangoes@gmail.com](mailto:chentriangoes@gmail.com) </br>
 GitHub @ [chentriangoes](https://github.com/chentriangoes) 
-
-
 
 # Getting Started with Create React App
 

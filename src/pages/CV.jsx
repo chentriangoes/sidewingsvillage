@@ -1,6 +1,9 @@
 import React, { useState } from 'react';
 import Career from '../downloads/CV_Yi-Tsun.pdf';
+import portraitGif from '/Users/yitsun/Downloads/yitsun_chen/src/images/portrait-sketch-1.gif'
 import './CV.css';
+
+// Import the GIF
 
 export default function CV() {
   const [downloaded, setDownloaded] = useState(false); // Track if the CV has been downloaded
@@ -23,6 +26,8 @@ export default function CV() {
       <div className="contents-container">
         <div className="subheading-style">
           {/* Use a div with onClick handler */}
+                    {/* Display a message if the CV has been downloaded */}
+                    {downloaded && <p>Thank you and have fun!</p>}
           <div
             className="cv-link"
             onClick={handleDownload} // Trigger the download on click
@@ -31,10 +36,13 @@ export default function CV() {
             onKeyPress={(e) => { if (e.key === 'Enter') handleDownload(); }} // Trigger download on Enter key
           >
             About Dr. CHEN
+            {/* Show a GIF when hovered */}
+            <img 
+              src={portraitGif} 
+              alt="Download CV" 
+              className="cv-link-gif"
+            />
           </div>
-
-          {/* Display a message if the CV has been downloaded */}
-          {downloaded && <p>Thank you and have fun!</p>}
         </div>
       </div>
     </div>
