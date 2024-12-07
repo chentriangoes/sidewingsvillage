@@ -1,10 +1,10 @@
 import React from 'react';
-import Lanyu01 from '../images/Lanyu01.jpg';
-import Lanyu02 from '../images/Lanyu02.jpeg';
-import knight01 from '../images/knight_01.jpg';
-import knight02 from '../images/knight_02.jpg';
-import knight03 from '../images/knight_03.jpg';
-import knight04 from '../images/knight_04.jpg';
+import Project01 from '../images/Project01.jpg';
+import Project02 from '../images/Project02.jpeg';
+import Project03 from '../images/knight_01.jpg';
+import Project04 from '../images/knight_02.jpg';
+import Project05 from '../images/knight_03.jpg';
+import Project06 from '../images/knight_04.jpg';
 
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGithub } from '@fortawesome/free-brands-svg-icons';
@@ -15,11 +15,11 @@ import './Project.css'
 export default function Project() {
   return (
     <div>
-            <h1 className="header-style">Coding Project(s)</h1>
+            <h1 className="header-style">Web-Dev</h1>
       <section className="works">
           <section className="apps">
             <section className="top">
-                 <img src={Lanyu01} alt="This was taken at Orchid Island of Taiwan with Yi-Tsun listening to an 
+                 <img src={Project01} alt="This was taken at Orchid Island of Taiwan with Yi-Tsun listening to an 
                    indigenous elderly of Dao's account about the underground house." width="100%" />
                    <h3 className="group_a"><a rel="noreferrer" href="https://project-2-dw.herokuapp.com/" target="_blank">
                    Junglr.
@@ -29,7 +29,7 @@ export default function Project() {
             <section className="middle">
               <section className="left">
                 <section>
-                  <img src={knight01} alt="This is upper-left part of a giant wooshies of 4 Qingshan King's
+                  <img src={Project03} alt="This is upper-left part of a giant wooshies of 4 Qingshan King's
                      knights and 5 transformers taken at Bangka Qingshan Temple, Taiwan." width="100%" />
                      <h3 className="individual_a"><a rel="noreferrer" href="https://chentriangoes.github.io/ScheduledDay/" target="_blank">
                      Day Planner
@@ -37,7 +37,7 @@ export default function Project() {
                 </section>
 
                 <section>
-                  <img src={knight03} alt="This is the upper-right part of a giant wooshies of 4 Qingshan King's
+                  <img src={Project05} alt="This is the upper-right part of a giant wooshies of 4 Qingshan King's
                      knights and 5 transformers taken at Bangka Qingshan Temple, Taiwan." width="100%" />
                      <h3 className="individual_b"><a rel="noreferrer" href="https://chentriangoes.github.io/CodingChallenge/" target="_blank">
                      Coding Quiz
@@ -47,7 +47,7 @@ export default function Project() {
 
               <section className="right">
                 <section>
-                  <img src={knight02} alt="This is the bottom-left part of a giant wooshies of 4 Qingshan King's
+                  <img src={Project04} alt="This is the bottom-left part of a giant wooshies of 4 Qingshan King's
                      knights and 5 transformers taken at Bangka Qingshan Temple, Taiwan." width="100%" />
                      <h3 className="individual_c"><a rel="noreferrer" href="https://mighty-woodland-73767.herokuapp.com/notes" target="_blank">
                      Note Taker
@@ -55,7 +55,7 @@ export default function Project() {
                 </section>
 
                 <section>
-                  <img src={knight04} alt="This is the bottom-right part of a giant wooshies of 4 Qingshan King's
+                  <img src={Project06} alt="This is the bottom-right part of a giant wooshies of 4 Qingshan King's
                      knights and 5 transformers taken at Bangka Qingshan Temple, Taiwan." width="100%" />
                      <h3 className="individual_d"><a rel="noreferrer" href="https://lit-cliffs-86624.herokuapp.com/" target="_blank">
                      Text Editor
@@ -65,7 +65,7 @@ export default function Project() {
             </section>
 
             <section className="bottom">
-                 <img src={Lanyu02} alt="This was taken at Orchid Island of Taiwan with Yi-Tsun and his fellow international volunteers." width="100%" />
+                 <img src={Project02} alt="This was taken at Orchid Island of Taiwan with Yi-Tsun and his fellow international volunteers." width="100%" />
                    <h3 className="group_b"><a rel="noreferrer" href="https://chentriangoes.github.io/Cocktail_Diversifier/index.html" target="_blank">
                      Cocktail Diversifier
                      </a><br/><span>Codes <FontAwesomeIcon className="socialicon" icon={faGithub} size="1x" onClick={() => window.open("https://github.com/chentriangoes/Cocktail_Diversifier")}/></span></h3>

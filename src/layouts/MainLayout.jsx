@@ -1,5 +1,5 @@
 import React from 'react';
-import Navbar from './nav/Navbar'; 
+//import Navbar from './nav/Navbar'; 
 import Footer from './footer/Footer';
 import "./MainLayout.css";
 
@@ -9,7 +9,7 @@ export default function MainLayout({ children, showHeader = true, showFooter = t
   return (
     <div className="animated-background">
       {/* Conditionally render the header */}
-      {showHeader && <Navbar/>}
+      {/*showHeader && <Navbar/>*/}
 
 
       {/* Main content */}

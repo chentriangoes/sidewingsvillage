@@ -6,9 +6,9 @@ import portraitStatic from '../images/portrait-static.PNG'; // Static Image
 
 const navItems = [
   { title: 'More', link: '/CV' },
-  { title: 'Health in Partnership', link: '/work' },
-  { title: 'Coding Project(s)', link: '/coding' },
-  { title: 'About TAIWAN', link: '/home' },
+  { title: 'Research', link: '/work' },
+  { title: 'Web-Dev', link: '/coding' },
+  { title: 'About HOME', link: '/home' },
 ];
 
 const messages = [
@@ -70,9 +70,9 @@ export default function Landing() {
               const button = (() => {
                 switch (index) {
                   case 1: return navItems[0]; // More
-                  case 2: return navItems[1]; // Health in Partnership
-                  case 3: return navItems[2]; // Coding Project(s)
-                  case 4: return navItems[3]; // About Taiwan
+                  case 2: return navItems[1]; // Research
+                  case 3: return navItems[2]; // Web-Dev
+                  case 4: return navItems[3]; // About HOME
                   default: return null;
                 }
               })();

@@ -1,105 +1,122 @@
 import React, { useState, useEffect, useMemo } from 'react';
+import { Link } from 'react-router-dom';
 import './Project.css';
+import logo from '/Users/yitsun/Downloads/yitsun_chen/src/images/TAIWAN01.png';
 
 // Import images
-import Lanyu01 from '../images/Lanyu01.jpg';
-import Lanyu02 from '../images/Lanyu02.jpeg';
-import knight01 from '../images/knight_01.jpg';
-import knight02 from '../images/knight_02.jpg';
-import knight03 from '../images/knight_03.jpg';
-import knight04 from '../images/knight_04.jpg';
+import Project01 from '../images/Project01.jpg';
+import Project02 from '../images/Project02.jpeg';
+import Project03 from '../images/Project03.jpg';
+import Project04 from '../images/Project04.jpg';
+import Project05 from '../images/Project05.jpg';
+import Project06 from '../images/Project06.jpg';
 
 // Project Component
 export default function Project() {
-    // Memoize the projects array
-    const projects = useMemo(() => [
+  const projects = useMemo(
+    () => [
       {
         id: 1,
         title: 'Junglr',
-        image: Lanyu01,
+        image: Project01,
         link: 'https://project-2-dw.herokuapp.com/',
-        code: 'https://github.com/chentriangoes/junglr.',
+        code: 'https://github.com/chentriangoes/junglr',
       },
       {
         id: 2,
         title: 'Day Planner',
-        image: knight01,
+        image: Project03,
         link: 'https://chentriangoes.github.io/ScheduledDay/',
         code: 'https://github.com/chentriangoes/ScheduledDay',
       },
       {
         id: 3,
         title: 'Coding Quiz',
-        image: knight03,
+        image: Project05,
         link: 'https://chentriangoes.github.io/CodingChallenge/',
         code: 'https://github.com/chentriangoes/CodingChallenge',
       },
       {
         id: 4,
         title: 'Note Taker',
-        image: knight02,
+        image: Project04,
         link: 'https://mighty-woodland-73767.herokuapp.com/notes',
         code: 'https://github.com/chentriangoes/NoteTaker',
       },
-    {
-      id: 5,
-      title: 'Text Editor 404',
-      image: knight04,
-      link: 'https://lit-cliffs-86624.herokuapp.com/',
-      code: 'hhttps://github.com/chentriangoes/textEditor',
+      {
+        id: 5,
+        title: 'Text Editor',
+        image: Project06,
+        link: 'https://lit-cliffs-86624.herokuapp.com/',
+        code: 'https://github.com/chentriangoes/textEditor',
       },
-    {
-      id: 6,
-      title: 'Cocktail Diversifier',
-      image: Lanyu02,
-      link: 'https://chentriangoes.github.io/Cocktail_Diversifier/index.html',
-      code: 'https://github.com/chentriangoes/Cocktail_Diversifier',
-    },
-], []);
+      {
+        id: 6,
+        title: 'Cocktail Diversifier',
+        image: Project02,
+        link: 'https://chentriangoes.github.io/Cocktail_Diversifier/index.html',
+        code: 'https://github.com/chentriangoes/Cocktail_Diversifier',
+      },
+    ],
+    []
+  );
 
-const [linkStatus, setLinkStatus] = useState({});
+  const [linkStatus, setLinkStatus] = useState({});
+  const [currentProject, setCurrentProject] = useState(null);
 
-useEffect(() => {
-  const checkLinks = async () => {
-    const status = {};
-    await Promise.all(
-      projects.map(async (project) => {
-        try {
-          const response = await fetch(project.link, { method: 'HEAD' });
-          status[project.id] = response.ok;
-        } catch (error) {
-          status[project.id] = false;
-        }
-      })
-    );
-    setLinkStatus(status);
-  };
+  useEffect(() => {
+    const today = new Date().getDay();
+    const selectedProject = projects[today % projects.length];
+    setCurrentProject(selectedProject);
+  }, [projects]);
 
-  checkLinks();
-}, [projects]);
+  useEffect(() => {
+    const checkLinks = async () => {
+      if (!currentProject) return;
+      const status = {};
+      try {
+        const response = await fetch(currentProject.link, { method: 'HEAD' });
+        status[currentProject.id] = response.ok;
+      } catch (error) {
+        status[currentProject.id] = false;
+      }
+      setLinkStatus(status);
+    };
 
-return (
-  <div>
-    <h1 className="header-style">Coding Project(s)</h1>
-    <div className="contents-container">
-      {projects.map((project) => (
-        <div className="project" key={project.id}>
-          <img src={project.image} alt={`Project: ${project.title}`} />
+    checkLinks();
+  }, [currentProject]);
+
+  if (!currentProject) return null;
+
+  return (
+    <div className="project-page">
+      {/* My Logo */}
+      <h1 className="header-style">Web-Dev
+        <Link to="/home" className="logo-container">
+          <img src={logo} className="App-logo" alt="Logo" />
+        </Link>
+      </h1>
+
+      <div className="contents-container">
+        <div className="project">
+          <img src={currentProject.image} alt={`Project: ${currentProject.title}`} />
           <div className="project-details">
             <h3>
-              {linkStatus[project.id] ? (
-                <a href={project.link} target="_blank" rel="noreferrer">
-                  {project.title}
+              {linkStatus[currentProject.id] ? (
+                <a href={currentProject.link} target="_blank" rel="noreferrer">
+                  {currentProject.title}
                 </a>
               ) : (
-                <span className="inactive-link">{project.title} (Unavailable)</span>
+                <span className="inactive-link">
+                  {currentProject.title} (Unavailable)
+                </span>
               )}
             </h3>
             <span
               className="github-link"
               onClick={() => {
-                if (linkStatus[project.id]) {
-                  window.open(project.code, '_blank');
+                if (linkStatus[currentProject.id]) {
+                  window.open(currentProject.code, '_blank');
                 }
               }}
             >
@@ -107,8 +124,7 @@ return (
             </span>
           </div>
         </div>
-      ))}
+      </div>
     </div>
-  </div>
-);
+  );
 }

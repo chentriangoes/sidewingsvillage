@@ -1,40 +1,26 @@
-.cv-link {
-  cursor: pointer;
-  color: silver;
-  font-size: 1.2em;
-  display: inline-block;
-  padding: 180px 60px; /* Larger padding for a larger container */
-  position: relative;
-  overflow: hidden;
-  line-height: 100px; /* Vertically center the text in a larger container */
+/* Acknowledgement message styling */
+.acknowledgement {
+  color: goldenrod;
+  text-align: center;
+  font-size: 18px;
+  margin-top: 30px;
 }
 
-.cv-link:hover {
-  color: silver; /* Keep color unchanged, GIF will appear on hover */
+/* GIF container */
+.gif-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%; /* Full container width */
+  height: 60vh; /* Use viewport height for better responsiveness */
 }
 
-.cv-link img {
-  display: none; /* Hide GIF by default */
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%; /* Ensure the GIF fills the container horizontally */
-  height: 100%; /* Ensure the GIF fills the container vertically */
-  object-fit: cover; /* Makes the GIF fill the container, cropping as necessary */
-}
-
-.cv-link:hover img {
-  display: block; /* Show GIF on hover */
-}
-
-.subheading-style {
-  margin: 20px 0;
-}
-
-.contents-container {
-  padding: 20px;
-}
-
-.subheading-style div {
-  display: inline-block;
+/* Responsive GIF styling */
+.responsive-gif {
+  width: 40vw; /* Relative to the viewport width */
+  max-width: 460px; /* Maximum size for larger screens */
+  height: auto; /* Maintain aspect ratio */
+  cursor: pointer; /* Interactive cursor */
+  border: none; /* No border for clean visuals */
+  border: 2px solid #ff5733;
 }

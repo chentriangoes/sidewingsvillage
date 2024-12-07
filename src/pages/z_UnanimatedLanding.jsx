@@ -6,9 +6,9 @@ import portraitStatic from '../images/portrait-static.PNG'; // Static Image
 
 const navItems = [
   { title: 'More', link: '/CV' },
-  { title: 'Health in Partnership', link: '/work' },
-  { title: 'Coding Project(s)', link: '/coding' },
-  { title: 'About TAIWAN', link: '/home' },
+  { title: 'Research', link: '/work' },
+  { title: 'Web-Dev', link: '/coding' },
+  { title: 'About HOME', link: '/home' },
 ];
 
 export default function Landing() {

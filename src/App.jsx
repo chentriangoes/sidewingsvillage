@@ -13,12 +13,12 @@ function App() {
     <Router>
       <Routes>
         {/* Landing page for https://chentriangoes.github.io/yitsun_chen/  */}
-        <Route path="/yitsun_chen" element={<MainLayout showHeader={false} showFooter={false}><Landing /></MainLayout>} />        
+        <Route path="/yitsun_chen" element={<MainLayout showHeader={false}><Landing /></MainLayout>} />        
         {/* Landing page for https://chentriangoes.github.io/  */}
-        <Route path="/" element={<MainLayout showHeader={false} showFooter={false}><Landing /></MainLayout>} />
+        <Route path="/" element={<MainLayout showHeader={false}><Landing /></MainLayout>} />
         
         {/* Route for Home.jsx */}
-        <Route path="/home" element={<MainLayout showFooter={false}><Home /></MainLayout>} />
+        <Route path="/home" element={<MainLayout showHeader={false}><Home /></MainLayout>} />
         <Route path="/work" element={<MainLayout><Work /></MainLayout>} />
         <Route path="/coding" element={<MainLayout><Project /></MainLayout>} />
         <Route path="/CV" element={<MainLayout><CV /></MainLayout>} />

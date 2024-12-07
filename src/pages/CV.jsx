@@ -1,12 +1,21 @@
-import React, { useState } from 'react';
-import Career from '../downloads/CV_Yi-Tsun.pdf';
-import portraitGif from '/Users/yitsun/Downloads/yitsun_chen/src/images/portrait-sketch-1.gif'
-import './CV.css';
+import React, { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 
-// Import the GIF
+import Career from '../downloads/CV_Yi-Tsun.pdf';
+import portraitGif from '/Users/yitsun/Downloads/yitsun_chen/src/images/portrait-sketch-1.gif';
+import './CV.css';
+import logo from '/Users/yitsun/Downloads/yitsun_chen/src/images/TAIWAN01.png';
 
 export default function CV() {
   const [downloaded, setDownloaded] = useState(false); // Track if the CV has been downloaded
+
+  useEffect(() => {
+    let timer;
+    if (downloaded) {
+      timer = setTimeout(() => setDownloaded(false), 3000); // Hide the message after 3 seconds
+    }
+    return () => clearTimeout(timer); // Cleanup timer on unmount
+  }, [downloaded]);
 
   // Function to handle the CV download
   const handleDownload = () => {
@@ -22,29 +31,19 @@ export default function CV() {
 
   return (
     <div>
-      <h1 className="header-style">More</h1>
-      <div className="contents-container">
-        <div className="subheading-style">
-          {/* Use a div with onClick handler */}
-                    {/* Display a message if the CV has been downloaded */}
-                    {downloaded && <p>Thank you and have fun!</p>}
-          <div
-            className="cv-link"
-            onClick={handleDownload} // Trigger the download on click
-            role="button" // Improves accessibility (keyboard navigation)
-            tabIndex={0} // Make it focusable with keyboard (for accessibility)
-            onKeyPress={(e) => { if (e.key === 'Enter') handleDownload(); }} // Trigger download on Enter key
-          >
-            About Dr. CHEN
-            {/* Show a GIF when hovered */}
-            <img 
-              src={portraitGif} 
-              alt="Download CV" 
-              className="cv-link-gif"
-            />
-          </div>
-        </div>
+      <h1 className="header-style">More<Link to="/home" className="logo-container">
+        <img src={logo} className="App-logo" alt="Logo" />
+      </Link></h1>
+      <div className="gif-container">
+        <img
+          className="responsive-gif"
+          src={portraitGif}
+          alt="Download CV"
+          onClick={handleDownload} // Trigger the download only when the GIF is clicked
+          role="button" // Accessibility for the GIF
+        />
       </div>
+      {downloaded && <p className="acknowledgement">Thank you and have fun!</p>}
     </div>
   );
 }

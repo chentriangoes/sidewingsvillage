@@ -6,9 +6,9 @@ import React from 'react';
 export default function Navbar() {
     /* const navItems = [
         { title: 'More', link: '/CV' },
-        { title: 'Health in Partnership', link: '/work' },
-        { title: 'Coding Project(s)', link: '/coding' },
-        { title: 'About TAIWAN', link: '/home' },
+        { title: 'Research', link: '/work' },
+        { title: 'Web-Dev', link: '/coding' },
+        { title: 'About HOME', link: '/home' },
       ];
 
     const liStyle = {

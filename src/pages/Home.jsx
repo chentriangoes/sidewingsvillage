@@ -3,14 +3,14 @@ import { Link } from 'react-router-dom';
 
 // Navigation items
 const navItems = [
-  { title: 'Health in Partnership', link: '/work' },
-  { title: 'Coding Project(s)', link: '/coding' },
+  { title: 'Research', link: '/work' },
+  { title: 'Web-Dev', link: '/coding' },
   { title: 'More', link: '/CV' },
 ];
 
 // Array of video sources (src URLs)
 const videoUrls = [
-  "https://www.youtube.com/embed/Geuzrl5h1tY?si=T6lBbLeZFW2LwRfs",
+  "https://www.youtube.com/embed/Geuzrl5h1tY?si=T6lBbLeZFW2LwRfs", // By only clicking it, the video will appear in another page as full screnn
   "https://www.youtube.com/embed/N7RnlUO2DOU?si=8KOT8YUD2jt1dWwp",
   "https://www.youtube.com/embed/Hb1HVBLnU64?si=CrzMLBjy101CVc3D",
 ];
@@ -22,9 +22,12 @@ export default function Home() {
   const handleMouseEnter = () => setIsMenuOpen(true);
   const handleMouseLeave = () => setIsMenuOpen(false);
 
+  const today = new Date();
+  const videoIndex = today.getDate() % videoUrls.length; // Cycles through videos based on the date
+
   return (
     <div>
-      <h1 className="header-style">TAIWAN</h1>
+      <h1 className="header-style">HOME</h1>
 
       <div>
         {/* Hamburger Menu Icon */}
@@ -58,23 +61,19 @@ export default function Home() {
           </div>
         )}
       </div>
-
-      <div className="contents-container">
-        {/* Map through the videoUrls array to render each video */}
-        {videoUrls.map((url, index) => (
-          <div className="video-container" key={index}>
-            <iframe
-              width="560"
-              height="315"
-              src={url}
-              title={`YouTube video player ${index + 1}`}
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerPolicy="strict-origin-when-cross-origin"
-              allowFullScreen
-            ></iframe>
-          </div>
-        ))}
-      </div>      
+<div className='contents-container'>
+      <div className="image-container">
+          <iframe
+            width="560"
+            height="315"
+            src={videoUrls[videoIndex]}
+            title="YouTube video player of the day"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          ></iframe>
+        </div>   
+        </div>
       </div>
   );
 }

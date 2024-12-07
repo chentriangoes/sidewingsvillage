@@ -1,12 +1,4 @@
 
-  /* Header styles */
-  .projects-header {
-    text-align: center;
-    margin-top: 20px;
-    font-size: 2rem;
-    color: #ff5733;
-  }
-
 /* Individual project styles */
 .project {
   width: 100%; /* Automatically adjust to fit grid cell */

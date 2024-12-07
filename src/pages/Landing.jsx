@@ -2,8 +2,8 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 
 const navItems = [
-  { title: 'Health in Partnership', link: '/work' },
-  { title: 'Coding Project(s)', link: '/coding' },
+  { title: 'Research', link: '/work' },
+  { title: 'Web-Dev', link: '/coding' },
   { title: 'More', link: '/CV' },
 ];
 

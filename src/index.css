@@ -68,12 +68,6 @@ body {
 }*/
 
 
-.App-logo {
-  width:50px;
-  height:50px;
-  border-radius: 50%;
-}
-
 .footer-container {
   display: flex;
   align-items: center;
@@ -87,6 +81,10 @@ body {
   font-weight: 800;
   color: silver;
   text-shadow: 3px 3px 50px black, 0 0 50px blue, 0 0 15px darkblue;
+}
+
+.header-style:hover {
+  color: goldenrod;
 }
 
 .subheading-style {
@@ -123,7 +121,7 @@ body {
   left: 50%;
   width: 69%;
   transform: translate(-50%, -50%);
-  max-height: calc(60vh - 100px); /* Allow flexibility based on viewport height */
+  max-height: calc(80vh - 100px); /* Allow flexibility based on viewport height */
   overflow-y: auto; /* Enable vertical scrolling */
   background-color: transparent; /* Container background color */
   border-radius: 8px;
@@ -132,17 +130,18 @@ body {
 
 
 /* Video container to maintain aspect ratio */
-.video-container {
+.image-container {
   position: relative;
   width: 100%;
   padding-top: 56.25%; /* Aspect ratio 16:9 (315px / 560px = 0.5625) */
   height: 0;
   overflow: hidden;
-  background: black;
+  background: transparent;
   border-radius: 8px; /* Optional for rounded corners */
+  border: 2px solid #ff5733;
 }
 
-.video-container iframe {
+.image-container iframe {
   position: absolute;
   top: 0;
   left: 0;
@@ -220,3 +219,22 @@ body {
   background-color: #444;
 }
 
+/* Logo styles */
+.logo-container {
+  position: fixed; /* Keeps the logo fixed in place */
+  top: 10px; /* Adjust to set distance from the top */
+  left: 10px; /* Adjust to set distance from the right */
+  z-index: 1000; /* Ensures it stays above other content */
+}
+
+.App-logo {
+  width: 160px;
+  height: 140px;
+  object-fit: contain;
+  cursor: pointer; /* Optional: gives visual feedback on hover */
+  transition: transform 0.2s ease; /* Optional: add a hover effect */
+}
+
+.App-logo:hover {
+  transform: scale(1.1); /* Slight zoom effect on hover */
+}
