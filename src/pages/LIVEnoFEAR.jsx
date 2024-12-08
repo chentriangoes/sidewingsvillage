@@ -3,9 +3,13 @@ import { Link } from 'react-router-dom';
 
 // Navigation items
 const navItems = [
-  { title: 'Research', link: '/work' },
-  { title: 'Web-Dev', link: '/coding' },
-  { title: 'More', link: '/CV' },
+  { title: 'GOOD ay MITE', link: '/GOODayMITE' },
+  { title: 'EYES on LIFE', link: '/EYESonLIFE' },
+  { title: 'CODE is LINK', link: '/CODEisLINK' },
+  { title: 'HEAR me TALK', link: '/HEARmeTALK' },
+  { title: 'KEEP tw RICH', link: '/KEEPtwRICH' },
+  { title: 'OPEN to WORK', link: '/OPENtoWORK' },
+  { title: 'MORE Dr CHEN', link: '/MOREDrCHEN' },
 ];
 
 // Array of video sources (src URLs)
@@ -15,7 +19,7 @@ const videoUrls = [
   "https://www.youtube.com/embed/Hb1HVBLnU64?si=CrzMLBjy101CVc3D",
 ];
 
-export default function Home() {
+export default function LIVEnoFEAR() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   // Toggle menu visibility
@@ -27,7 +31,7 @@ export default function Home() {
 
   return (
     <div>
-      <h1 className="header-style">HOME</h1>
+      <h1 className="header-style">LIVE no FEAR</h1>
 
       <div>
         {/* Hamburger Menu Icon */}

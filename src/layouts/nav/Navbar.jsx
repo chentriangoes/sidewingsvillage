@@ -5,10 +5,10 @@ import React from 'react';
  
 export default function Navbar() {
     /* const navItems = [
-        { title: 'More', link: '/CV' },
-        { title: 'Research', link: '/work' },
-        { title: 'Web-Dev', link: '/coding' },
-        { title: 'About HOME', link: '/home' },
+        { title: 'More', link: '/MOREDrCHEN' },
+        { title: 'EYES on LIFE', link: '/EYESonLIFE' },
+        { title: 'CODEisLINK', link: '/CODEisLINK' },
+        { title: 'About LIVEnoFEAR', link: '/LIVEnoFEAR' },
       ];
 
     const liStyle = {

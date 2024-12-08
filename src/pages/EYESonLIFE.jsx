@@ -22,7 +22,7 @@ const videoUrls = [
   "https://www.youtube.com/embed/yxFavMSBGy8?si=1EyrvLIzE1AuyQSR",
 ];
 
-export default function Work() {
+export default function EYESonLIFE() {
 
   // Calculate the current day's video index
   const today = new Date();
@@ -30,8 +30,8 @@ export default function Work() {
 
   return (
     <div>
-      <h1 className="header-style">Research
-      <Link to="/home" className="logo-container">
+      <h1 className="header-style">EYES on LIFE
+      <Link to="/LIVEnoFEAR" className="logo-container">
           <img src={logo} className="App-logo" alt="Logo" />
         </Link>        
       </h1>

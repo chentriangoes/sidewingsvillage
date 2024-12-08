@@ -3,10 +3,9 @@ import { Link } from 'react-router-dom';
 
 import Career from '../downloads/CV_Yi-Tsun.pdf';
 import portraitGif from '/Users/yitsun/Downloads/yitsun_chen/src/images/portrait-sketch-1.gif';
-import './CV.css';
 import logo from '/Users/yitsun/Downloads/yitsun_chen/src/images/TAIWAN01.png';
 
-export default function CV() {
+export default function OPENtoWORK() {
   const [downloaded, setDownloaded] = useState(false); // Track if the CV has been downloaded
 
   useEffect(() => {
@@ -31,7 +30,7 @@ export default function CV() {
 
   return (
     <div>
-      <h1 className="header-style">More<Link to="/home" className="logo-container">
+      <h1 className="header-style">OPEN to WORK<Link to="/LIVEnoFEAR" className="logo-container">
         <img src={logo} className="App-logo" alt="Logo" />
       </Link></h1>
       <div className="gif-container">

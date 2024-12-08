@@ -2,9 +2,13 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 
 const navItems = [
-  { title: 'Research', link: '/work' },
-  { title: 'Web-Dev', link: '/coding' },
-  { title: 'More', link: '/CV' },
+  { title: 'GOOD ay MITE', link: '/GOODayMITE' },
+  { title: 'EYES on LIFE', link: '/EYESonLIFE' },
+  { title: 'CODE is LINK', link: '/CODEisLINK' },
+  { title: 'HEAR me TALK', link: '/HEARmeTALK' },
+  { title: 'KEEP tw RICH', link: '/KEEPtwRICH' },
+  { title: 'OPEN to WORK', link: '/OPENtoWORK' },
+  { title: 'MORE Dr CHEN', link: '/MOREDrCHEN' },
 ];
 
 export default function Landing() {

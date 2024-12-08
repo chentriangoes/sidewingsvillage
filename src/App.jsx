@@ -2,11 +2,15 @@ import React from 'react';
 import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
 import MainLayout from "./layouts/MainLayout";
 
-import Home from "./pages/Home";
-import Work from "./pages/Work";
-import Project from "./pages/Project";
-import CV from "./pages/CV";
 import Landing from "./pages/Landing";
+import GOODayMITE from "./pages/GOODayMITE";
+import EYESonLIFE from "./pages/EYESonLIFE";
+import CODEisLINK from "./pages/CODEisLINK";
+import HEARmeTALK from "./pages/HEARmeTALK";
+import KEEPtwRICH from "./pages/KEEPtwRICH";
+import OPENtoWORK from "./pages/OPENtoWORK";
+import MOREDrCHEN from "./pages/MOREDrCHEN";
+import LIVEnoFEAR from "./pages/LIVEnoFEAR";
 
 function App() {
   return (
@@ -17,11 +21,15 @@ function App() {
         {/* Landing page for https://chentriangoes.github.io/  */}
         <Route path="/" element={<MainLayout showHeader={false}><Landing /></MainLayout>} />
         
-        {/* Route for Home.jsx */}
-        <Route path="/home" element={<MainLayout showHeader={false}><Home /></MainLayout>} />
-        <Route path="/work" element={<MainLayout><Work /></MainLayout>} />
-        <Route path="/coding" element={<MainLayout><Project /></MainLayout>} />
-        <Route path="/CV" element={<MainLayout><CV /></MainLayout>} />
+        {/* Route for LIVEnoFEAR.jsx */}
+        <Route path="/GOODayMITE" element={<MainLayout><GOODayMITE /></MainLayout>} />
+        <Route path="/EYESonLIFE" element={<MainLayout><EYESonLIFE /></MainLayout>} />
+        <Route path="/CODEisLINK" element={<MainLayout><CODEisLINK /></MainLayout>} />
+        <Route path="/HEARmeTALK" element={<MainLayout><HEARmeTALK /></MainLayout>} />
+        <Route path="/KEEPtwRICH" element={<MainLayout><KEEPtwRICH /></MainLayout>} />
+        <Route path="/OPENtoWORK" element={<MainLayout><OPENtoWORK /></MainLayout>} />
+        <Route path="/MOREDrCHEN" element={<MainLayout><MOREDrCHEN /></MainLayout>} />
+        <Route path="/LIVEnoFEAR" element={<MainLayout showHeader={false}><LIVEnoFEAR /></MainLayout>} />
       </Routes>
     </Router>
   );

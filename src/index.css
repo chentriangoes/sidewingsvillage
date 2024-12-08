@@ -110,7 +110,7 @@ body {
   color: silver;
 }
 
-/* Projects container */
+/* CODEisLINKs container */
 .contents-container {
   display: grid; /* Use grid layout for precise control */
   grid-template-columns: repeat(1, 1fr); /* Two boxes per row */
@@ -228,8 +228,8 @@ body {
 }
 
 .App-logo {
-  width: 160px;
-  height: 140px;
+  width: 120px;
+  height: 100px;
   object-fit: contain;
   cursor: pointer; /* Optional: gives visual feedback on hover */
   transition: transform 0.2s ease; /* Optional: add a hover effect */
@@ -237,4 +237,32 @@ body {
 
 .App-logo:hover {
   transform: scale(1.1); /* Slight zoom effect on hover */
+}
+
+/* Acknowledgement message styling */
+.acknowledgement {
+  color: goldenrod;
+  text-align: center;
+  font-size: 18px;
+  margin-top: 30px;
+}
+
+/* GIF container */
+.gif-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%; /* Full container width */
+  height: 60vh; /* Use viewport height for better responsiveness */
+  padding-top: 60px;
+}
+
+/* Responsive GIF styling */
+.responsive-gif {
+  width: 40vw; /* Relative to the viewport width */
+  max-width: 460px; /* Maximum size for larger screens */
+  height: auto; /* Maintain aspect ratio */
+  cursor: pointer; /* Interactive cursor */
+  border: none; /* No border for clean visuals */
+  border: 2px solid #ff5733;
 }

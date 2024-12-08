@@ -1,59 +1,59 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import './Project.css';
+import './CODEisLINK.css';
 import logo from '/Users/yitsun/Downloads/yitsun_chen/src/images/TAIWAN01.png';
 
 // Import images
-import Project01 from '../images/Project01.jpg';
-import Project02 from '../images/Project02.jpeg';
-import Project03 from '../images/Project03.jpg';
-import Project04 from '../images/Project04.jpg';
-import Project05 from '../images/Project05.jpg';
-import Project06 from '../images/Project06.jpg';
+import CODEisLINK01 from '../images/CODEisLINK01.jpg';
+import CODEisLINK02 from '../images/CODEisLINK02.jpeg';
+import CODEisLINK03 from '../images/CODEisLINK03.jpg';
+import CODEisLINK04 from '../images/CODEisLINK04.jpg';
+import CODEisLINK05 from '../images/CODEisLINK05.jpg';
+import CODEisLINK06 from '../images/CODEisLINK06.jpg';
 
-// Project Component
-export default function Project() {
-  const projects = useMemo(
+// CODEisLINK Component
+export default function CODEisLINK() {
+  const CODEisLINKs = useMemo(
     () => [
       {
         id: 1,
         title: 'Junglr',
-        image: Project01,
+        image: CODEisLINK01,
         link: 'https://project-2-dw.herokuapp.com/',
         code: 'https://github.com/chentriangoes/junglr',
       },
       {
         id: 2,
         title: 'Day Planner',
-        image: Project03,
+        image: CODEisLINK03,
         link: 'https://chentriangoes.github.io/ScheduledDay/',
         code: 'https://github.com/chentriangoes/ScheduledDay',
       },
       {
         id: 3,
         title: 'Coding Quiz',
-        image: Project05,
+        image: CODEisLINK05,
         link: 'https://chentriangoes.github.io/CodingChallenge/',
         code: 'https://github.com/chentriangoes/CodingChallenge',
       },
       {
         id: 4,
         title: 'Note Taker',
-        image: Project04,
+        image: CODEisLINK04,
         link: 'https://mighty-woodland-73767.herokuapp.com/notes',
         code: 'https://github.com/chentriangoes/NoteTaker',
       },
       {
         id: 5,
         title: 'Text Editor',
-        image: Project06,
+        image: CODEisLINK06,
         link: 'https://lit-cliffs-86624.herokuapp.com/',
         code: 'https://github.com/chentriangoes/textEditor',
       },
       {
         id: 6,
         title: 'Cocktail Diversifier',
-        image: Project02,
+        image: CODEisLINK02,
         link: 'https://chentriangoes.github.io/Cocktail_Diversifier/index.html',
         code: 'https://github.com/chentriangoes/Cocktail_Diversifier',
       },
@@ -62,61 +62,61 @@ export default function Project() {
   );
 
   const [linkStatus, setLinkStatus] = useState({});
-  const [currentProject, setCurrentProject] = useState(null);
+  const [currentCODEisLINK, setCurrentCODEisLINK] = useState(null);
 
   useEffect(() => {
     const today = new Date().getDay();
-    const selectedProject = projects[today % projects.length];
-    setCurrentProject(selectedProject);
-  }, [projects]);
+    const selectedCODEisLINK = CODEisLINKs[today % CODEisLINKs.length];
+    setCurrentCODEisLINK(selectedCODEisLINK);
+  }, [CODEisLINKs]);
 
   useEffect(() => {
     const checkLinks = async () => {
-      if (!currentProject) return;
+      if (!currentCODEisLINK) return;
       const status = {};
       try {
-        const response = await fetch(currentProject.link, { method: 'HEAD' });
-        status[currentProject.id] = response.ok;
+        const response = await fetch(currentCODEisLINK.link, { method: 'HEAD' });
+        status[currentCODEisLINK.id] = response.ok;
       } catch (error) {
-        status[currentProject.id] = false;
+        status[currentCODEisLINK.id] = false;
       }
       setLinkStatus(status);
     };
 
     checkLinks();
-  }, [currentProject]);
+  }, [currentCODEisLINK]);
 
-  if (!currentProject) return null;
+  if (!currentCODEisLINK) return null;
 
   return (
-    <div className="project-page">
+    <div className="CODEisLINK-page">
       {/* My Logo */}
-      <h1 className="header-style">Web-Dev
-        <Link to="/home" className="logo-container">
+      <h1 className="header-style">CODE is LINK
+        <Link to="/LIVEnoFEAR" className="logo-container">
           <img src={logo} className="App-logo" alt="Logo" />
         </Link>
       </h1>
 
       <div className="contents-container">
-        <div className="project">
-          <img src={currentProject.image} alt={`Project: ${currentProject.title}`} />
-          <div className="project-details">
+        <div className="CODEisLINK">
+          <img src={currentCODEisLINK.image} alt={`CODEisLINK: ${currentCODEisLINK.title}`} />
+          <div className="CODEisLINK-details">
             <h3>
-              {linkStatus[currentProject.id] ? (
-                <a href={currentProject.link} target="_blank" rel="noreferrer">
-                  {currentProject.title}
+              {linkStatus[currentCODEisLINK.id] ? (
+                <a href={currentCODEisLINK.link} target="_blank" rel="noreferrer">
+                  {currentCODEisLINK.title}
                 </a>
               ) : (
                 <span className="inactive-link">
-                  {currentProject.title} (Unavailable)
+                  {currentCODEisLINK.title} (Unavailable)
                 </span>
               )}
             </h3>
             <span
               className="github-link"
               onClick={() => {
-                if (linkStatus[currentProject.id]) {
-                  window.open(currentProject.code, '_blank');
+                if (linkStatus[currentCODEisLINK.id]) {
+                  window.open(currentCODEisLINK.code, '_blank');
                 }
               }}
             >

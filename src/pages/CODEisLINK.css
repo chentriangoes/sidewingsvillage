@@ -1,6 +1,6 @@
 
-/* Individual project styles */
-.project {
+/* Individual CODEisLINK styles */
+.CODEisLINK {
   width: 100%; /* Automatically adjust to fit grid cell */
   border: 2px solid #ff5733;
   border-radius: 10px;
@@ -9,37 +9,37 @@
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.project:hover {
+.CODEisLINK:hover {
   transform: translateY(-5px);
   box-shadow: 0 6px 15px rgba(255, 87, 51, 0.7);
 }
   
-  .project img {
+  .CODEisLINK img {
     width: 100%;
     height: auto;
     display: block;
   }
   
-  /* Project details section */
-  .project-details {
+  /* CODEisLINK details section */
+  .CODEisLINK-details {
     padding: 15px;
     text-align: center;
   }
   
-  .project-details h3 {
+  .CODEisLINK-details h3 {
     margin: 0 0 10px;
     font-size: 1.5rem;
     color: #ff5733;
   }
   
-  .project-details a {
+  .CODEisLINK-details a {
     text-decoration: none;
     color: #ffc107;
     font-weight: bold;
     transition: color 0.3s ease;
   }
   
-  .project-details a:hover {
+  .CODEisLINK-details a:hover {
     color: #ff5733;
   }
   
