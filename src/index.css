@@ -151,26 +151,7 @@ body {
   border: none;
 }
 
-/* Ensure responsiveness on smaller screens */
-@media (max-width: 768px) {
-  .contents-container {
-    width: 90%; /* Adjust container width for small screens */
-  }
-}
 
-/* Ensure responsiveness for very small screens */
-@media (max-width: 480px) {
-  .contents-container {
-    width: 100%; /* Full width on very small screens */
-  }
-}
-
-/* Ensure responsiveness for very small screens */
-@media (max-height: 790px) {
-  .contents-container {
-    display: none; /* Full width on very small screens */
-  }
-}
 
 /* Hamburger Menu Styling */
 .hamburger-menu {
