@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react'; // Removed useEffect since it's unused
+import React, { useState, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import './Landing.css';
 
@@ -18,12 +18,12 @@ const navItems = [
 ];
 
 export default function Landing() {
-  const [showDropdown, setShowDropdown] = useState(false); // Controls dropdown visibility
-  const [isHamburgerActive, setIsHamburgerActive] = useState(true); // Controls hamburger visibility
-  const [currentImage, setCurrentImage] = useState(jpgImage); // Tracks current background image
-  const [showLogo, setShowLogo] = useState(false); // Tracks visibility of the logo
-  const timeoutRef = useRef(null); // Ref to store the timeout ID
-  const audioRef = useRef(new Audio(gitAudio)); // Ref to handle audio playback
+  const [showDropdown, setShowDropdown] = useState(false);
+  const [isHamburgerActive, setIsHamburgerActive] = useState(true);
+  const [currentImage, setCurrentImage] = useState(jpgImage);
+  const [showLogo, setShowLogo] = useState(false);
+  const timeoutRef = useRef(null);
+  const audioRef = useRef(new Audio(gitAudio));
 
   const handleMenuToggle = () => {
     if (timeoutRef.current) {
@@ -42,8 +42,8 @@ export default function Landing() {
 
     timeoutRef.current = setTimeout(() => {
       setShowDropdown(true);
-      setShowLogo(true); // Show logo after 21 seconds
-      setCurrentImage(null); // Stop using a background image
+      setShowLogo(true);
+      setCurrentImage(null);
     }, 21000);
   };
 
@@ -59,7 +59,7 @@ export default function Landing() {
     setShowDropdown(false);
     setIsHamburgerActive(true);
     setCurrentImage(jpgImage);
-    setShowLogo(false); // Hide logo when resetting
+    setShowLogo(false);
   };
 
   return (
@@ -91,9 +91,9 @@ export default function Landing() {
           ))}
         </div>
       )}
-            <footer className="landing-footer">
-      <p>Copyright &copy; 2025. All Rights Reserved</p>
-    </footer>
+      <footer className="landing-footer">
+        <p>Copyright &copy; 2025. All Rights Reserved</p>
+      </footer>
     </div>
   );
 }

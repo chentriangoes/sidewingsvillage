@@ -1,64 +1,84 @@
 .landing-page {
   display: flex;
-  flex-direction: column; /* Stacks the children vertically */
-  justify-content: space-between; /* Pushes the footer to the bottom of the content */
-  height: auto; /* Adjust height based on content */
-  min-height: 100vh; /* Ensures it takes up the full height of the viewport if the content is smaller */
+  flex-direction: column;
+  justify-content: space-between;
+  height: auto;
+  min-height: 100vh;
   background-size: cover;
   background-position: center;
-  transition: background-image 0.5s ease; /* Smooth transition for background changes */
+  transition: background-image 0.5s ease;
 }
-  
+
 .hamburger-menu {
   position: absolute;
-  bottom: 20px; /* Moves the element to the bottom */
-  right: 50%; /* Centers it horizontally relative to the screen */
-  transform: translateX(50%); /* Adjusts the position back to center it */
+  bottom: 20px;
+  right: 50%;
+  transform: translateX(50%);
   cursor: pointer;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: space-around;
   height: 80px;
-  color: black; /* Ensure the text is visible */
+  color: black;
 }
-  
-  .dropdown-menu {
-    position: absolute;
-    top: 60px;
-    right: 20px;
-    background-color: rgba(0, 0, 0, 0.8);
-    padding: 10px;
-    border-radius: 5px;
-  }
-  
-  .dropdown-item {
-    color: #fff;
-    text-decoration: none;
-    padding: 10px 15px;
-    display: block;
-  }
-  
-  .dropdown-item:hover {
-    background-color: rgba(255, 255, 255, 0.1);
-  }
-  
-  .landing-logo {
-    position: absolute;
-    top: 50%; /* Center vertically */
-    left: 50%; /* Center horizontally */
-    transform: translate(-50%, -50%); /* Adjust centering */
-    width: 500px; /* Adjust the size as needed */
-    height: auto; /* Maintain aspect ratio */
-  }
-  
-  /* Footer Styling */
-  .landing-footer {
 
-    text-align: center; /* Centers text inside the footer */
-    padding: 10px 0; /* Adds some spacing */
-    color: silver; /* Text color */
-    font-size: 0.9em; /* Adjust text size */
-    background-color: transparent; /* Optional: ensure it remains transparent */
-    margin-top: auto; /* Push the footer to the bottom */
+.dropdown-menu {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: auto;
+  background-color: transparent;
+  padding: 10px;
+  border-radius: 5px;
+  max-width: 90%; /* Ensures it doesn't overflow on smaller screens */
+}
+
+.dropdown-item {
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 15px;
+  display: block;
+}
+
+.dropdown-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.landing-logo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 40vw; /* Dynamically scales based on viewport width */
+  max-width: 500px; /* Sets a maximum size */
+  height: auto; /* Maintains aspect ratio */
+}
+
+.landing-footer {
+  text-align: center;
+  padding: 10px 0;
+  color: silver;
+  font-size: 0.9em;
+  background-color: transparent;
+  margin-top: auto;
+}
+
+/* Media Queries for Smaller Screens */
+@media (max-width: 768px) {
+  .dropdown-menu {
+    top: 10px;
+    left: 10px;
+    padding: 8px;
+    background-color: transparent;
   }
+
+  .dropdown-item {
+    padding: 8px 10px;
+    font-size: 0.5em;
+  }
+
+  .landing-logo {
+    width: 50vw; /* Adjusts logo size for smaller screens */
+  }
+}
