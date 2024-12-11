@@ -2,7 +2,6 @@ import React, { useState, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import './Landing.css';
 
-import jpgImage from '/Users/yitsun/Downloads/yitsun_chen/src/images/Landing01.jpg';
 import gifImage from '/Users/yitsun/Downloads/yitsun_chen/src/images/Landing01.gif';
 import logo from '/Users/yitsun/Downloads/yitsun_chen/src/images/TAIWAN01.png';
 import gitAudio from '/Users/yitsun/Downloads/yitsun_chen/src/audios/Landing01.mp3';
@@ -20,7 +19,7 @@ const navItems = [
 export default function Landing() {
   const [showDropdown, setShowDropdown] = useState(false);
   const [isHamburgerActive, setIsHamburgerActive] = useState(true);
-  const [currentImage, setCurrentImage] = useState(jpgImage);
+  const [currentImage, setCurrentImage] = useState(null);
   const [showLogo, setShowLogo] = useState(false);
   const timeoutRef = useRef(null);
   const audioRef = useRef(new Audio(gitAudio));
@@ -58,7 +57,6 @@ export default function Landing() {
 
     setShowDropdown(false);
     setIsHamburgerActive(true);
-    setCurrentImage(jpgImage);
     setShowLogo(false);
   };
 
