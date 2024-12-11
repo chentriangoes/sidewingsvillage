@@ -17,9 +17,9 @@ function App() {
     <Router>
       <Routes>
         {/* Landing page for https://chentriangoes.github.io/yitsun_chen/  */}
-        <Route path="/yitsun_chen" element={<MainLayout showHeader={false}><Landing /></MainLayout>} />        
+        <Route path="/yitsun_chen" element={<MainLayout showFooter={false} showHeader={false}><Landing /></MainLayout>} />        
         {/* Landing page for https://chentriangoes.github.io/  */}
-        <Route path="/" element={<MainLayout showHeader={false}><Landing /></MainLayout>} />
+        <Route path="/" element={<MainLayout showFooter={false} showHeader={false}><Landing /></MainLayout>} />
         
         {/* Route for LIVEnoFEAR.jsx */}
         <Route path="/GOODayMITE" element={<MainLayout><GOODayMITE /></MainLayout>} />

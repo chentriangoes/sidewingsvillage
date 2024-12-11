@@ -1,9 +1,10 @@
-import React, { useState, useRef } from 'react';
+import React, { useState, useRef } from 'react'; // Removed useEffect since it's unused
 import { Link } from 'react-router-dom';
 import './Landing.css';
 
 import jpgImage from '/Users/yitsun/Downloads/yitsun_chen/src/images/Landing01.jpg';
 import gifImage from '/Users/yitsun/Downloads/yitsun_chen/src/images/Landing01.gif';
+import logo from '/Users/yitsun/Downloads/yitsun_chen/src/images/TAIWAN01.png';
 import gitAudio from '/Users/yitsun/Downloads/yitsun_chen/src/audios/Landing01.mp3';
 
 const navItems = [
@@ -17,68 +18,65 @@ const navItems = [
 ];
 
 export default function Landing() {
-  const [isMenuOpen, setIsMenuOpen] = useState(false); // Controls background change
   const [showDropdown, setShowDropdown] = useState(false); // Controls dropdown visibility
   const [isHamburgerActive, setIsHamburgerActive] = useState(true); // Controls hamburger visibility
+  const [currentImage, setCurrentImage] = useState(jpgImage); // Tracks current background image
+  const [showLogo, setShowLogo] = useState(false); // Tracks visibility of the logo
   const timeoutRef = useRef(null); // Ref to store the timeout ID
   const audioRef = useRef(new Audio(gitAudio)); // Ref to handle audio playback
 
   const handleMenuToggle = () => {
-    // Clear any existing timeout
     if (timeoutRef.current) {
       clearTimeout(timeoutRef.current);
     }
 
-    // Hide the hamburger menu immediately
     setIsHamburgerActive(false);
-    setIsMenuOpen(true);
 
-    // Start playing audio
     const audio = audioRef.current;
-    audio.loop = true; // Set audio to loop
+    audio.loop = true;
     audio.play().catch((error) => {
       console.error('Audio playback failed:', error);
     });
 
-    // Delay showing the dropdown menu by 10 seconds
+    setCurrentImage(gifImage);
+
     timeoutRef.current = setTimeout(() => {
       setShowDropdown(true);
-    }, 34000); // 10 seconds
+      setShowLogo(true); // Show logo after 21 seconds
+      setCurrentImage(null); // Stop using a background image
+    }, 21000);
   };
 
   const handleLinkClick = () => {
-    // Clear the timeout and reset state
     if (timeoutRef.current) {
       clearTimeout(timeoutRef.current);
     }
 
-    // Pause audio and reset state
     const audio = audioRef.current;
     audio.pause();
-    audio.currentTime = 0; // Reset audio to the start
+    audio.currentTime = 0;
 
-    setIsMenuOpen(false);
     setShowDropdown(false);
-    setIsHamburgerActive(true); // Show hamburger again after closing
+    setIsHamburgerActive(true);
+    setCurrentImage(jpgImage);
+    setShowLogo(false); // Hide logo when resetting
   };
 
   return (
     <div
       className="landing-page"
       style={{
-        backgroundImage: `url(${isMenuOpen ? gifImage : jpgImage})`,
+        backgroundImage: currentImage ? `url(${currentImage})` : 'none',
       }}
     >
-      {/* Hamburger Menu Icon */}
       {isHamburgerActive && (
         <div className="hamburger-menu" onClick={handleMenuToggle}>
-          <div className="bar"></div>
-          <div className="bar"></div>
-          <div className="bar"></div>
+          <div>LAND of TREE</div>
         </div>
       )}
 
-      {/* Dropdown Menu */}
+      {showLogo && <img src={logo} alt="Logo" className="landing-logo" />}
+
       {showDropdown && (
         <div className="dropdown-menu">
           {navItems.map((item, index) => (
@@ -93,6 +91,9 @@ export default function Landing() {
           ))}
         </div>
       )}
+            <footer className="landing-footer">
+      <p>Copyright &copy; 2025. All Rights Reserved</p>
+    </footer>
     </div>
   );
 }
