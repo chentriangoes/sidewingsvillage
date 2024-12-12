@@ -1,23 +1,4 @@
 
-/* Logo styles */
-.logo-container {
-  position: fixed; /* Keeps the logo fixed in place */
-  top: 10px; /* Adjust to set distance from the top */
-  left: 10px; /* Adjust to set distance from the right */
-  z-index: 1000; /* Ensures it stays above other content */
-}
-
-.App-logo {
-  width: 120px;
-  height: 100px;
-  object-fit: contain;
-  cursor: pointer; /* Optional: gives visual feedback on hover */
-  transition: transform 0.2s ease; /* Optional: add a hover effect */
-}
-
-.App-logo:hover {
-  transform: scale(1.1); /* Slight zoom effect on hover */
-}
 
 /* CODEisLINKs container */
 .contents-container {

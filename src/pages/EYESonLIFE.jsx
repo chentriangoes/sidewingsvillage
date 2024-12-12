@@ -1,8 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 
-import './EYESonLIFE.css';
-
 import logo from '/Users/yitsun/Downloads/yitsun_chen/src/images/TAIWAN01.png';
 
 // Array of video sources (src URLs)
@@ -25,7 +23,6 @@ const videoUrls = [
 ];
 
 export default function EYESonLIFE() {
-
   // Calculate the current day's video index
   const today = new Date();
   const videoIndex = today.getDate() % videoUrls.length; // Cycles through videos based on the date
@@ -33,15 +30,13 @@ export default function EYESonLIFE() {
   return (
     <div>
       <h1 className="header-style">EYES on LIFE
-      <Link to="/LIVEnoFEAR" className="logo-container">
+        <Link to="/LIVEnoFEAR" className="logo-container">
           <img src={logo} className="App-logo" alt="Logo" />
         </Link>        
       </h1>
-     <div className='contents-container'>
-      <div className="image-container">
+      <div className='contents-container'>
+        <div className="image-container">
           <iframe
-            width="560"
-            height="315"
             src={videoUrls[videoIndex]}
             title="YouTube video player of the day"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -49,7 +44,7 @@ export default function EYESonLIFE() {
             allowFullScreen
           ></iframe>
         </div>   
-        </div>
+      </div>
     </div>
   );
 }

@@ -1,8 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 
-import './HEARmeTALK.css';
-
 import logo from '/Users/yitsun/Downloads/yitsun_chen/src/images/TAIWAN01.png';
 
 // Array of video sources (src URLs)
@@ -30,8 +28,6 @@ export default function HEARmeTALK() {
      <div className='contents-container'>
       <div className="image-container">
           <iframe
-            width="560"
-            height="315"
             src={videoUrls[videoIndex]}
             title="YouTube video player of the day"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"

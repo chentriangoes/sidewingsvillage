@@ -63,8 +63,6 @@ export default function LIVEnoFEAR() {
       <div className="contents-container">
         <div className="image-container">
           <iframe
-            width="560"
-            height="315"
             src={videoUrls[videoIndex]}
             title="YouTube video player of the day"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
