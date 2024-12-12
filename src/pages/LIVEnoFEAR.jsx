@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 
-import './LIVEnoFEAR.css';
 
 // Navigation items
 const navItems = [
@@ -38,6 +37,8 @@ export default function LIVEnoFEAR() {
 
 
         {/* Hamburger Menu Icon */}
+
+        
         <div className="hamburger-menu" onClick={handleMenuToggle}>
           <span className="bar"></span>
           <span className="bar"></span>

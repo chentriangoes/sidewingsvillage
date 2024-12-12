@@ -1,8 +1,6 @@
 import React, { useState, useRef } from 'react';
 import { Link } from 'react-router-dom';
 
-import './Landing.css';
-
 import gifImage from '/Users/yitsun/Downloads/yitsun_chen/src/images/Landing01.gif';
 import logo from '/Users/yitsun/Downloads/yitsun_chen/src/images/TAIWAN01.png';
 import gitAudio from '/Users/yitsun/Downloads/yitsun_chen/src/audios/Landing01.mp3';
@@ -69,7 +67,7 @@ export default function Landing() {
       }}
     >
       {isHamburgerActive && (
-        <div className="hamburger-menu" onClick={handleMenuToggle}>
+        <div className="WebsiteName" onClick={handleMenuToggle}>
           <div>LAND of TREE</div>
         </div>
       )}
