@@ -33,17 +33,21 @@ export default function LIVEnoFEAR() {
 
   return (
     <div>
-      <h1 className="header-style">LIVE no FEAR</h1>
-
-
-        {/* Hamburger Menu Icon */}
-
-        
+      <h1 className="header-style">
         <div className="hamburger-menu" onClick={handleMenuToggle}>
           <span className="bar"></span>
           <span className="bar"></span>
           <span className="bar"></span>
-        </div> 
+        <div className="hamburger">
+          <span className="bar"></span>
+          <span className="bar"></span>
+          <span className="bar"></span></div>
+        
+        </div> LIVE no FEAR</h1>
+
+
+        {/* Hamburger Menu Icon */}
+
 
         {/* Dropdown Menu */}
         {isMenuOpen && (
@@ -61,17 +65,15 @@ export default function LIVEnoFEAR() {
           </div>
         )}
 
-      <div className="contents-container">
-        <div className="image-container">
-          <iframe
-            src={videoUrls[videoIndex]}
-            title="YouTube video player of the day"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerPolicy="strict-origin-when-cross-origin"
-            allowFullScreen
-          ></iframe>
-        </div>
-      </div>
+<div className="image-holder">
+  <iframe
+    src={videoUrls[videoIndex]}
+    title="YouTube video player of the day"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerPolicy="strict-origin-when-cross-origin"
+    allowFullScreen
+  ></iframe>
+</div>
     </div>
   );
 }
