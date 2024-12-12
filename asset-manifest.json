@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/yitsun_chen/static/css/main.4f93954a.css",
-    "main.js": "/yitsun_chen/static/js/main.0e1de4b3.js",
+    "main.css": "/yitsun_chen/static/css/main.5f59ec91.css",
+    "main.js": "/yitsun_chen/static/js/main.49b0fd1b.js",
     "static/js/453.e56c0721.chunk.js": "/yitsun_chen/static/js/453.e56c0721.chunk.js",
     "static/media/Landing01.gif": "/yitsun_chen/static/media/Landing01.640b0d6f52cef1b438ae.gif",
     "static/media/CODEisLINK01.jpg": "/yitsun_chen/static/media/CODEisLINK01.ae99210c0e51846c90ec.jpg",
@@ -19,12 +19,12 @@
     "static/media/EraserRegular.ttf": "/yitsun_chen/static/media/EraserRegular.3f8aecef660ae811b2bc.ttf",
     "static/media/SqueakyChalkSound.ttf": "/yitsun_chen/static/media/SqueakyChalkSound.e54559e91cf03edda54f.ttf",
     "index.html": "/yitsun_chen/index.html",
-    "main.4f93954a.css.map": "/yitsun_chen/static/css/main.4f93954a.css.map",
-    "main.0e1de4b3.js.map": "/yitsun_chen/static/js/main.0e1de4b3.js.map",
+    "main.5f59ec91.css.map": "/yitsun_chen/static/css/main.5f59ec91.css.map",
+    "main.49b0fd1b.js.map": "/yitsun_chen/static/js/main.49b0fd1b.js.map",
     "453.e56c0721.chunk.js.map": "/yitsun_chen/static/js/453.e56c0721.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.4f93954a.css",
-    "static/js/main.0e1de4b3.js"
+    "static/css/main.5f59ec91.css",
+    "static/js/main.49b0fd1b.js"
   ]
 }
