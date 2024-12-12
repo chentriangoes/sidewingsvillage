@@ -10,18 +10,29 @@
   opacity: 60%;
 }
 
+/* Hamburger Menu Styling */
 .hamburger-menu {
   position: absolute;
-  bottom: 20px;
-  right: 50%;
-  transform: translateX(50%);
-  cursor: pointer;
+  top: 20px;
+  right: 20px;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: space-around;
-  height: 80px;
-  color: black;
+  justify-content: space-between;
+  width: 30px;
+  height: 25px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.landing-logo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 40vw; /* Dynamically scales based on viewport width */
+  max-width: 500px; /* Sets a maximum size */
+  height: auto; /* Maintains aspect ratio */
+  padding-bottom: 20px;
 }
 
 .dropdown-menu {
@@ -44,17 +55,6 @@
 
 .dropdown-item:hover {
   background-color: rgba(255, 255, 255, 0.1);
-}
-
-.landing-logo {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 40vw; /* Dynamically scales based on viewport width */
-  max-width: 500px; /* Sets a maximum size */
-  height: auto; /* Maintains aspect ratio */
-  padding-bottom: 20px;
 }
 
 .landing-footer {

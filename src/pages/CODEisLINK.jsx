@@ -1,6 +1,8 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { Link } from 'react-router-dom';
+
 import './CODEisLINK.css';
+
 import logo from '/Users/yitsun/Downloads/yitsun_chen/src/images/TAIWAN01.png';
 
 // Import images
@@ -89,7 +91,7 @@ export default function CODEisLINK() {
   if (!currentCODEisLINK) return null;
 
   return (
-    <div className="CODEisLINK-page">
+    <div>
       {/* My Logo */}
       <h1 className="header-style">CODE is LINK
         <Link to="/LIVEnoFEAR" className="logo-container">

@@ -1,6 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 
+import './KEEPtwRICH.css';
+
 import logo from '/Users/yitsun/Downloads/yitsun_chen/src/images/TAIWAN01.png';
 
 // Array of video sources (src URLs)

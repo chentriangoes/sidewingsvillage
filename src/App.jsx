@@ -29,7 +29,7 @@ function App() {
         <Route path="/KEEPtwRICH" element={<MainLayout><KEEPtwRICH /></MainLayout>} />
         <Route path="/OPENtoWORK" element={<MainLayout><OPENtoWORK /></MainLayout>} />
         <Route path="/MOREDrCHEN" element={<MainLayout><MOREDrCHEN /></MainLayout>} />
-        <Route path="/LIVEnoFEAR" element={<MainLayout showHeader={false}><LIVEnoFEAR /></MainLayout>} />
+        <Route path="/LIVEnoFEAR" element={<MainLayout><LIVEnoFEAR /></MainLayout>} />
       </Routes>
     </Router>
   );

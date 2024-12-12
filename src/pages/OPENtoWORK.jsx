@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 
+import './OPENtoWORK.css';
+
 import Career from '../downloads/CV_Yi-Tsun.pdf';
 import portraitGif from '/Users/yitsun/Downloads/yitsun_chen/src/images/portrait-sketch-1.gif';
 import logo from '/Users/yitsun/Downloads/yitsun_chen/src/images/TAIWAN01.png';

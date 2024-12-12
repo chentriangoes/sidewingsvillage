@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 
+import './MOREDrCHEN.css';
+
 import Yitsun_PhD from '/Users/yitsun/Downloads/yitsun_chen/src/images/YITSUNCHEN_PHD.jpeg';
 import logo from '/Users/yitsun/Downloads/yitsun_chen/src/images/TAIWAN01.png';
 

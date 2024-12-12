@@ -27,7 +27,7 @@ export default function Navbar() {
 
   return (
     <nav className='navbar'>
-        <ul className='flex items-center justify-center'>
+        <ul>
             {/*<li style={liStyle}><img src={logo} className="App-logo" alt="logo" /></li>
 
             {navItems.map((item) => {

@@ -1,5 +1,6 @@
 import React, { useState, useRef } from 'react';
 import { Link } from 'react-router-dom';
+
 import './Landing.css';
 
 import gifImage from '/Users/yitsun/Downloads/yitsun_chen/src/images/Landing01.gif';
@@ -43,7 +44,7 @@ export default function Landing() {
       setShowDropdown(true);
       setShowLogo(true);
       setCurrentImage(null);
-    }, 21000);
+    }, 3000); //3 seconds
   };
 
   const handleLinkClick = () => {
