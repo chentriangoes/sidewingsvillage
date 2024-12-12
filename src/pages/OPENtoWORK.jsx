@@ -1,8 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 
-import './OPENtoWORK.css';
-
 import Career from '../downloads/CV_Yi-Tsun.pdf';
 import portraitGif from '/Users/yitsun/Downloads/yitsun_chen/src/images/portrait-sketch-1.gif';
 import logo from '/Users/yitsun/Downloads/yitsun_chen/src/images/TAIWAN01.png';
@@ -34,7 +32,8 @@ export default function OPENtoWORK() {
     <div>
       <h1 className="header-style">OPEN to WORK<Link to="/LIVEnoFEAR" className="logo-container">
         <img src={logo} className="App-logo" alt="Logo" />
-      </Link></h1>
+      </Link>
+      </h1>
       <div className="gif-container">
         <img
           className="responsive-gif"
