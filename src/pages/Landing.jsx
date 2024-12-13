@@ -13,6 +13,7 @@ const navItems = [
   { title: 'KEEP tw RICH', link: '/KEEPtwRICH' },
   { title: 'OPEN to WORK', link: '/OPENtoWORK' },
   { title: 'MORE Dr CHEN', link: '/MOREDrCHEN' },
+  { title: 'FREE ur MIND', link: '/FREEurMIND' },
 ];
 
 export default function Landing() {
