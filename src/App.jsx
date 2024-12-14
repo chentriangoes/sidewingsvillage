@@ -11,7 +11,7 @@ import KEEPtwRICH from "./pages/KEEPtwRICH";
 import OPENtoWORK from "./pages/OPENtoWORK";
 import MOREDrCHEN from "./pages/MOREDrCHEN";
 import LIVEnoFEAR from "./pages/LIVEnoFEAR";
-import FREEurMIND from './pages/FREEurMIND';
+import BLOWurMIND from './pages/BLOWurMIND';
 
 function App() {
   return (
@@ -30,8 +30,8 @@ function App() {
         <Route path="/KEEPtwRICH" element={<MainLayout><KEEPtwRICH /></MainLayout>} />
         <Route path="/OPENtoWORK" element={<MainLayout><OPENtoWORK /></MainLayout>} />
         <Route path="/MOREDrCHEN" element={<MainLayout><MOREDrCHEN /></MainLayout>} />
-        <Route path="/LIVEnoFEAR" element={<MainLayout><LIVEnoFEAR /></MainLayout>} />
-        <Route path="/FREEurMIND" element={<MainLayout showFooter={false} showHeader={false}><FREEurMIND /></MainLayout>} />
+        <Route path="/LIVEnoFEAR" element={<MainLayout showFooter={false} showHeader={false}><LIVEnoFEAR /></MainLayout>} />
+        <Route path="/BLOWurMIND" element={<MainLayout showFooter={false} showHeader={false}><BLOWurMIND /></MainLayout>} />
       </Routes>
     </Router>
   );

@@ -111,205 +111,130 @@ body {
   }
 }
 
-/*EYESonLIFE, GOODayMITE, HEARTmeTALK, KEEPtwRICH LIVEnoFEAR Syle*/
-
-.contents-container {
-  display: grid; /* Use grid layout for precise control */
-  grid-template-columns: repeat(1, 1fr); /* Two boxes per row */
-  gap: 20px; /* Spacing between boxes */
-  padding: 20px;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 69%;
-  transform: translate(-50%, -50%);
-  max-height: calc(80vh - 100px); /* Allow flexibility based on viewport height */
-  overflow-y: auto; /* Enable vertical scrolling */
-  background-color: transparent; /* Container background color */
-  border-radius: 8px;
-  /*box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);*/
-}
-
-/* For responsive video scaling */
-.image-container {
-position: relative;
-width: 100%;
-padding-top: 56.25%; /* Maintain 16:9 aspect ratio */
-height: 0;
-overflow: hidden;
-background: transparent;
-border-radius: 8px;
-}
-
-.image-container iframe {
-position: absolute;
-top: 0;
-left: 0;
-width: 100%;
-height: 100%;
-border: none;
-}
-
-/* Media query for larger video on mobile devices */
-@media (max-width: 768px) {
-  .image-container {
-    padding-top: 75%; /* Slightly larger height for a more immersive view */
-    border-width: 3px; /* Thicker border for better visibility */
-    height: 200px;
-  }
-  }
-
-  /*LIVE no FEAR*/
-  .image-holder {
-    position: relative;
-    width: 100%;
-    padding-top: 56.25%; /* Maintain 16:9 aspect ratio */
-    height: 0;
-    overflow: hidden;
-    background: transparent;
-    border-radius: 8px;
-    }
-
-  .image-holder iframe {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      border: none;
-      }
 
 
-  /* Media query for larger video on mobile devices */
-@media (max-width: 768px) {
-  .image-holder {
-    padding-top: 75%; /* Slightly larger height for a more immersive view */
-    border-width: 3px; /* Thicker border for better visibility */
-    top: 200px;
-  }
-  }
 
-  /* Adjusted Hamburger Menu Styling */
-.hamburger-menu {
-  position: absolute;
-  right: 30px;
+
+
+
+/*LIVEnoFEAR as HOME and BLOWurMIND Style*/
+/* FREEurMINDSTYLE */
+
+.page-container {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  width: 30px;
-  height: 25px;
-  cursor: pointer;
-  z-index: 10;
+  height: 100vh;
+  margin: 0;
 }
 
-.hamburger {
-  position: absolute;
-  right: 240px;
+/* Logo styles */
+.TAIWAN-logo-container {
+position: fixed; /* Keeps the logo fixed in place */
+top: 10px; /* Adjust to set distance from the top */
+left: 10px; /* Adjust to set distance from the right */
+z-index: 1000; /* Ensures it stays above other content */
+}
+
+.TAIWAN-logo {
+width: 120px;
+height: 100px;
+object-fit: contain;
+cursor: pointer; /* Optional: gives visual feedback on hover */
+transition: transform 0.2s ease; /* Optional: add a hover effect */
+}
+
+.TAIWAN-logo:hover {
+transform: scale(1.1); /* Slight zoom effect on hover */
+}
+
+.header {
   display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  width: 30px;
-  height: 25px;
-  cursor: pointer;
-  z-index: 10;
+  justify-content: center;
+  align-items: center;
+  padding: 0 20px;
+  background-color: black;
 }
 
-.hamburger-menu .bar {
-  width: 100%;
-  height: 3px;
-  background-color: white;
-  border-radius: 2px;
-  cursor: pointer;
-  transition: all 0.3s ease;
-}
-
-/* Landing, LIVEnoFEAR Style*/
-
-.dropdown-menu {
-  position: absolute;
-  top: 10px;
-  left: 10px;
-  right: auto;
-  background-color: transparent;
-  padding: 10px;
-  border-radius: 5px;
-  max-width: 90%; /* Ensures it doesn't overflow on smaller screens */
-  color: white;
-}
-
-.dropdown-item {
-  text-decoration: none;
-  color: white;
-  padding: 8px 15px;
-  display: block;
-}
-
-.dropdown-item:hover {
-  background-color: rgba(255, 255, 255, 0.1);
-}
-
-/* Media Queries for Smaller Screens */
-@media (max-width: 768px) {
-  .dropdown-menu {
-    top: 10px;
-    left: 10px;
-    padding: 8px;
-    background-color: transparent;
-  }
-
-  .dropdown-item {
-    padding: 8px 10px;
-    font-size: 0.5em;
-  }
-
-  .landing-logo {
-    width: 50vw; /* Adjusts logo size for smaller screens */
-  }
-}
-
-.landing-page {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  height: auto;
-  min-height: 100vh;
-  background-size: cover;
-  background-position: center;
-  transition: background-image 0.5s ease;
-  opacity: 60%;
-}
-
-/* Hamburger Menu Styling */
-.WebsiteName {
-  position: absolute;
-  top: 20px;
-  right: 20px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  width: 30px;
-  height: 25px;
-  cursor: pointer;
-  z-index: 10;
-  color: white;
-}
-
-.landing-logo {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 40vw; /* Dynamically scales based on viewport width */
-  max-width: 500px; /* Sets a maximum size */
-  height: auto; /* Maintains aspect ratio */
-  padding-bottom: 20px;
-}
-
-.landing-footer {
+.heading {
+  font-size: 24px;
+  font-weight: bold;
   text-align: center;
-  padding: 10px 0;
-  color: silver;
-  font-size: 0.9em;
+  margin: 0;
+  color: white;
+  margin-left: auto; /* Push the heading to the right */
+  margin-right: auto; /* Move the heading slightly to the left */
+  background-color: blue;
+}
+
+/* X-Scroll-Menu */
+.X-Scroll-Bar {
+display: flex;
+position: sticky;
+border-radius: 5px;
+color: white;
+width: 100%;
+background-color: transparent;
+overflow-x: auto; /* Enable horizontal scrolling */
+white-space: nowrap; /* Prevent items from wrapping */
+scroll-behavior: smooth; /* Smooth scrolling experience */
+background-color: red;
+}
+
+.X-Scroll-Bar::-webkit-scrollbar {
+height: 8px; /* Customize scrollbar height */
+}
+
+.X-Scroll-Bar::-webkit-scrollbar-thumb {
+background-color: rgba(255, 255, 255, 0.5); /* Style scrollbar thumb */
+border-radius: 5px;
+}
+
+.X-Scroll-Bar::-webkit-scrollbar-track {
+background-color: rgba(0, 0, 0, 0.2); /* Style scrollbar track */
+}
+
+.X-Scroll-Bar-Item {
+text-decoration: none;
+color: white;
+padding: 8px 15px;
+flex-shrink: 0; /* Prevent items from shrinking */
+font-size: smaller;
+}
+
+.X-Scroll-Bar-Item:hover {
+background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Video Container CSS*/
+.contents-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.video {
+  width: 100%;
+  max-width: 800px;
+  height: 450px;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Acknowledgemet as Footer*/ 
+.acknowledgement {
+  text-align: center;
+  padding: 10px;
   background-color: transparent;
-  margin-top: auto;
+  font-size: 14px;
+  color: #555;
+  box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.contents-container .TAIWAN-logo {
+  width: 50%;
+  height: 50%;
 }

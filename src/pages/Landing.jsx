@@ -1,10 +1,9 @@
-import React, { useState, useRef } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 
-import gifImage from '/Users/yitsun/Downloads/yitsun_chen/src/images/Landing01.gif';
 import logo from '/Users/yitsun/Downloads/yitsun_chen/src/images/TAIWAN01.png';
-import gitAudio from '/Users/yitsun/Downloads/yitsun_chen/src/audios/Landing01.mp3';
 
+// Navigation items
 const navItems = [
   { title: 'GOOD ay MITE', link: '/GOODayMITE' },
   { title: 'EYES on LIFE', link: '/EYESonLIFE' },
@@ -13,83 +12,50 @@ const navItems = [
   { title: 'KEEP tw RICH', link: '/KEEPtwRICH' },
   { title: 'OPEN to WORK', link: '/OPENtoWORK' },
   { title: 'MORE Dr CHEN', link: '/MOREDrCHEN' },
-  { title: 'FREE ur MIND', link: '/FREEurMIND' },
+  { title: 'BLOW ur MIND', link: '/BLOWurMIND' },
 ];
 
-export default function Landing() {
-  const [showDropdown, setShowDropdown] = useState(false);
-  const [isHamburgerActive, setIsHamburgerActive] = useState(true);
-  const [currentImage, setCurrentImage] = useState(null);
-  const [showLogo, setShowLogo] = useState(false);
-  const timeoutRef = useRef(null);
-  const audioRef = useRef(new Audio(gitAudio));
+// Array of video sources (src URLs)
 
+export default function LIVEnoFEAR() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  // Toggle menu visibility on click
   const handleMenuToggle = () => {
-    if (timeoutRef.current) {
-      clearTimeout(timeoutRef.current);
-    }
-
-    setIsHamburgerActive(false);
-
-    const audio = audioRef.current;
-    audio.loop = true;
-    audio.play().catch((error) => {
-      console.error('Audio playback failed:', error);
-    });
-
-    setCurrentImage(gifImage);
-
-    timeoutRef.current = setTimeout(() => {
-      setShowDropdown(true);
-      setShowLogo(true);
-      setCurrentImage(null);
-    }, 3000); //3 seconds
-  };
-
-  const handleLinkClick = () => {
-    if (timeoutRef.current) {
-      clearTimeout(timeoutRef.current);
-    }
-
-    const audio = audioRef.current;
-    audio.pause();
-    audio.currentTime = 0;
-
-    setShowDropdown(false);
-    setIsHamburgerActive(true);
-    setShowLogo(false);
+    setIsMenuOpen((prev) => !prev);
   };
 
   return (
-    <div
-      className="landing-page"
-      style={{
-        backgroundImage: currentImage ? `url(${currentImage})` : 'none',
-      }}
-    >
-      {isHamburgerActive && (
-        <div className="WebsiteName" onClick={handleMenuToggle}>
-          <div>LAND of TREE</div>
-        </div>
-      )}
+    <div className="page-container">
 
-      {showLogo && <img src={logo} alt="Logo" className="landing-logo" />}
+      <header className="header">
+        <h1 className="heading">CARE of ROOT</h1>
+      </header>
+      
+      <div>
+           {isMenuOpen && (
+                <div className="X-Scroll-Bar">
+                   {navItems.map((item, index) => (
+                                <Link
+                                  key={index}
+                                  to={item.link}
+                                  className="X-Scroll-Bar-Item"
+                                  onClick={() => setIsMenuOpen(false)} // Close menu on link click
+                                >
+                                  {item.title}
+                                </Link>
+                              ))} 
+                </div>
+                                      )}
+      </div>                          
 
-      {showDropdown && (
-        <div className="dropdown-menu">
-          {navItems.map((item, index) => (
-            <Link
-              key={index}
-              to={item.link}
-              className="dropdown-item"
-              onClick={handleLinkClick}
-            >
-              {item.title}
-            </Link>
-          ))}
-        </div>
-      )}
-      <footer className="landing-footer">
+      <main className="contents-container">
+
+             <img src={logo} className="TAIWAN-logo" onClick={handleMenuToggle} alt="TAIWAN Logo" />
+
+      </main>
+      <footer className="acknowledgement">
+        <p>Thank you for visiting my page!</p>
         <p>Copyright &copy; 2025. All Rights Reserved</p>
       </footer>
     </div>

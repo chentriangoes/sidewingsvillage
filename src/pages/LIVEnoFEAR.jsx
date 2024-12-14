@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 
-
 // Navigation items
 const navItems = [
   { title: 'GOOD ay MITE', link: '/GOODayMITE' },
@@ -11,7 +10,7 @@ const navItems = [
   { title: 'KEEP tw RICH', link: '/KEEPtwRICH' },
   { title: 'OPEN to WORK', link: '/OPENtoWORK' },
   { title: 'MORE Dr CHEN', link: '/MOREDrCHEN' },
-  { title: 'FREE ur MIND', link: '/FREEurMIND' },
+  { title: 'BLOW ur MIND', link: '/BLOWurMIND' },
 ];
 
 // Array of video sources (src URLs)
@@ -33,48 +32,43 @@ export default function LIVEnoFEAR() {
   const videoIndex = today.getDate() % videoUrls.length; // Cycles through videos based on the date
 
   return (
-    <div>
-      <h1 className="header-style">
-        <div className="hamburger-menu" onClick={handleMenuToggle}>
-          <span className="bar"></span>
-          <span className="bar"></span>
-          <span className="bar"></span>
-        <div className="hamburger">
-          <span className="bar"></span>
-          <span className="bar"></span>
-          <span className="bar"></span></div>
-        
-        </div> LIVE no FEAR</h1>
+    <div className="page-container">
 
+      <header className="header">
+        <h1 className="heading" onClick={handleMenuToggle}>LIVE no FEAR</h1>
+      </header>
+      
+      <div>
+           {isMenuOpen && (
+                <div className="X-Scroll-Bar">
+                   {navItems.map((item, index) => (
+                                <Link
+                                  key={index}
+                                  to={item.link}
+                                  className="X-Scroll-Bar-Item"
+                                  onClick={() => setIsMenuOpen(false)} // Close menu on link click
+                                >
+                                  {item.title}
+                                </Link>
+                              ))} 
+                </div>
+                                      )}
+      </div>                          
 
-        {/* Hamburger Menu Icon */}
-
-
-        {/* Dropdown Menu */}
-        {isMenuOpen && (
-          <div className="dropdown-menu">
-            {navItems.map((item, index) => (
-              <Link
-                key={index}
-                to={item.link}
-                className="dropdown-item"
-                onClick={() => setIsMenuOpen(false)} // Close menu on link click
-              >
-                {item.title}
-              </Link>
-            ))}
-          </div>
-        )}
-
-<div className="image-holder">
-  <iframe
-    src={videoUrls[videoIndex]}
-    title="YouTube video player of the day"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    referrerPolicy="strict-origin-when-cross-origin"
-    allowFullScreen
-  ></iframe>
-</div>
+      <main className="contents-container">
+        <iframe
+          className="video"
+          src={videoUrls[videoIndex]}
+          title="YouTube video"
+          frameBorder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowFullScreen
+        ></iframe>
+      </main>
+      <footer className="acknowledgement">
+        <p>Thank you for visiting my page!</p>
+        <p>Copyright &copy; 2025. All Rights Reserved</p>
+      </footer>
     </div>
   );
 }
