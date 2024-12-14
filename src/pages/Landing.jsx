@@ -61,7 +61,7 @@ export default function LIVEnoFEAR() {
     >
       <header className="header">
         {!showGif && !showLogo && (
-          <h1 className="heading" onClick={handleHeaderClick}>
+          <h1 className="heading" id="careofroot" onClick={handleHeaderClick}>
             CARE of ROOT
           </h1>
         )}
@@ -69,14 +69,15 @@ export default function LIVEnoFEAR() {
 
       <main className="contents-container">
         {showLogo && (
+         <div className="logo-wrapper">
           <img
             src={logo}
             className="TAIWAN-logo"
             onClick={handleLogoClick}
             alt="TAIWAN Logo"
           />
+          </div>
         )}
-
         {isMenuOpen && (
           <div className="X-Scroll-Bar">
             {navItems.map((item, index) => (
