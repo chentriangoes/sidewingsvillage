@@ -25,7 +25,7 @@ function App() {
         {/* Route for LIVEnoFEAR.jsx */}
         <Route path="/GOODayMITE" element={<MainLayout><GOODayMITE /></MainLayout>} />
         <Route path="/EYESonLIFE" element={<MainLayout><EYESonLIFE /></MainLayout>} />
-        <Route path="/CODEisLINK" element={<MainLayout><CODEisLINK /></MainLayout>} />
+        <Route path="/CODEisLINK" element={<MainLayout showFooter={false} showHeader={false}><CODEisLINK /></MainLayout>} />
         <Route path="/HEARmeTALK" element={<MainLayout><HEARmeTALK /></MainLayout>} />
         <Route path="/KEEPtwRICH" element={<MainLayout><KEEPtwRICH /></MainLayout>} />
         <Route path="/OPENtoWORK" element={<MainLayout><OPENtoWORK /></MainLayout>} />

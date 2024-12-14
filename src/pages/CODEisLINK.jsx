@@ -1,8 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 
-
-
 import logo from '/Users/yitsun/Downloads/yitsun_chen/src/images/TAIWAN01.png';
 
 // Import images
@@ -91,18 +89,26 @@ export default function CODEisLINK() {
   if (!currentCODEisLINK) return null;
 
   return (
-    <div>
-      {/* My Logo */}
-      <h1 className="header-style">CODE is LINK
-        <Link to="/LIVEnoFEAR" className="logo-container">
-          <img src={logo} className="App-logo" alt="Logo" />
-        </Link>
-      </h1>
+    <div className="page-container">
 
-      <div className="contents-container">
-        <div className="CODEisLINK">
-          <img src={currentCODEisLINK.image} alt={`CODEisLINK: ${currentCODEisLINK.title}`} />
+          <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
+             <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
+          </Link>
+
+      <header className="header">
+        <h1 className="heading">CODE is LINK</h1>
+      </header>
+
+      <main className="contents-container">
+
+          <img 
+             className="contents"
+             src={currentCODEisLINK.image}
+             alt={`CODEisLINK: ${currentCODEisLINK.title}`} 
+             />
+
           <div className="CODEisLINK-details">
+            
             <h3>
               {linkStatus[currentCODEisLINK.id] ? (
                 <a href={currentCODEisLINK.link} target="_blank" rel="noreferrer">
@@ -114,6 +120,7 @@ export default function CODEisLINK() {
                 </span>
               )}
             </h3>
+            
             <span
               className="github-link"
               onClick={() => {
@@ -124,9 +131,16 @@ export default function CODEisLINK() {
             >
               GitHub Code
             </span>
+
           </div>
-        </div>
-      </div>
+    
+
+      </main>
+      <footer className="acknowledgement">
+        <p>Thank you for visiting my page!</p>
+        <p>Copyright &copy; 2025. All Rights Reserved</p>
+      </footer>
+
     </div>
   );
 }

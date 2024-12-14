@@ -19,14 +19,14 @@ body {
 
 
 /* GIF container */
-.gif-container {
+/*.gif-container {
   display: flex;
   justify-content: center;
   align-items: center;
   width: 100%; /* Full container width */
-  height: 60vh; /* Use viewport height for better responsiveness */
-  padding-top: 100px;
-}
+/*  height: 60vh; /* Use viewport height for better responsiveness */
+/*  padding-top: 100px;
+}*/
 
 /* Responsive GIF styling */
 .responsive-gif {
@@ -35,7 +35,6 @@ body {
   height: 100%; /* Maintain aspect ratio */
   cursor: pointer; /* Interactive cursor */
   border: none; /* No border for clean visuals */
-  border: 2px solid #ff5733;
 }
 
 /* Media Queries for Smaller Screens */
@@ -61,13 +60,6 @@ body {
   height: 120px;
   margin-bottom: 180px;
 }
-}
-
-@media (max-width: 768px) {
-  .App-logo {
-    width: 90px;
-    height: 69px;
-  }
 }
 
 
@@ -184,7 +176,7 @@ background-color: rgba(255, 255, 255, 0.1);
   padding: 20px;
 }
 
-.video {
+.contents {
   width: 100%;
   max-width: 800px;
   height: 450px;
@@ -245,3 +237,46 @@ background-color: rgba(255, 255, 255, 0.1);
   border-radius:250px;
   font-size:80px;
   text-align:center;*/
+
+
+  /* CODEisLINK details section */
+  .CODEisLINK-details {
+    padding: 15px;
+    text-align: center;
+  }
+
+  .CODEisLINK-details h3 {
+    margin: 0 0 10px;
+    font-size: 1.5rem;
+    color: #ff5733;
+  }
+
+  .CODEisLINK-details a {
+    text-decoration: none;
+    color: #ffc107;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+
+  .CODEisLINK-details a:hover {
+    color: #ff5733;
+  }
+
+  /* GitHub link styles */
+  .github-link {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 1rem;
+    color: #6c757d;
+    cursor: pointer;
+  }
+
+  .github-link:hover {
+    color: #ffc107;
+  }
+
+  .inactive-link {
+    color: gray;
+    text-decoration: none;
+    cursor: not-allowed;
+  }

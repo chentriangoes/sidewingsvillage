@@ -57,7 +57,7 @@ export default function LIVEnoFEAR() {
 
       <main className="contents-container">
         <iframe
-          className="video"
+          className="contents"
           src={videoUrls[videoIndex]}
           title="YouTube video"
           frameBorder="0"

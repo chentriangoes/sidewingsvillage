@@ -18,7 +18,7 @@ const FREEurMIND = () => {
 
       <main className="contents-container">
         <iframe
-          className="video"
+          className="contents"
           src="https://www.youtube.com/embed/dQw4w9WgXcQ"
           title="YouTube video"
           frameBorder="0"

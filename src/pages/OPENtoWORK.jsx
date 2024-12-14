@@ -29,21 +29,31 @@ export default function OPENtoWORK() {
   };
 
   return (
-    <div>
-      <h1 className="header-style">OPEN to WORK<Link to="/LIVEnoFEAR" className="logo-container">
-        <img src={logo} className="App-logo" alt="Logo" />
-      </Link>
-      </h1>
-      <div className="gif-container">
+    <div className="page-container">
+
+          <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
+             <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
+          </Link>
+
+      <header className="header">
+        <h1 className="heading">OPEN to WORK</h1>
+      </header>       
+
+      <main className="contents-container">
         <img
-          className="responsive-gif"
+          className="responsive-gif" //check if I can use contents as className
           src={portraitGif}
           alt="Download CV"
           onClick={handleDownload} // Trigger the download only when the GIF is clicked
           role="button" // Accessibility for the GIF
         />
-      </div>
+      </main>
       {downloaded && <p className="acknowledgement">Thank you and have fun!</p>}
+
+      <footer className="acknowledgement">
+        <p>Thank you for visiting my page!</p>
+        <p>Copyright &copy; 2025. All Rights Reserved</p>
+      </footer>
     </div>
   );
 }
