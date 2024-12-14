@@ -68,18 +68,19 @@ export default function LIVEnoFEAR() {
       </header>
 
       <main className="contents-container">
+
         {showLogo && (
-         <div className="logo-wrapper">
+  
           <img
             src={logo}
             className="TAIWAN-logo"
             onClick={handleLogoClick}
             alt="TAIWAN Logo"
           />
-          </div>
         )}
-        {isMenuOpen && (
-          <div className="X-Scroll-Bar">
+
+      {isMenuOpen && (
+          <div className="X-Scroll-Bar" id="test">
             {navItems.map((item, index) => (
               <Link
                 key={index}

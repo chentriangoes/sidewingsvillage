@@ -213,18 +213,18 @@ background-color: rgba(255, 255, 255, 0.1);
   cursor: pointer;
 }
 
-.logo-wrapper .TAIWAN-logo {
-  width: 240px;
-  height: 180px;
+.contents-container .TAIWAN-logo {
+  width: 55%;
+  height: 55%;
   object-fit: contain;
   cursor: pointer; /* Optional: gives visual feedback on hover */
   transition: transform 0.2s ease; /* Optional: add a hover effect */
   }
 
-.contents-container .X-Scroll-Bar {
-  width: 50%;
+#test {
   background-color: rgb(230, 0, 255);
-}
+  position:relative;
+};
 
 /*.logo-wrapper .TAIWAN-logo {
   width: auto; /* Allow width to adjust dynamically */
@@ -237,3 +237,11 @@ background-color: rgba(255, 255, 255, 0.1);
 /*  cursor: pointer; /* Optional: gives visual feedback on hover */
 /*  transition: transform 0.2s ease; /* Optional: add a hover effect 
 }*/
+
+
+/* margin:auto;   
+  width:500px;
+  height:500px;
+  border-radius:250px;
+  font-size:80px;
+  text-align:center;*/
