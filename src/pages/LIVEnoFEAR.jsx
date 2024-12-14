@@ -35,7 +35,7 @@ export default function LIVEnoFEAR() {
     <div className="page-container">
 
       <header className="header">
-        <h1 className="heading" onClick={handleMenuToggle}>LIVE no FEAR</h1>
+        <h1 className="heading" id="livenofear" onClick={handleMenuToggle}>LIVE no FEAR</h1>
       </header>
       
       <div>

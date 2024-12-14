@@ -17,39 +17,6 @@ body {
   font-style: normal;
 }
 
-/* MOREDrCHEN, OPENtoWORK Style*/
-.header-style {
-  padding-right: 80px;
-  padding-top: 30px;
-  text-align: right;
-  font-size: 22px;
-  font-weight: 800;
-  color: silver;
-}
-
-.header-style:hover {
-  color: goldenrod;
-}
-
-/* Logo styles */
-.logo-container {
-  position: fixed; /* Keeps the logo fixed in place */
-  top: 10px; /* Adjust to set distance from the top */
-  left: 10px; /* Adjust to set distance from the right */
-  z-index: 1000; /* Ensures it stays above other content */
-}
-
-.App-logo {
-  width: 120px;
-  height: 100px;
-  object-fit: contain;
-  cursor: pointer; /* Optional: gives visual feedback on hover */
-  transition: transform 0.2s ease; /* Optional: add a hover effect */
-}
-
-.App-logo:hover {
-  transform: scale(1.1); /* Slight zoom effect on hover */
-}
 
 /* GIF container */
 .gif-container {
@@ -165,6 +132,14 @@ transform: scale(1.1); /* Slight zoom effect on hover */
   margin-left: auto; /* Push the heading to the right */
   margin-right: auto; /* Move the heading slightly to the left */
   background-color: blue;
+}
+
+#livenofear {
+  cursor: pointer;
+}
+
+.heading:hover {
+  color: goldenrod;
 }
 
 /* X-Scroll-Menu */
