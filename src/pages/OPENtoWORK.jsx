@@ -41,12 +41,14 @@ export default function OPENtoWORK() {
                       <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
                       </Link>
                       </div>
-            </div>         
+            </div>      
+                          
             
       <main className="contents-container">
               <a href="https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e2dd8852-2dd2-41db-b645-a7d8c7637c5d/content" target="_blank" rel="noreferrer">
                    Narrativising AIDS
                 </a>
+                {downloaded && <p className="thankyou">Thank you and have fun!</p>}
         <img
           className="contents"//check if I can use contents as className
           src={portraitGif}
@@ -55,8 +57,6 @@ export default function OPENtoWORK() {
           role="button" // Accessibility for the GIF
         />
       </main>
-
-      {downloaded && <p className="thankyou">Thank you and have fun!</p>}
 
       <footer className="acknowledgement">
         <p>Thank you for visiting my page!</p>

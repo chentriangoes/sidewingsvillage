@@ -52,6 +52,26 @@ export default function LIVEnoFEAR() {
         ))}
       </div>
 
+      <div class="ticker-wrap">
+  <div class="ticker">
+    <span class="item-collection-1">
+      <span class="item">I SUPPORT TAIWAN INDEPENDENCE! ➜</span>
+      <span class="item">TRUMP is a CONVICTED FELON! ➜</span>
+      <span class="item">ELON is an IDIOT! - NO CURE! ➜</span>
+      <span class="item">UPDATED WEBPAGE LAUNCH - Out Now! ➜</span>
+    </span>
+    <span class="item-collection-2">
+      <span class="item">HEY HEY HO HO XIJINGPIN HAS GOT - TO GO! ➜</span>
+      <span class="item">SANTA is COMING AFTER - YOU! ➜</span>
+      <span class="item">REAL NEWS CENTRE - Out NOW! ➜</span>
+      <span class="item">HEALTH for ALL - UN for TAIWAN! ➜</span>
+    </span>
+  </div>
+</div>  
+
+
+      
+
       <main className="contents-container">
         <a
           href="https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e2dd8852-2dd2-41db-b645-a7d8c7637c5d/content"
