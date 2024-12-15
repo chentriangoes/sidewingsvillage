@@ -43,8 +43,13 @@ export default function EYESonLIFE() {
             </div> 
 
       <main className='contents-container'>
+
+                <a href="https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e2dd8852-2dd2-41db-b645-a7d8c7637c5d/content" target="_blank" rel="noreferrer">
+                   Narrativising AIDS
+                </a>
+
           <iframe
-            className="contents"          
+            className="contents"       
             src={videoUrls[videoIndex]}
             title="YouTube video player of the day"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"

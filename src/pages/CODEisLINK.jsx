@@ -17,10 +17,10 @@ export default function CODEisLINK() {
     () => [
       {
         id: 1,
-        title: 'Junglr',
+        title: 'Junglr.',
         image: CODEisLINK01,
         link: 'https://project-2-dw.herokuapp.com/',
-        code: 'https://github.com/chentriangoes/junglr',
+        code: 'https://github.com/chentriangoes/junglr.',
       },
       {
         id: 2,
@@ -104,15 +104,7 @@ export default function CODEisLINK() {
             </div>    
             
       <main className="contents-container">
-
-          <img 
-             className="contents"
-             src={currentCODEisLINK.image}
-             alt={`CODEisLINK: ${currentCODEisLINK.title}`} 
-             />
-
-          <div className="CODEisLINK-details">
-            
+        <div>
             <h3>
               {linkStatus[currentCODEisLINK.id] ? (
                 <a href={currentCODEisLINK.link} target="_blank" rel="noreferrer">
@@ -124,19 +116,27 @@ export default function CODEisLINK() {
                 </span>
               )}
             </h3>
+
+          <img 
+             className="contents"
+             src={currentCODEisLINK.image}
+             alt={`CODEisLINK: ${currentCODEisLINK.title}`} 
+             />
+
+          <div className="CODEisLINK-details">
             
             <span
               className="github-link"
-              onClick={() => {
-                if (linkStatus[currentCODEisLINK.id]) {
+              onClick={() => {        
                   window.open(currentCODEisLINK.code, '_blank');
-                }
               }}
             >
               GitHub Code
             </span>
-
+            </div>
           </div>
+
+
     
 
       </main>

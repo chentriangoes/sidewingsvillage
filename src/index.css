@@ -175,6 +175,8 @@ background-color: rgba(255, 255, 255, 0.1);
   align-items: center;
   justify-content: center;
   padding: 20px;
+  color: #d9dcd6;
+  background-color: #ff5733;
 }
 
 .contents {
@@ -234,28 +236,31 @@ background-color: rgba(255, 255, 255, 0.1);
   font-size:80px;
   text-align:center;*/
 
-
-  /* CODEisLINK details section */
-  .CODEisLINK-details {
-    padding: 15px;
-    text-align: center;
-  }
-
-  .CODEisLINK-details h3 {
-    margin: 0 0 10px;
-    font-size: 1.5rem;
+  .contents-container h3 {
+    background-color: #d9dcd6;
+    align-self: flex-start; /* Align to the left edge of the container */
     color: #ff5733;
   }
 
-  .CODEisLINK-details a {
+  #test {
+    font-size: 1rem;
+  }
+
+  .contents-container a {
     text-decoration: none;
     color: #ffc107;
     font-weight: bold;
     transition: color 0.3s ease;
   }
 
-  .CODEisLINK-details a:hover {
+  .contents-container a:hover {
     color: #ff5733;
+  }
+
+  /* CODEisLINK details section */
+  .CODEisLINK-details {
+    text-align: right;
+    align-self: flex-end; /* Align to the left edge of the container */
   }
 
   /* GitHub link styles */
@@ -263,8 +268,9 @@ background-color: rgba(255, 255, 255, 0.1);
     display: inline-block;
     margin-top: 10px;
     font-size: 1rem;
-    color: #6c757d;
+    color: silver;
     cursor: pointer;
+    background-color: #d9dcd6;
   }
 
   .github-link:hover {
@@ -272,7 +278,7 @@ background-color: rgba(255, 255, 255, 0.1);
   }
 
   .inactive-link {
-    color: gray;
+    color: rgb(255, 255, 255);
     text-decoration: none;
     cursor: not-allowed;
   }
