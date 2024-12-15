@@ -16,23 +16,32 @@ export default function GOODayMITE () {
   const videoIndex = today.getDate() % videoUrls.length; // Cycles through videos based on the date
 
   return (
-    <div>
-      <h1 className="header-style">GOOD ay MITE
-      <Link to="/LIVEnoFEAR" className="logo-container">
-          <img src={logo} className="App-logo" alt="Logo" />
-        </Link>        
-      </h1>
-     <div className='contents-container'>
-      <div className="image-container">
+    <div className="page-container">
+
+          <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
+             <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
+          </Link>
+
+      <header className="header">
+        <h1 className="heading">GOOD ay MITE</h1>
+      </header>     
+
+     <main className='contents-container'>
           <iframe
+            className="contents"
             src={videoUrls[videoIndex]}
             title="YouTube video player of the day"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             referrerPolicy="strict-origin-when-cross-origin"
             allowFullScreen
           ></iframe>
-        </div>   
-        </div>
+        </main>   
+
+        <footer className="acknowledgement">
+        <p>Thank you for visiting my page!</p>
+        <p>Copyright &copy; 2025. All Rights Reserved</p>
+      </footer>
+
     </div>
   );
 }

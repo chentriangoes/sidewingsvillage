@@ -23,13 +23,13 @@ function App() {
         <Route path="/" element={<MainLayout showFooter={false} showHeader={false}><Landing /></MainLayout>} />
         
         {/* Route for LIVEnoFEAR.jsx */}
-        <Route path="/GOODayMITE" element={<MainLayout><GOODayMITE /></MainLayout>} />
-        <Route path="/EYESonLIFE" element={<MainLayout><EYESonLIFE /></MainLayout>} />
+        <Route path="/GOODayMITE" element={<MainLayout showFooter={false} showHeader={false}><GOODayMITE /></MainLayout>} />
+        <Route path="/EYESonLIFE" element={<MainLayout showFooter={false} showHeader={false}><EYESonLIFE /></MainLayout>} />
         <Route path="/CODEisLINK" element={<MainLayout showFooter={false} showHeader={false}><CODEisLINK /></MainLayout>} />
-        <Route path="/HEARmeTALK" element={<MainLayout><HEARmeTALK /></MainLayout>} />
-        <Route path="/KEEPtwRICH" element={<MainLayout><KEEPtwRICH /></MainLayout>} />
-        <Route path="/OPENtoWORK" element={<MainLayout><OPENtoWORK /></MainLayout>} />
-        <Route path="/MOREDrCHEN" element={<MainLayout><MOREDrCHEN /></MainLayout>} />
+        <Route path="/HEARmeTALK" element={<MainLayout showFooter={false} showHeader={false}><HEARmeTALK /></MainLayout>} />
+        <Route path="/KEEPtwRICH" element={<MainLayout showFooter={false} showHeader={false}><KEEPtwRICH /></MainLayout>} />
+        <Route path="/OPENtoWORK" element={<MainLayout showFooter={false} showHeader={false}><OPENtoWORK /></MainLayout>} />
+        <Route path="/MOREDrCHEN" element={<MainLayout showFooter={false} showHeader={false}><MOREDrCHEN /></MainLayout>} />
         <Route path="/LIVEnoFEAR" element={<MainLayout showFooter={false} showHeader={false}><LIVEnoFEAR /></MainLayout>} />
         <Route path="/BLOWurMIND" element={<MainLayout showFooter={false} showHeader={false}><BLOWurMIND /></MainLayout>} />
       </Routes>

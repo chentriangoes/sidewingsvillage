@@ -48,7 +48,8 @@ export default function OPENtoWORK() {
           role="button" // Accessibility for the GIF
         />
       </main>
-      {downloaded && <p className="acknowledgement">Thank you and have fun!</p>}
+
+      {downloaded && <p className="thankyou">Thank you and have fun!</p>}
 
       <footer className="acknowledgement">
         <p>Thank you for visiting my page!</p>

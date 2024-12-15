@@ -19,23 +19,26 @@ export default function HEARmeTALK() {
   const videoIndex = today.getDate() % videoUrls.length; // Cycles through videos based on the date
 
   return (
-    <div>
-      <h1 className="header-style">HEAR me TALK
-      <Link to="/LIVEnoFEAR" className="logo-container">
-          <img src={logo} className="App-logo" alt="Logo" />
-        </Link>        
-      </h1>
-     <div className='contents-container'>
-      <div className="image-container">
+    <div className="page-container">
+
+          <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
+             <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
+          </Link>
+
+      <header className="header">
+        <h1 className="heading">HEAR me TALK</h1>
+      </header>        
+
+     <main className='contents-container'>
           <iframe
+            className="contents"
             src={videoUrls[videoIndex]}
             title="YouTube video player of the day"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             referrerPolicy="strict-origin-when-cross-origin"
             allowFullScreen
           ></iframe>
-        </div>   
-        </div>
+        </main>   
     </div>
   );
 }
