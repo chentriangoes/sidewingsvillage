@@ -21,13 +21,17 @@ export default function HEARmeTALK() {
   return (
     <div className="page-container">
 
-          <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
-             <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
-          </Link>
-
       <header className="header">
         <h1 className="heading">HEAR me TALK</h1>
-      </header>        
+      </header>
+
+            <div>
+                      <div className="X-Scroll-Bar" id="empty">
+                      <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
+                      <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
+                      </Link>
+                      </div>
+            </div>          
 
      <main className='contents-container'>
           <iframe
@@ -38,7 +42,13 @@ export default function HEARmeTALK() {
             referrerPolicy="strict-origin-when-cross-origin"
             allowFullScreen
           ></iframe>
-        </main>   
+        </main> 
+
+        <footer className="acknowledgement">
+        <p>Thank you for visiting my page!</p>
+        <p>Copyright &copy; 2025. All Rights Reserved</p>
+      </footer>
+
     </div>
   );
 }

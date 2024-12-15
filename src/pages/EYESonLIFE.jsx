@@ -30,13 +30,17 @@ export default function EYESonLIFE() {
   return (
     <div className="page-container">
 
-          <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
-             <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
-          </Link>
-
       <header className="header">
         <h1 className="heading">EYES on LIFE</h1>
       </header>      
+
+      <div>
+                      <div className="X-Scroll-Bar" id="empty">
+                      <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
+                      <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
+                      </Link>
+                      </div>
+            </div> 
 
       <main className='contents-container'>
           <iframe

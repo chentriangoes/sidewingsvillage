@@ -31,14 +31,18 @@ export default function OPENtoWORK() {
   return (
     <div className="page-container">
 
-          <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
-             <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
-          </Link>
-
       <header className="header">
         <h1 className="heading">OPEN to WORK</h1>
       </header>       
 
+      <div>
+                      <div className="X-Scroll-Bar" id="empty">
+                      <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
+                      <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
+                      </Link>
+                      </div>
+            </div>         
+            
       <main className="contents-container">
         <img
           className="responsive-gif" //check if I can use contents as className

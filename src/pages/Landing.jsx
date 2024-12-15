@@ -80,7 +80,7 @@ export default function LIVEnoFEAR() {
         )}
 
       {isMenuOpen && (
-          <div className="X-Scroll-Bar" id="test">
+          <div className="X-Scroll-Bar">
             {navItems.map((item, index) => (
               <Link
                 key={index}
