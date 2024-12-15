@@ -17,57 +17,6 @@ body {
   font-style: normal;
 }
 
-
-/* GIF container */
-/*.gif-container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 100%; /* Full container width */
-/*  height: 60vh; /* Use viewport height for better responsiveness */
-/*  padding-top: 100px;
-}*/
-
-/* Responsive GIF styling */
-.responsive-gif {
-  width: 100vw; /* Relative to the viewport width */
-  max-width: 460px; /* Maximum size for larger screens */
-  height: 100%; /* Maintain aspect ratio */
-  cursor: pointer; /* Interactive cursor */
-  border: none; /* No border for clean visuals */
-}
-
-/* Media Queries for Smaller Screens */
-@media (max-height: 840px) {
-.responsive-gif {
-  width: 280px;
-  height: 360px;
-  margin-bottom: 60px;
-}
-}
-
-@media (max-height: 520px) {
-.responsive-gif {
-  width: 120px;
-  height: 160px;
-  margin-bottom: 80px;
-}
-}
-
-@media (max-height: 280px) {
-.responsive-gif {
-  width: 100px;
-  height: 120px;
-  margin-bottom: 180px;
-}
-}
-
-
-
-
-
-
-
 /*LIVEnoFEAR as HOME and BLOWurMIND Style*/
 /* FREEurMINDSTYLE */
 
@@ -142,6 +91,10 @@ margin-top: 10px; /* Add some spacing between the logo and scrollbar */
 padding-bottom: 60px;
 }
 
+#bar-padding {
+  padding-bottom: 14px;
+}
+
 .X-Scroll-Bar::-webkit-scrollbar {
 height: 8px; /* Customize scrollbar height */
 }
@@ -161,6 +114,22 @@ color: white;
 padding: 8px 15px;
 flex-shrink: 0; /* Prevent items from shrinking */
 font-size: smaller;
+visibility: hidden;
+}
+
+#hithere  {
+  text-decoration: none;
+  color: white;
+  padding: 8px 15px;
+  flex-shrink: 0; /* Prevent items from shrinking */
+  font-size: smaller;
+}
+
+/* Visible state: shown */
+.X-Scroll-Bar-Item.visible {
+  visibility: visible;
+  opacity: 1;
+  transition-delay: 0s;
 }
 
 .X-Scroll-Bar-Item:hover {
@@ -176,7 +145,7 @@ background-color: rgba(255, 255, 255, 0.1);
   justify-content: center;
   padding: 20px;
   color: #d9dcd6;
-  background-color: #ff5733;
+  background-color: #f37021;
 }
 
 .contents {
@@ -291,4 +260,8 @@ background-color: rgba(255, 255, 255, 0.1);
   #empty {
     background-color: transparent;
     color: none;
+  }
+
+  .contents-container img {
+    width: auto;
   }

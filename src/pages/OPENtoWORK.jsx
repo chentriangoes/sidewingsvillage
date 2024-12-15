@@ -44,8 +44,11 @@ export default function OPENtoWORK() {
             </div>         
             
       <main className="contents-container">
+              <a href="https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e2dd8852-2dd2-41db-b645-a7d8c7637c5d/content" target="_blank" rel="noreferrer">
+                   Narrativising AIDS
+                </a>
         <img
-          className="responsive-gif" //check if I can use contents as className
+          className="contents"//check if I can use contents as className
           src={portraitGif}
           alt="Download CV"
           onClick={handleDownload} // Trigger the download only when the GIF is clicked

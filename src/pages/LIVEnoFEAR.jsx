@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 
+
 // Navigation items
 const navItems = [
   { title: 'GOOD ay MITE', link: '/GOODayMITE' },
@@ -15,7 +16,7 @@ const navItems = [
 
 // Array of video sources (src URLs)
 const videoUrls = [
-  'https://www.youtube.com/embed/Geuzrl5h1tY?si=T6lBbLeZFW2LwRfs', // By clicking it, the video will appear in another page as fullscreen
+  'https://www.youtube.com/embed/Geuzrl5h1tY?si=T6lBbLeZFW2LwRfs',
   'https://www.youtube.com/embed/N7RnlUO2DOU?si=8KOT8YUD2jt1dWwp',
   'https://www.youtube.com/embed/Hb1HVBLnU64?si=CrzMLBjy101CVc3D',
 ];
@@ -23,42 +24,42 @@ const videoUrls = [
 export default function LIVEnoFEAR() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  // Toggle menu visibility on click
   const handleMenuToggle = () => {
     setIsMenuOpen((prev) => !prev);
   };
 
   const today = new Date();
-  const videoIndex = today.getDate() % videoUrls.length; // Cycles through videos based on the date
+  const videoIndex = today.getDate() % videoUrls.length;
 
   return (
     <div className="page-container">
-
       <header className="header">
-        <h1 className="heading" id="livenofear" onClick={handleMenuToggle}>LIVE no FEAR</h1>
+        <h1 className="heading" id="livenofear" onClick={handleMenuToggle}>
+          LIVE no FEAR
+        </h1>
       </header>
-      
-      <div>
-           {isMenuOpen && (
-                <div className="X-Scroll-Bar">
-                   {navItems.map((item, index) => (
-                                <Link
-                                  key={index}
-                                  to={item.link}
-                                  className="X-Scroll-Bar-Item"
-                                  onClick={() => setIsMenuOpen(false)} // Close menu on link click
-                                >
-                                  {item.title}
-                                </Link>
-                              ))} 
-                </div>
-                                      )}
-      </div>                          
+
+      <div className="X-Scroll-Bar" id="bar-padding">
+        {navItems.map((item, index) => (
+          <Link
+            key={index}
+            to={item.link}
+            className={`X-Scroll-Bar-Item ${isMenuOpen ? 'visible' : 'hidden'}`}
+            onClick={() => setIsMenuOpen(false)}
+          >
+            {item.title}
+          </Link>
+        ))}
+      </div>
 
       <main className="contents-container">
-      <a href="https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e2dd8852-2dd2-41db-b645-a7d8c7637c5d/content" target="_blank" rel="noreferrer">
-                   Narrativising AIDS
-                </a>
+        <a
+          href="https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e2dd8852-2dd2-41db-b645-a7d8c7637c5d/content"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Narrativising AIDS
+        </a>
 
         <iframe
           className="contents"

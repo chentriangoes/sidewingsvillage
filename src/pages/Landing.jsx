@@ -80,12 +80,12 @@ export default function LIVEnoFEAR() {
         )}
 
       {isMenuOpen && (
-          <div className="X-Scroll-Bar">
+          <div className="X-Scroll-Bar" id="bar-padding">
             {navItems.map((item, index) => (
               <Link
                 key={index}
                 to={item.link}
-                className="X-Scroll-Bar-Item"
+                id="hithere"
                 onClick={() => setIsMenuOpen(false)}
               >
                 {item.title}

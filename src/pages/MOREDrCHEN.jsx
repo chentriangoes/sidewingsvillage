@@ -32,7 +32,7 @@ export default function MOREDrCHEN() {
     <div className="page-container">
 
       <header className="header">
-        <h1 className="heading">OPEN to WORK</h1>
+        <h1 className="heading">MORE Dr CHEN</h1>
       </header>    
 
       <div>
@@ -44,9 +44,12 @@ export default function MOREDrCHEN() {
             </div>         
             
       <main className="contents-container">
+      <a href="https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e2dd8852-2dd2-41db-b645-a7d8c7637c5d/content" target="_blank" rel="noreferrer">
+                   Narrativising AIDS
+                </a>
 
         <img
-          className="responsive-gif"
+          className="contents"
           src={Yitsun_PhD}
           alt="View CV"
           onClick={handleView} // Trigger the view action when the GIF is clicked
