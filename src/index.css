@@ -180,8 +180,8 @@ background-color: rgba(255, 255, 255, 0.1);
 }
 
 .contents-container .TAIWAN-logo {
-  width: 55%;
-  height: 55%;
+  width: 50%;
+  height: 50%;
   object-fit: contain;
   cursor: pointer; /* Optional: gives visual feedback on hover */
   transition: transform 0.2s ease; /* Optional: add a hover effect */
@@ -208,9 +208,9 @@ background-color: rgba(255, 255, 255, 0.1);
   text-align:center;*/
 
   .contents-container h3 {
-    background-color: #d9dcd6;
+    background-color: transparent;
     align-self: flex-start; /* Align to the left edge of the container */
-    color: #ff5733;
+    color: white;
   }
 
   #test {
@@ -219,13 +219,13 @@ background-color: rgba(255, 255, 255, 0.1);
 
   .contents-container a {
     text-decoration: none;
-    color: #ffc107;
+    color:  white;
     font-weight: bold;
     transition: color 0.3s ease;
   }
 
   .contents-container a:hover {
-    color: #ff5733;
+    color:  #f37021;
   }
 
   /* CODEisLINK details section */
@@ -239,13 +239,13 @@ background-color: rgba(255, 255, 255, 0.1);
     display: inline-block;
     margin-top: 10px;
     font-size: 1rem;
-    color: silver;
+    color:  white;
     cursor: pointer;
-    background-color: #d9dcd6;
+    background-color: transparent;
   }
 
   .github-link:hover {
-    color: #ffc107;
+    color:  #f37021;
   }
 
   .inactive-link {
@@ -264,10 +264,9 @@ background-color: rgba(255, 255, 255, 0.1);
     color: none;
   }
 
-  .contents-container img {
+  #contents-gif {
     width: auto;
   }
-
 
 /* ticker */
   .ticker-wrap {

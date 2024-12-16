@@ -5,22 +5,9 @@ import logo from "/Users/yitsun/Downloads/yitsun_chen/src/images/TAIWAN01.png";
 import gifImage from "/Users/yitsun/Downloads/yitsun_chen/src/images/Landing01.gif";
 import gitAudio from "/Users/yitsun/Downloads/yitsun_chen/src/audios/Landing01.mp3";
 
-// Navigation items
-const navItems = [
-  { title: "GOOD ay MITE", link: "/GOODayMITE" },
-  { title: "EYES on LIFE", link: "/EYESonLIFE" },
-  { title: "CODE is LINK", link: "/CODEisLINK" },
-  { title: "HEAR me TALK", link: "/HEARmeTALK" },
-  { title: "KEEP tw RICH", link: "/KEEPtwRICH" },
-  { title: "OPEN to WORK", link: "/OPENtoWORK" },
-  { title: "MORE Dr CHEN", link: "/MOREDrCHEN" },
-  { title: "BLOW ur MIND", link: "/BLOWurMIND" },
-];
-
 export default function LIVEnoFEAR() {
   const [showGif, setShowGif] = useState(false);
   const [showLogo, setShowLogo] = useState(false);
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const audioRef = useRef(new Audio(gitAudio));
   const timeoutRef = useRef(null);
@@ -35,10 +22,6 @@ export default function LIVEnoFEAR() {
       setShowGif(false);
       setShowLogo(true);
     }, 3000);
-  };
-
-  const handleLogoClick = () => {
-    setIsMenuOpen((prev) => !prev);
   };
 
   useEffect(() => {
@@ -67,31 +50,15 @@ export default function LIVEnoFEAR() {
         )}
       </header>
 
-      <main className="contents-container">
-
+      <main>
         {showLogo && (
-  
-          <img
-            src={logo}
-            className="TAIWAN-logo"
-            onClick={handleLogoClick}
-            alt="TAIWAN Logo"
-          />
-        )}
-
-      {isMenuOpen && (
-          <div className="X-Scroll-Bar" id="bar-padding">
-            {navItems.map((item, index) => (
-              <Link
-                key={index}
-                to={item.link}
-                id="hithere"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                {item.title}
-              </Link>
-            ))}
-          </div>
+          <Link to="/LIVEnoFEAR" className="contents-container">
+            <img
+              src={logo}
+              className="TAIWAN-logo"
+              alt="TAIWAN Logo"
+            />
+          </Link>
         )}
       </main>
 

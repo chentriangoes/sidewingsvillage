@@ -50,6 +50,7 @@ export default function MOREDrCHEN() {
                 {downloaded && <p className="thankyou">Thank you and have fun!</p>}
         <img
           className="contents"
+          id="contents-gif"
           src={Yitsun_PhD}
           alt="View CV"
           onClick={handleView} // Trigger the view action when the GIF is clicked
