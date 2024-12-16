@@ -178,8 +178,7 @@ background-color: rgba(255, 255, 255, 0.1);
 
 #careofroot {
   position: relative;
-
-  top:50%;
+  top:30%;
   cursor: pointer;
   align-self: normal;
 }
@@ -280,7 +279,7 @@ background-color: rgba(255, 255, 255, 0.1);
     overflow: hidden;
     white-space: nowrap;
     position: fixed;
-    bottom: 0;
+    top: 160px;
     height: 3.5rem;
     background-color: #FFCA46; 
   }

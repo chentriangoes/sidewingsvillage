@@ -46,7 +46,7 @@ export default function OPENtoWORK() {
             
       <main className="contents-container">
               <a href="https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e2dd8852-2dd2-41db-b645-a7d8c7637c5d/content" target="_blank" rel="noreferrer">
-                   Narrativising AIDS
+              🙏 belief in consensus 🙏
                 </a>
                 {downloaded && <p className="thankyou">Thank you and have fun!</p>}
         <img

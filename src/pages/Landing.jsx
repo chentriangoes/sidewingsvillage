@@ -9,27 +9,65 @@ export default function LIVEnoFEAR() {
   const [showGif, setShowGif] = useState(false);
   const [showLogo, setShowLogo] = useState(false);
 
-  const audioRef = useRef(new Audio(gitAudio));
+  const audio1Ref = useRef(new Audio(gitAudio));
+  const audio2Ref = useRef(new Audio(gitAudio));
   const timeoutRef = useRef(null);
+  const isAudio1PlayingRef = useRef(true);
 
   const handleHeaderClick = () => {
-    // Start audio, show GIF, and hide header
-    audioRef.current.play();
+    // Start overlapping audio playback
+    playAudioWithOverlap(audio1Ref.current, audio2Ref.current);
+
+    // Show GIF and hide header
     setShowGif(true);
 
-    // Set timeout to hide GIF and show header/logo after 3 seconds
+    // Set timeout to hide GIF and show header/logo after 33 seconds
     timeoutRef.current = setTimeout(() => {
       setShowGif(false);
       setShowLogo(true);
-    }, 3000);
+    }, 33000);
+  };
+
+  const playAudioWithOverlap = (audio1, audio2) => {
+    const audioDuration = audio1.duration; // Get the audio duration
+    const overlapTime = 1.5; // Overlap by 1.5 seconds
+
+    // Start the first audio
+    audio1.play();
+
+    // Add event listener to overlap playback
+    const scheduleNextAudio = (currentAudio, nextAudio) => {
+      const playTime = (audioDuration - overlapTime) * 1000; // Calculate when to play the next audio
+
+      setTimeout(() => {
+        nextAudio.currentTime = 0;
+        nextAudio.play();
+        isAudio1PlayingRef.current = !isAudio1PlayingRef.current; // Toggle between audio1 and audio2
+      }, playTime);
+    };
+
+    scheduleNextAudio(audio1, audio2);
+
+    // Loop playback by scheduling the next switch
+    audio1.addEventListener("ended", () => scheduleNextAudio(audio2, audio1));
+    audio2.addEventListener("ended", () => scheduleNextAudio(audio1, audio2));
   };
 
   useEffect(() => {
-    // Clean up timeout when component unmounts
+    // Copy the ref values to local variables to ensure consistent cleanup
+    const audio1 = audio1Ref.current;
+    const audio2 = audio2Ref.current;
+  
+    // Cleanup timeouts and stop audio playback
     return () => {
       clearTimeout(timeoutRef.current);
-      audioRef.current.pause();
-      audioRef.current.currentTime = 0;
+  
+      // Use the local variables for cleanup
+      if (audio1) audio1.pause();
+      if (audio2) audio2.pause();
+  
+      audio1?.removeEventListener("ended", () => {});
+      audio2?.removeEventListener("ended", () => {});
     };
   }, []);
 
@@ -45,7 +83,9 @@ export default function LIVEnoFEAR() {
       <header className="header" id="careofroot">
         {!showGif && !showLogo && (
           <h1 className="heading" onClick={handleHeaderClick}>
-            <p>CARE</p><p>of</p><p>ROOT</p>
+            <p>CARE</p>
+            <p>of</p>
+            <p>ROOT</p>
           </h1>
         )}
       </header>

@@ -106,15 +106,15 @@ export default function CODEisLINK() {
       <main className="contents-container">
         <div>
             <h3>
-              {linkStatus[currentCODEisLINK.id] ? (
-                <a href={currentCODEisLINK.link} target="_blank" rel="noreferrer">
+            🗓️ {linkStatus[currentCODEisLINK.id] ? (
+               <a href={currentCODEisLINK.link} target="_blank" rel="noreferrer">
                   {currentCODEisLINK.title}
-                </a>
+                </a >
               ) : (
                 <span className="inactive-link">
                   {currentCODEisLINK.title} (Unavailable)
                 </span>
-              )}
+              )} 🗓️
             </h3>
 
           <img 
@@ -125,13 +125,13 @@ export default function CODEisLINK() {
 
           <div className="CODEisLINK-details">
             
-            <span
+           <span
               className="github-link"
               onClick={() => {        
                   window.open(currentCODEisLINK.code, '_blank');
               }}
             >
-              GitHub Code
+            👨‍💻 GitHub Code 👨‍💻
             </span>
             </div>
           </div>
