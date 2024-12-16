@@ -79,26 +79,27 @@ transform: scale(1.1); /* Slight zoom effect on hover */
 
 /* X-Scroll-Menu */
 .X-Scroll-Bar {
-display: flex;
-position: relative; /* Ensure it stays below the logo */
-border-radius: 5px;
-color: white;
-width: 100%;
-background-color: transparent;
-overflow-x: auto; /* Enable horizontal scrolling */
-white-space: nowrap; /* Prevent items from wrapping */
-scroll-behavior: smooth; /* Smooth scrolling experience */
-background-color: #f37021;
-margin-top: 10px; /* Add some spacing between the logo and scrollbar */
-padding-bottom: 60px;
+  display: flex;
+  position: relative; /* Ensure it stays below the logo */
+  border-radius: 5px;
+  color: white;
+  width: 50%;
+  background-color: transparent;
+  overflow-x: auto; /* Enable horizontal scrolling */
+  white-space: nowrap; /* Prevent items from wrapping */
+  scroll-behavior: smooth; /* Smooth scrolling experience */
+  background-color: transparent;
+  margin: 10px auto; /* Center horizontally and add spacing from the top */
+  padding-bottom: 60px;
 }
 
 #bar-padding {
   padding-bottom: 14px;
+  min-height: 46px;
 }
 
 .X-Scroll-Bar::-webkit-scrollbar {
-height: 8px; /* Customize scrollbar height */
+height: 1px; /* Customize scrollbar height */
 }
 
 .X-Scroll-Bar::-webkit-scrollbar-thumb {
@@ -176,7 +177,11 @@ background-color: rgba(255, 255, 255, 0.1);
 }
 
 #careofroot {
+  position: relative;
+
+  top:50%;
   cursor: pointer;
+  align-self: normal;
 }
 
 .contents-container .TAIWAN-logo {
@@ -259,13 +264,12 @@ background-color: rgba(255, 255, 255, 0.1);
     text-align: center;
   }
 
-  #empty {
-    background-color: transparent;
-    color: none;
-  }
-
   #contents-gif {
     width: auto;
+  }
+
+  #contents-gif:hover {
+    cursor: pointer;
   }
 
 /* ticker */

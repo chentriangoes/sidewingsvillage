@@ -36,7 +36,7 @@ export default function OPENtoWORK() {
       </header>       
 
       <div>
-                      <div className="X-Scroll-Bar" id="empty">
+                      <div className="X-Scroll-Bar">
                       <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
                       <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
                       </Link>
@@ -50,7 +50,8 @@ export default function OPENtoWORK() {
                 </a>
                 {downloaded && <p className="thankyou">Thank you and have fun!</p>}
         <img
-          className="contents"//check if I can use contents as className
+          className="contents"
+          id="contents-gif"
           src={portraitGif}
           alt="Download CV"
           onClick={handleDownload} // Trigger the download only when the GIF is clicked

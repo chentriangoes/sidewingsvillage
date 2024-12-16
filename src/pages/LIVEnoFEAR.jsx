@@ -44,7 +44,6 @@ export default function LIVEnoFEAR() {
           <Link
             key={index}
             to={item.link}
-            id="item-collection-1"
             className={`X-Scroll-Bar-Item ${isMenuOpen ? 'visible' : 'hidden'}`}
             onClick={() => setIsMenuOpen(false)}
           >

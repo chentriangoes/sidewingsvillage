@@ -42,10 +42,10 @@ export default function LIVEnoFEAR() {
         backgroundPosition: "center",
       }}
     >
-      <header className="header">
+      <header className="header" id="careofroot">
         {!showGif && !showLogo && (
-          <h1 className="heading" id="careofroot" onClick={handleHeaderClick}>
-            CARE of ROOT
+          <h1 className="heading" onClick={handleHeaderClick}>
+            <p>CARE</p><p>of</p><p>ROOT</p>
           </h1>
         )}
       </header>

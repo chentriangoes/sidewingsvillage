@@ -96,7 +96,7 @@ export default function CODEisLINK() {
       </header>
 
       <div>
-                      <div className="X-Scroll-Bar" id="empty">
+                      <div className="X-Scroll-Bar">
                       <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
                       <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
                       </Link>
