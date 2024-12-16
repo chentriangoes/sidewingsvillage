@@ -53,7 +53,9 @@ transform: scale(1.1); /* Slight zoom effect on hover */
   justify-content: center;
   align-items: center;
   padding: 0 20px;
-  background-color: black;
+  background-color: transparent;
+  margin-top: 30px;
+  align-self: flex-end; /* Align to the left edge of the container */
 }
 
 .heading {
@@ -64,7 +66,7 @@ transform: scale(1.1); /* Slight zoom effect on hover */
   color: white;
   margin-left: auto; /* Push the heading to the right */
   margin-right: auto; /* Move the heading slightly to the left */
-  background-color: blue;
+  background-color: transparent;
 }
 
 #livenofear {
@@ -72,7 +74,7 @@ transform: scale(1.1); /* Slight zoom effect on hover */
 }
 
 .heading:hover {
-  color: goldenrod;
+  color: #f37021;
 }
 
 /* X-Scroll-Menu */
@@ -86,7 +88,7 @@ background-color: transparent;
 overflow-x: auto; /* Enable horizontal scrolling */
 white-space: nowrap; /* Prevent items from wrapping */
 scroll-behavior: smooth; /* Smooth scrolling experience */
-background-color: red;
+background-color: #f37021;
 margin-top: 10px; /* Add some spacing between the logo and scrollbar */
 padding-bottom: 60px;
 }
@@ -145,7 +147,7 @@ background-color: rgba(255, 255, 255, 0.1);
   justify-content: center;
   padding: 20px;
   color: #d9dcd6;
-  background-color: #f37021;
+  background-color: transparent;
 }
 
 .contents {
@@ -267,37 +269,7 @@ background-color: rgba(255, 255, 255, 0.1);
   }
 
 
-  * {
-    box-sizing: border-box;
-  } 
-  $duration: 30s;
-  
-  @-webkit-keyframes ticker {
-    0% {
-      -webkit-transform: translate3d(0, 0, 0);
-      transform: translate3d(0, 0, 0);
-      visibility: visible;
-    }
-  
-    100% {
-      -webkit-transform: translate3d(-100%, 0, 0);
-      transform: translate3d(-100%, 0, 0);
-    }
-  }
-  
-  @keyframes ticker {
-    0% {
-      -webkit-transform: translate3d(0, 0, 0);
-      transform: translate3d(0, 0, 0);
-      visibility: visible;
-    }
-  
-    100% {
-      -webkit-transform: translate3d(-100%, 0, 0);
-      transform: translate3d(-100%, 0, 0);
-    }
-  }
-  
+/* ticker */
   .ticker-wrap {
     width: 100%;
     height: 80px;

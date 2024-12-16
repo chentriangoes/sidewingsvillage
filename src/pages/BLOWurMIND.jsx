@@ -36,6 +36,23 @@ const FREEurMIND = () => {
         ></iframe>
       </main>
 
+      <div class="ticker-wrap">
+  <div class="ticker">
+    <span class="item-collection-1">
+      <span class="item">I SUPPORT TAIWAN INDEPENDENCE! ➜</span>
+      <span class="item">TRUMP is a CONVICTED FELON! ➜</span>
+      <span class="item">ELON is an IDIOT! - NO CURE! ➜</span>
+      <span class="item">UPDATED WEBPAGE LAUNCH - Out Now! ➜</span>
+    </span>
+    <span class="item-collection-2">
+      <span class="item">HEY HEY HO HO XIJINGPIN HAS GOT - TO GO! ➜</span>
+      <span class="item">SANTA is COMING AFTER - YOU! ➜</span>
+      <span class="item">REAL NEWS CENTRE - Out NOW! ➜</span>
+      <span class="item">HEALTH for ALL - UN for TAIWAN! ➜</span>
+    </span>
+  </div>
+</div>  
+
       <footer className="acknowledgement">
         <p>Thank you for visiting my page!</p>
         <p>Copyright &copy; 2025. All Rights Reserved</p>
