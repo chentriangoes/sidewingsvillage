@@ -74,6 +74,7 @@ export default function LIVEnoFEAR() {
   return (
     <div
       className="page-container"
+      id="landing-background-gif"
       style={{
         backgroundImage: showGif ? `url(${gifImage})` : "none",
         backgroundSize: "cover",

@@ -36,19 +36,36 @@ const FREEurMIND = () => {
         ></iframe>
       </main>
 
-      <div class="ticker-wrap">
-  <div class="ticker">
+      <div class="ticker-wrap-right-to-left">
+  <div class="ticker-right-to-left">
     <span class="item-collection-1">
-      <span class="item">I SUPPORT TAIWAN INDEPENDENCE! ➜</span>
-      <span class="item">TRUMP is a CONVICTED FELON! ➜</span>
-      <span class="item">ELON is an IDIOT! - NO CURE! ➜</span>
-      <span class="item">UPDATED WEBPAGE LAUNCH - Out Now! ➜</span>
+      <span class="item">我支持臺灣獨立！ ➜</span>
+      <span class="item">川普是被定讞的重罪犯！ ➜</span>
+      <span class="item">馬斯克是無藥可救的白痴！ ➜</span>
+      <span class="item">網頁更新 - 出爐！ ➜</span>
     </span>
     <span class="item-collection-2">
-      <span class="item">HEY HEY HO HO XIJINGPIN HAS GOT - TO GO! ➜</span>
-      <span class="item">SANTA is COMING AFTER - YOU! ➜</span>
-      <span class="item">REAL NEWS CENTRE - Out NOW! ➜</span>
-      <span class="item">HEALTH for ALL - UN for TAIWAN! ➜</span>
+      <span class="item">習近平必須下臺 - 撤職！ ➜</span>
+      <span class="item">聖誕老人來找你算帳！ ➜</span>
+      <span class="item">真新聞中心 - 上線 ➜</span>
+      <span class="item">你健康我健康大家都健康 - 挺台入衛 ➜</span>
+    </span>
+  </div>
+</div>
+
+<div class="ticker-wrap-left-to-right">
+  <div class="ticker-left-to-right">
+    <span class="item-collection-3">
+      <span class="item">!ECNEDNEPEDNI NAWIAT TROPPUS I ➜</span>
+      <span class="item">!NOLEF DETCIVNOC a si PMURT ➜</span>
+      <span class="item">!ERUC ON - !TOIDI na si NOLE ➜</span>
+      <span class="item">!woN tuO - HCNUAL EGAPBEW DETADPU ➜</span>
+    </span>
+    <span class="item-collection-4">
+      <span class="item">!OG OT - TOG SAH NIPGNIJIX OH OH YEH YEH ➜</span>
+      <span class="item">!UOY - RETFA GNIMOC si ATNAS ➜</span>
+      <span class="item">!WON tuO - ERTNEC SWEN LAER ➜</span>
+      <span class="item">!NAWIAT rof NU - LLA rof HTLAEH ➜</span>
     </span>
   </div>
 </div>  
