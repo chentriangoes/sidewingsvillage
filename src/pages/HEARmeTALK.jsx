@@ -22,16 +22,13 @@ export default function HEARmeTALK() {
     <div className="page-container">
 
       <header className="header">
-        <h1 className="heading">HEAR me TALK</h1>
-      </header>
-
-            <div>
-                      <div className="X-Scroll-Bar">
+      <div className="X-Scroll-Bar">
                       <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
                       <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
                       </Link>
                       </div>
-            </div>          
+        <h1 className="heading">HEAR me TALK</h1>
+      </header>
 
      <main className='contents-container'>
       

@@ -32,17 +32,14 @@ export default function MOREDrCHEN() {
     <div className="page-container">
 
       <header className="header">
-        <h1 className="heading">MORE Dr CHEN</h1>
-      </header>    
-
-      <div>
-                      <div className="X-Scroll-Bar">
+      <div className="X-Scroll-Bar">
                       <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
                       <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
                       </Link>
                       </div>
-            </div>         
-            
+        <h1 className="heading">MORE Dr CHEN</h1>
+      </header>    
+
       <main className="contents-container">
       <a href="https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e2dd8852-2dd2-41db-b645-a7d8c7637c5d/content" target="_blank" rel="noreferrer">
       💙 love oneself, love others 💛

@@ -9,16 +9,31 @@ const FREEurMIND = () => {
     <div className="page-container">
 
       <header className="header">
-        <h1 className="heading">BLOW ur MIND</h1>
-      </header>    
-
-            <div>
-                      <div className="X-Scroll-Bar">
+      <div className="X-Scroll-Bar">
                       <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
                       <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
                       </Link>
                       </div>
-            </div>                                  
+        
+        <h1 className="heading">BLOW ur MIND</h1>
+      </header>     
+
+            <div class="ticker-wrap-right-to-left">
+  <div class="ticker-right-to-left">
+    <span class="item-collection-1">
+      <span class="item">我支持臺灣獨立！ ➜</span>
+      <span class="item">川普是被定讞的重罪犯！ ➜</span>
+      <span class="item">馬斯克是無藥可救的白痴！ ➜</span>
+      <span class="item">網頁更新 - 出爐！ ➜</span>
+    </span>
+    <span class="item-collection-2">
+      <span class="item">習近平必須下臺 - 撤職！ ➜</span>
+      <span class="item">聖誕老人來找你算帳！ ➜</span>
+      <span class="item">真新聞中心 - 上線 ➜</span>
+      <span class="item">你健康我健康大家都健康 - 挺台入衛 ➜</span>
+    </span>
+  </div>
+</div>                           
 
       <main className="contents-container">
       <a href="https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e2dd8852-2dd2-41db-b645-a7d8c7637c5d/content" target="_blank" rel="noreferrer">
@@ -36,22 +51,7 @@ const FREEurMIND = () => {
         ></iframe>
       </main>
 
-      <div class="ticker-wrap-right-to-left">
-  <div class="ticker-right-to-left">
-    <span class="item-collection-1">
-      <span class="item">我支持臺灣獨立！ ➜</span>
-      <span class="item">川普是被定讞的重罪犯！ ➜</span>
-      <span class="item">馬斯克是無藥可救的白痴！ ➜</span>
-      <span class="item">網頁更新 - 出爐！ ➜</span>
-    </span>
-    <span class="item-collection-2">
-      <span class="item">習近平必須下臺 - 撤職！ ➜</span>
-      <span class="item">聖誕老人來找你算帳！ ➜</span>
-      <span class="item">真新聞中心 - 上線 ➜</span>
-      <span class="item">你健康我健康大家都健康 - 挺台入衛 ➜</span>
-    </span>
-  </div>
-</div>
+
 
 <div class="ticker-wrap-left-to-right">
   <div class="ticker-left-to-right">
