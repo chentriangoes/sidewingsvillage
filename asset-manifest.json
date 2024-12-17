@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/Yi-tsun_Chen/static/css/main.8c4f5a42.css",
+    "main.css": "/Yi-tsun_Chen/static/css/main.f54a91a5.css",
     "main.js": "/Yi-tsun_Chen/static/js/main.823ad01b.js",
     "static/js/453.cc01dbe9.chunk.js": "/Yi-tsun_Chen/static/js/453.cc01dbe9.chunk.js",
     "static/media/Landing01.gif": "/Yi-tsun_Chen/static/media/Landing01.640b0d6f52cef1b438ae.gif",
@@ -19,12 +19,12 @@
     "static/media/EraserRegular.ttf": "/Yi-tsun_Chen/static/media/EraserRegular.3f8aecef660ae811b2bc.ttf",
     "static/media/SqueakyChalkSound.ttf": "/Yi-tsun_Chen/static/media/SqueakyChalkSound.e54559e91cf03edda54f.ttf",
     "index.html": "/Yi-tsun_Chen/index.html",
-    "main.8c4f5a42.css.map": "/Yi-tsun_Chen/static/css/main.8c4f5a42.css.map",
+    "main.f54a91a5.css.map": "/Yi-tsun_Chen/static/css/main.f54a91a5.css.map",
     "main.823ad01b.js.map": "/Yi-tsun_Chen/static/js/main.823ad01b.js.map",
     "453.cc01dbe9.chunk.js.map": "/Yi-tsun_Chen/static/js/453.cc01dbe9.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.8c4f5a42.css",
+    "static/css/main.f54a91a5.css",
     "static/js/main.823ad01b.js"
   ]
 }
