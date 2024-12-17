@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 
 import Career from '../downloads/CV_Yi-Tsun.pdf';
 import portraitGif from '../images/portrait-sketch-1.gif';
-import logo from '../images/TAIWAN01.png';
+import logo from '../images/taiwan01.png';
 
 export default function OPENtoWORK() {
   const [downloaded, setDownloaded] = useState(false); // Track if the CV has been downloaded

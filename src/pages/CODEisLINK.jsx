@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 
-import logo from '../images/TAIWAN01.png';
+import logo from '../images/taiwan01.png';
 
 // Import images
 import CODEisLINK01 from '../images/CODEisLINK01.jpg';

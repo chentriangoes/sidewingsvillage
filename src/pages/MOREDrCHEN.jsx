@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 
 import Yitsun_PhD from '../images/YITSUNCHEN_PHD.jpeg';
-import logo from '../images/TAIWAN01.png';
+import logo from '../images/taiwan01.png';
 
 export default function MOREDrCHEN() {
   const [downloaded, setDownloaded] = useState(false); // Track if the action has been acknowledged
