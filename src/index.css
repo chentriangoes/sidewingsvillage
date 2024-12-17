@@ -10,9 +10,9 @@ body {
 
 @font-face {
   font-family: 'ChalkFont';
-  src: url('/Users/yitsun/Downloads/Yi-tsun_Chen/public/fonts/SqueakyChalkSound.ttf') format('truetype'),
-       url('/Users/yitsun/Downloads/Yi-tsun_Chen/public/fonts/VTCAllSkratchedUpOne.ttf') format('truetype'),
-       url('/Users/yitsun/Downloads/Yi-tsun_Chen/public/fonts/EraserRegular.ttf') format('truetype');
+  src: url('/Users/yitsun/Downloads/yitsun_chen/public/fonts/SqueakyChalkSound.ttf') format('truetype'),
+       url('/Users/yitsun/Downloads/yitsun_chen/public/fonts/VTCAllSkratchedUpOne.ttf') format('truetype'),
+       url('/Users/yitsun/Downloads/yitsun_chen/public/fonts/EraserRegular.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
 }
