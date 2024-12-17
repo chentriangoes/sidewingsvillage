@@ -6,19 +6,6 @@ Yi-tsun's react portfolio through React.js
 ## 📋 Description
 This project is to create Yi-Tsun's Portfolio Web Page through React.js, providing information about my skills and propspective web applications with placeholder images and names. Establishing a personal webpage introducing my own works and experiences, it aims to improve my visibility to the public as well as potential employers recruiting fresh team members. This portfolio page is expected for my works, experiences and capacities to be reached out and acknowledged by more potential employers.
 
-### 📷 Screenshots
-* Home/About
-![Home/About](./public/screenshots/01_about.png)
-
-* Work
-![Work](./public/screenshots/02_work.png)
-
-* Project
-![Project](./public/screenshots/03_project.png)
-
-* CV
-![CV](./public/screenshots/05_CV.png)
-
 ## 🕹 Technologies
 * [gh-pages](https://www.npmjs.com/package/gh-pages)
 * [React Router](https://reactrouter.com/docs/en/v6/getting-started/installation)
@@ -73,15 +60,6 @@ npm run deploy
 ## ⛓ Links
 Depolyed to GitHub:
 https://chentriangoes.github.io/Yi-tsun_Chen/ 
-
-Depolyed to Heroku:
-https://yitsunchen.herokuapp.com/
- 
-Source Codes
-https://github.com/chentriangoes/React_Portfolio
-
-## ☎️ Questions
-GitHub @ [chentriangoes](https://github.com/chentriangoes) 
 
 # Getting Started with Create React App
 
