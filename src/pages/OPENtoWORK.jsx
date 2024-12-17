@@ -2,8 +2,8 @@ import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 
 import Career from '../downloads/CV_Yi-Tsun.pdf';
-import portraitGif from '/Users/yitsun/Downloads/Yi-tsun_Chen/src/images/portrait-sketch-1.gif';
-import logo from '/Users/yitsun/Downloads/Yi-tsun_Chen/src/images/TAIWAN01.png';
+import portraitGif from '../images/portrait-sketch-1.gif';
+import logo from '../images/TAIWAN01.png';
 
 export default function OPENtoWORK() {
   const [downloaded, setDownloaded] = useState(false); // Track if the CV has been downloaded

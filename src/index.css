@@ -44,7 +44,7 @@ body {
 
 /* Logo styles */
 .TAIWAN-logo-container {
-background-color: black;
+background-color: transparent;
 position: absolute;
 left:20px;
 padding-top: 3px;
@@ -127,7 +127,8 @@ flex-shrink: 0; /* Prevent items from shrinking */
 font-size: smaller;
 visibility: hidden;
 position: relative;
-top: 60px
+top: 60px;
+color: silver;
 }
 
 /* Visible state: shown */
@@ -285,7 +286,6 @@ color: #f37021;
   overflow: hidden;
   white-space: nowrap;
   position: sticky;
-  bottom: 600px;
   height: 1.6rem;
 }
 

@@ -2,7 +2,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 
-import logo from '/Users/yitsun/Downloads/Yi-tsun_Chen/src/images/TAIWAN01.png';
+import logo from '../images/TAIWAN01.png';
 
 const FREEurMIND = () => {
   return (
