@@ -2,100 +2,112 @@ import React, { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 
 import logo from '../images/taiwan01.png';
-import gifImage from '../images/landing01.gif';
-import gitAudio from '../audios/landing01.mp3';
+import landingVideo from '../videos/landing.mp4';
+import landingAudio from '../audios/landing.mp3';
 
 export default function LIVEnoFEAR() {
-  const [showGif, setShowGif] = useState(false);
+  const [showVideo, setShowVideo] = useState(false);
   const [showLogo, setShowLogo] = useState(false);
   const [showTickers, setShowTickers] = useState(false);
 
-  const audio1Ref = useRef(new Audio(gitAudio));
-  const audio2Ref = useRef(new Audio(gitAudio));
+  const videoRef = useRef(null);
+  const audio1Ref = useRef(new Audio(landingAudio));
+  const audio2Ref = useRef(new Audio(landingAudio));
   const timeoutRef = useRef(null);
   const isAudio1PlayingRef = useRef(true);
 
   const handleHeaderClick = () => {
     // Start overlapping audio playback
     playAudioWithOverlap(audio1Ref.current, audio2Ref.current);
-
-    // Show GIF and hide header
-    setShowGif(true);
-
-    // Set timeout to hide GIF and show header/logo after 33 seconds
+  
+    // Show video
+    setShowVideo(true);
+  
+    // Delay the playback slightly to ensure the video is rendered
+    setTimeout(() => {
+      if (videoRef.current) {
+        videoRef.current.play();
+      }
+    }, 0); // Ensure this runs after the DOM updates
+  
+    // Set timeout to hide video and show logo after 18 seconds
     timeoutRef.current = setTimeout(() => {
-      setShowGif(false);
+      setShowVideo(false);
       setShowLogo(true);
-
+  
       // Show tickers 1 second after the logo appears
       setTimeout(() => setShowTickers(true), 1000);
     }, 33000);
   };
-
+  
   const playAudioWithOverlap = (audio1, audio2) => {
-    const audioDuration = audio1.duration; // Get the audio duration
-    const overlapTime = 1.5; // Overlap by 1.5 seconds
+    const audioDuration = audio1.duration;
+    const overlapTime = 1.5;
 
-    // Start the first audio
     audio1.play();
 
-    // Add event listener to overlap playback
     const scheduleNextAudio = (currentAudio, nextAudio) => {
-      const playTime = (audioDuration - overlapTime) * 1000; // Calculate when to play the next audio
+      const playTime = (audioDuration - overlapTime) * 1000;
 
       setTimeout(() => {
         nextAudio.currentTime = 0;
         nextAudio.play();
-        isAudio1PlayingRef.current = !isAudio1PlayingRef.current; // Toggle between audio1 and audio2
+        isAudio1PlayingRef.current = !isAudio1PlayingRef.current;
       }, playTime);
     };
 
     scheduleNextAudio(audio1, audio2);
 
-    // Loop playback by scheduling the next switch
     audio1.addEventListener("ended", () => scheduleNextAudio(audio2, audio1));
     audio2.addEventListener("ended", () => scheduleNextAudio(audio1, audio2));
   };
 
   useEffect(() => {
-    // Copy the ref values to local variables
     const audio1 = audio1Ref.current;
     const audio2 = audio2Ref.current;
-  
-    // Cleanup timeouts and stop audio playback
+
     return () => {
       clearTimeout(timeoutRef.current);
-  
-      // Stop audio playback
+
       if (audio1) {
         audio1.pause();
-        audio1.currentTime = 0; // Reset to start
+        audio1.currentTime = 0;
       }
       if (audio2) {
         audio2.pause();
-        audio2.currentTime = 0; // Reset to start
+        audio2.currentTime = 0;
       }
-  
-      // Remove event listeners
+
       audio1?.removeEventListener("ended", () => {});
       audio2?.removeEventListener("ended", () => {});
     };
-  }, []); // Empty dependency array to run once on mount
-  
+  }, []);
 
   return (
-    <div
-      className="page-container"
-      id="landing-background-gif"
-      style={{
-        backgroundImage: showGif ? `url(${gifImage})` : "none",
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-      }}
-    >
-      <header className="header" id="careofroot">
-        {!showGif && !showLogo && (
-          <h1 className="heading" onClick={handleHeaderClick}>
+    <div className="page-container" style={{ position: "relative", height: "100vh", overflow: "hidden" }}>
+      {showVideo && (
+        <video
+          ref={videoRef}
+          src={landingVideo}
+          className="background-video"
+          style={{
+            position: "absolute",
+            top: 0,
+            left: 0,
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
+            zIndex: 1,
+            opacity:"60%",
+          }}
+          muted
+          loop
+        />
+      )}
+
+      <header className="header" id="careofroot" style={{ zIndex: 2, position: "relative" }}>
+        {!showVideo && !showLogo && (
+          <h1 className="heading" onClick={handleHeaderClick} style={{ cursor: "pointer" }}>
             <p>CARE</p>
             <p>of</p>
             <p>ROOT</p>
@@ -103,15 +115,11 @@ export default function LIVEnoFEAR() {
         )}
       </header>
 
-      <main>
+      <main style={{ zIndex: 3, position: "relative" }}>
         {showLogo && (
           <>
             <Link to="/LIVEnoFEAR" className="contents-container">
-              <img
-                src={logo}
-                className="TAIWAN-logo"
-                alt="TAIWAN Logo"
-              />
+              <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
             </Link>
 
             {showTickers && (
@@ -157,7 +165,7 @@ export default function LIVEnoFEAR() {
         )}
       </main>
 
-      <footer className="acknowledgement">
+      <footer className="acknowledgement" style={{ zIndex: 2, position: "relative" }}>
         <p>Thank you for visiting my page!</p>
         <p>Copyright &copy; 2025. All Rights Reserved</p>
       </footer>

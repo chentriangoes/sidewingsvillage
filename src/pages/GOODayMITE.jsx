@@ -3,17 +3,10 @@ import { Link } from 'react-router-dom';
 
 import logo from '../images/taiwan01.png';
 
-// Array of video sources (src URLs)
-const videoUrls = [
-  "https://drive.google.com/file/d/1nNISxhEBPP7Q9Zc9LSLwO_3PXg1MpQ-2/view?usp=sharing",
-  "https://drive.google.com/file/d/1nfMnu2VPNnO-oLzgNUfKAPxxBReyV-vt/view?usp=sharing",
-];
+import goodaymite from '../videos/goodaymite.mp4'
+
 
 export default function GOODayMITE () {
-
-  // Calculate the current day's video index
-  const today = new Date();
-  const videoIndex = today.getDate() % videoUrls.length; // Cycles through videos based on the date
 
   return (
     <div className="page-container">
@@ -29,13 +22,13 @@ export default function GOODayMITE () {
       
 
      <main className='contents-container'>
-     <a href="https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e2dd8852-2dd2-41db-b645-a7d8c7637c5d/content" target="_blank" rel="noreferrer">
-     🔗 connecting to the disconnected 🔗 (videos👇)
+     <a href="https://drive.google.com/file/d/1nfMnu2VPNnO-oLzgNUfKAPxxBReyV-vt/view?usp=sharing" target="_blank" rel="noreferrer">
+     🔗 Digital movements 🔗 (access upon request)
                 </a>
 
           <iframe
             className="contents"
-            src={videoUrls[videoIndex]}
+            src={goodaymite}
             title="YouTube video player of the day"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             referrerPolicy="strict-origin-when-cross-origin"
