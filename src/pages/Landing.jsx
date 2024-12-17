@@ -8,6 +8,7 @@ import gitAudio from "/Users/yitsun/Downloads/yitsun_chen/src/audios/Landing01.m
 export default function LIVEnoFEAR() {
   const [showGif, setShowGif] = useState(false);
   const [showLogo, setShowLogo] = useState(false);
+  const [showTickers, setShowTickers] = useState(false);
 
   const audio1Ref = useRef(new Audio(gitAudio));
   const audio2Ref = useRef(new Audio(gitAudio));
@@ -25,6 +26,9 @@ export default function LIVEnoFEAR() {
     timeoutRef.current = setTimeout(() => {
       setShowGif(false);
       setShowLogo(true);
+
+      // Show tickers 1 second after the logo appears
+      setTimeout(() => setShowTickers(true), 1000);
     }, 33000);
   };
 
@@ -54,7 +58,7 @@ export default function LIVEnoFEAR() {
   };
 
   useEffect(() => {
-    // Copy the ref values to local variables to ensure consistent cleanup
+    // Copy the ref values to local variables
     const audio1 = audio1Ref.current;
     const audio2 = audio2Ref.current;
   
@@ -62,14 +66,22 @@ export default function LIVEnoFEAR() {
     return () => {
       clearTimeout(timeoutRef.current);
   
-      // Use the local variables for cleanup
-      if (audio1) audio1.pause();
-      if (audio2) audio2.pause();
+      // Stop audio playback
+      if (audio1) {
+        audio1.pause();
+        audio1.currentTime = 0; // Reset to start
+      }
+      if (audio2) {
+        audio2.pause();
+        audio2.currentTime = 0; // Reset to start
+      }
   
+      // Remove event listeners
       audio1?.removeEventListener("ended", () => {});
       audio2?.removeEventListener("ended", () => {});
     };
-  }, []);
+  }, []); // Empty dependency array to run once on mount
+  
 
   return (
     <div
@@ -93,13 +105,55 @@ export default function LIVEnoFEAR() {
 
       <main>
         {showLogo && (
-          <Link to="/LIVEnoFEAR" className="contents-container">
-            <img
-              src={logo}
-              className="TAIWAN-logo"
-              alt="TAIWAN Logo"
-            />
-          </Link>
+          <>
+            <Link to="/LIVEnoFEAR" className="contents-container">
+              <img
+                src={logo}
+                className="TAIWAN-logo"
+                alt="TAIWAN Logo"
+              />
+            </Link>
+
+            {showTickers && (
+              <>
+                {/* Ticker 1 */}
+                <div className="ticker-wrap-right-to-left">
+                  <div className="ticker-right-to-left">
+                    <span className="item-collection-1">
+                      <span className="item">我支持臺灣獨立！ ➜</span>
+                      <span className="item">川普是被定讞的重罪犯！ ➜</span>
+                      <span className="item">馬斯克是無藥可救的白痴！ ➜</span>
+                      <span className="item">網頁更新 - 出爐！ ➜</span>
+                    </span>
+                    <span className="item-collection-2">
+                      <span className="item">習近平必須下臺 - 撤職！ ➜</span>
+                      <span className="item">聖誕老人來找你算帳！ ➜</span>
+                      <span className="item">真新聞中心 - 上線 ➜</span>
+                      <span className="item">你健康我健康大家都健康 - 挺台入衛 ➜</span>
+                    </span>
+                  </div>
+                </div>
+
+                {/* Ticker 2 */}
+                <div className="ticker-wrap-left-to-right">
+                  <div className="ticker-left-to-right">
+                    <span className="item-collection-3">
+                      <span className="item">!ECNEDNEPEDNI NAWIAT TROPPUS I ➜</span>
+                      <span className="item">!NOLEF DETCIVNOC a si PMURT ➜</span>
+                      <span className="item">!ERUC ON - !TOIDI na si NOLE ➜</span>
+                      <span className="item">!woN tuO - HCNUAL EGAPBEW DETADPU ➜</span>
+                    </span>
+                    <span className="item-collection-4">
+                      <span className="item">!OG OT - TOG SAH NIPGNIJIX OH OH YEH YEH ➜</span>
+                      <span className="item">!UOY - RETFA GNIMOC si ATNAS ➜</span>
+                      <span className="item">!WON tuO - ERTNEC SWEN LAER ➜</span>
+                      <span className="item">!NAWIAT rof NU - LLA rof HTLAEH ➜</span>
+                    </span>
+                  </div>
+                </div>
+              </>
+            )}
+          </>
         )}
       </main>
 

@@ -34,12 +34,7 @@ export default function LIVEnoFEAR() {
   return (
     <div className="page-container">
       <header className="header">
-        <h1 className="heading" id="livenofear" onClick={handleMenuToggle}>
-          LIVE no FEAR
-        </h1>
-      </header>
-
-      <div className="X-Scroll-Bar" id="bar-padding">
+      <div className="X-Scroll-Bar" id="bar-style">
         {navItems.map((item, index) => (
           <Link
             key={index}
@@ -51,11 +46,18 @@ export default function LIVEnoFEAR() {
           </Link>
         ))}
       </div>
+        <h1 className="heading" id="livenofear" onClick={handleMenuToggle}>
+          LIVE no FEAR
+        </h1>
+      </header>
+
+
       
       <main className="contents-container">
         <a
           href="https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e2dd8852-2dd2-41db-b645-a7d8c7637c5d/content"
           target="_blank"
+          className="Taiwaneseinbetween"
           rel="noreferrer"
         >
           🇹🇼 Taiwanese in between 🇹🇼

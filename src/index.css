@@ -35,16 +35,19 @@ body {
 
 .header {
   display: flex;
-  background-color: white;
+  background-color: transparent;
   align-self: flex-start; /* Align to the left edge of the container */
   width: 100%;
   height:200px;
+  padding-top: 10px;
 }
 
 /* Logo styles */
 .TAIWAN-logo-container {
-background-color: #f37021;
-
+background-color: black;
+position: absolute;
+left:20px;
+padding-top: 3px;
 }
 
 .TAIWAN-logo {
@@ -53,7 +56,6 @@ height: 100px;
 object-fit: contain;
 cursor: pointer; /* Optional: gives visual feedback on hover */
 transition: transform 0.2s ease; /* Optional: add a hover effect */
-
 }
 
 .TAIWAN-logo:hover {
@@ -67,7 +69,7 @@ transform: scale(1.1); /* Slight zoom effect on hover */
   color: white;
   margin-left: auto; /* Push the heading to the right */
   margin-right: auto; /* Move the heading slightly to the left */
-  background-color: red;
+  background-color: transparent;
   align-self: flex-end; /* Align to the left edge of the container */
   margin-bottom: 80px;
 }
@@ -86,7 +88,7 @@ transform: scale(1.1); /* Slight zoom effect on hover */
   display: flex;
   position: relative; /* Ensure it stays below the logo */
   border-radius: 5px;
-  color: white;
+  color: silver;
   width: 50%;
   background-color: transparent;
   overflow-x: auto; /* Enable horizontal scrolling */
@@ -97,17 +99,20 @@ transform: scale(1.1); /* Slight zoom effect on hover */
   padding-bottom: 60px;
 }
 
-#bar-padding {
-  padding-bottom: 14px;
-  min-height: 46px;
+#bar-style {
+top:30px;
+background-color: transparent;
+height: 30px;
+overflow-y: hidden;
 }
+
 
 .X-Scroll-Bar::-webkit-scrollbar {
 height: 1px; /* Customize scrollbar height */
 }
 
 .X-Scroll-Bar::-webkit-scrollbar-thumb {
-background-color: rgba(255, 255, 255, 0.5); /* Style scrollbar thumb */
+background-color: #f37021; /* Style scrollbar thumb */
 border-radius: 5px;
 }
 
@@ -117,19 +122,12 @@ background-color: rgba(0, 0, 0, 0.2); /* Style scrollbar track */
 
 .X-Scroll-Bar-Item {
 text-decoration: none;
-color: white;
 padding: 8px 15px;
 flex-shrink: 0; /* Prevent items from shrinking */
 font-size: smaller;
 visibility: hidden;
-}
-
-#hithere  {
-  text-decoration: none;
-  color: white;
-  padding: 8px 15px;
-  flex-shrink: 0; /* Prevent items from shrinking */
-  font-size: smaller;
+position: relative;
+top: 60px
 }
 
 /* Visible state: shown */
@@ -140,7 +138,7 @@ visibility: hidden;
 }
 
 .X-Scroll-Bar-Item:hover {
-background-color: rgba(255, 255, 255, 0.1);
+color: #f37021;
 }
 
 /* Video Container CSS*/
@@ -193,6 +191,10 @@ background-color: rgba(255, 255, 255, 0.1);
   object-fit: contain;
   cursor: pointer; /* Optional: gives visual feedback on hover */
   transition: transform 0.2s ease; /* Optional: add a hover effect */
+
+  position: relative;
+
+
   }
 
 /*.logo-wrapper .TAIWAN-logo {
@@ -276,94 +278,96 @@ background-color: rgba(255, 255, 255, 0.1);
   }
 
 /* ticker */
-  .ticker-wrap-right-to-left {
-    width: 100%;
-    white-space: nowrap;
-    height: 3.5rem;
-    background-color: #FFCA46;
-    position: relative;
-    bottom: 60px;
-  }
+.ticker-wrap-right-to-left {
+  width: 100%;
+  height: 80px;
+  margin: 0 auto;
+  overflow: hidden;
+  white-space: nowrap;
+  position: sticky;
+  bottom: 600px;
+  height: 1.6rem;
+}
 
-  .ticker-right-to-left {
-    display: inline-block;
-    margin-top: 5px;
-    animation: marquee-right-to-left 20s linear infinite;
-  }
+.ticker-right-to-left {
+  display: inline-block;
+  animation: marquee-right-to-left 20s linear infinite;
+}
 
-  .item-collection-1 {
-    position: relative;
+.item-collection-1 {
+  position: relative;
+  left: 0%;
+  animation: swap-right-to-left 20s linear infinite;
+}
+
+.item {
+  display: inline-block;
+  padding: 0 1rem;
+  font-size: 1rem;
+  color: silver;   
+  font-weight: 800;
+  font-family: sans-serif;
+}
+
+/* Transition */
+@keyframes marquee-right-to-left {
+  0% {
+    transform: translateX(0)
+  }
+  100% {
+    transform: translateX(-100%)
+  }
+}
+
+@keyframes swap-right-to-left {
+  0%, 50% {
     left: 0%;
-    animation: swap-right-to-left 20s linear infinite;
   }
-  
-  .item {
-    display: inline-block;
-    padding: 0 1rem;
-    font-size: 2rem;
-    color: black;   
-    font-weight: 800;
-    font-family: sans-serif;
+  50.01%,
+  100% {
+    left: 100%;
   }
-  
-  /* Transition */
-  @keyframes marquee-right-to-left {
-    0% {
-      transform: translateX(0)
-    }
-    100% {
-      transform: translateX(-100%)
-    }
-  }
-  
-  @keyframes swap-right-to-left {
-    0%, 50% {
-      left: 0%;
-    }
-    50.01%,
-    100% {
-      left: 100%;
-    }
-  }
+}
 
 /* ticker */
 .ticker-wrap-left-to-right {
   width: 100%;
+  height: 80px;
+  margin: 0 auto;
+  overflow: hidden;
   white-space: nowrap;
-  height: 3.5rem;
-  background-color: #FFCA46;
+  height: 1.6rem;
   position: relative;
-  bottom: 560px;
+  bottom: 50px;
 }
 
 .ticker-left-to-right {
-  display: inline-block;
-  margin-top: 5px;
-  animation: marquee-left-to-right 20s linear infinite;
+display: inline-block;
+animation: marquee-left-to-right 20s linear infinite;
 }
 
 .item-collection-3 {
-  position: relative;
-  left: 100%; /* Start fully off-screen on the left */
-  animation: swap-left-to-right 20s linear infinite;
+position: relative;
+left: 100%; /* Start fully off-screen on the left */
+animation: swap-left-to-right 20s linear infinite;
 }
 
 /* Transition */
 @keyframes marquee-left-to-right {
-  0% {
-    transform: translateX(-100%); /* Start off-screen to the right */
-  }
-  100% {
-    transform: translateX(0); /* Move fully on-screen */
-  }
+0% {
+  transform: translateX(-100%); /* Start off-screen to the right */
+}
+100% {
+  transform: translateX(0); /* Move fully on-screen */
+}
 }
 
 @keyframes swap-left-to-right {
-  0%, 50% {
-    left: 100%; /* Start fully off-screen to the left */
-  }
-  50.01%,
-  100% {
-    left: 0%; /* Move to the original position */
-  }
+0%, 50% {
+  left: 100%; /* Start fully off-screen to the left */
+}
+50.01%,
+100% {
+  left: 0%; /* Move to the original position */
+}
 }
