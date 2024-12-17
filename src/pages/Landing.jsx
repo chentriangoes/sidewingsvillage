@@ -1,9 +1,9 @@
 import React, { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 
-import logo from "/Users/yitsun/Downloads/yitsun_chen/src/images/TAIWAN01.png";
-import gifImage from "/Users/yitsun/Downloads/yitsun_chen/src/images/Landing01.gif";
-import gitAudio from "/Users/yitsun/Downloads/yitsun_chen/src/audios/Landing01.mp3";
+import logo from "/Users/yitsun/Downloads/Yi-tsun_Chen/src/images/TAIWAN01.png";
+import gifImage from "/Users/yitsun/Downloads/Yi-tsun_Chen/src/images/Landing01.gif";
+import gitAudio from "/Users/yitsun/Downloads/Yi-tsun_Chen/src/audios/Landing01.mp3";
 
 export default function LIVEnoFEAR() {
   const [showGif, setShowGif] = useState(false);

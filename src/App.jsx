@@ -17,8 +17,8 @@ function App() {
   return (
     <Router>
       <Routes>
-        {/* Landing page for https://chentriangoes.github.io/yitsun_chen/  */}
-        <Route path="/yitsun_chen" element={<MainLayout showFooter={false} showHeader={false}><Landing /></MainLayout>} />        
+        {/* Landing page for https://chentriangoes.github.io/Yi-tsun_Chen/  */}
+        <Route path="/Yi-tsun_Chen" element={<MainLayout showFooter={false} showHeader={false}><Landing /></MainLayout>} />        
         {/* Landing page for https://chentriangoes.github.io/  */}
         <Route path="/" element={<MainLayout showFooter={false} showHeader={false}><Landing /></MainLayout>} />
         
