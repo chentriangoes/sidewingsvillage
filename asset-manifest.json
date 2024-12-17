@@ -1,30 +1,30 @@
 {
   "files": {
     "main.css": "/Yi-tsun_Chen/static/css/main.f54a91a5.css",
-    "main.js": "/Yi-tsun_Chen/static/js/main.bc3ff3dc.js",
+    "main.js": "/Yi-tsun_Chen/static/js/main.7005298a.js",
     "static/js/453.cc01dbe9.chunk.js": "/Yi-tsun_Chen/static/js/453.cc01dbe9.chunk.js",
     "static/media/landing01.gif": "/Yi-tsun_Chen/static/media/landing01.640b0d6f52cef1b438ae.gif",
     "static/media/CODEisLINK01.jpg": "/Yi-tsun_Chen/static/media/CODEisLINK01.ae99210c0e51846c90ec.jpg",
     "static/media/portrait-sketch-1.gif": "/Yi-tsun_Chen/static/media/portrait-sketch-1.7010485ab0c0f66c6a02.gif",
     "static/media/VTCAllSkratchedUpOne.ttf": "/Yi-tsun_Chen/static/media/VTCAllSkratchedUpOne.3cb2fc9118acdd5b7b89.ttf",
-    "static/media/Landing01.mp3": "/Yi-tsun_Chen/static/media/Landing01.965e2f7ac01cad8200a3.mp3",
+    "static/media/landing01.mp3": "/Yi-tsun_Chen/static/media/landing01.965e2f7ac01cad8200a3.mp3",
     "static/media/CODEisLINK03.jpg": "/Yi-tsun_Chen/static/media/CODEisLINK03.f2aadfae130cc4112313.jpg",
     "static/media/CODEisLINK04.jpg": "/Yi-tsun_Chen/static/media/CODEisLINK04.ca2a43a8997b5bfcd778.jpg",
     "static/media/CODEisLINK05.jpg": "/Yi-tsun_Chen/static/media/CODEisLINK05.c39408e83f0da81275ca.jpg",
     "static/media/CODEisLINK06.jpg": "/Yi-tsun_Chen/static/media/CODEisLINK06.147d2fd74685e1478460.jpg",
     "static/media/YITSUNCHEN_PHD.jpeg": "/Yi-tsun_Chen/static/media/YITSUNCHEN_PHD.4e9bbfc2d56608524531.jpeg",
     "static/media/CODEisLINK02.jpeg": "/Yi-tsun_Chen/static/media/CODEisLINK02.043d7b727b475e24444b.jpeg",
-    "static/media/TAIWAN01.png": "/Yi-tsun_Chen/static/media/TAIWAN01.6628140c1449610fb35e.png",
+    "static/media/taiwan01.png": "/Yi-tsun_Chen/static/media/taiwan01.6628140c1449610fb35e.png",
     "static/media/CV_Yi-Tsun.pdf": "/Yi-tsun_Chen/static/media/CV_Yi-Tsun.e176e09b532a1a155b39.pdf",
     "static/media/EraserRegular.ttf": "/Yi-tsun_Chen/static/media/EraserRegular.3f8aecef660ae811b2bc.ttf",
     "static/media/SqueakyChalkSound.ttf": "/Yi-tsun_Chen/static/media/SqueakyChalkSound.e54559e91cf03edda54f.ttf",
     "index.html": "/Yi-tsun_Chen/index.html",
     "main.f54a91a5.css.map": "/Yi-tsun_Chen/static/css/main.f54a91a5.css.map",
-    "main.bc3ff3dc.js.map": "/Yi-tsun_Chen/static/js/main.bc3ff3dc.js.map",
+    "main.7005298a.js.map": "/Yi-tsun_Chen/static/js/main.7005298a.js.map",
     "453.cc01dbe9.chunk.js.map": "/Yi-tsun_Chen/static/js/453.cc01dbe9.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f54a91a5.css",
-    "static/js/main.bc3ff3dc.js"
+    "static/js/main.7005298a.js"
   ]
 }
