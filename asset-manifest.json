@@ -1,9 +1,9 @@
 {
   "files": {
     "main.css": "/Yi-tsun_Chen/static/css/main.f54a91a5.css",
-    "main.js": "/Yi-tsun_Chen/static/js/main.823ad01b.js",
+    "main.js": "/Yi-tsun_Chen/static/js/main.bc3ff3dc.js",
     "static/js/453.cc01dbe9.chunk.js": "/Yi-tsun_Chen/static/js/453.cc01dbe9.chunk.js",
-    "static/media/Landing01.gif": "/Yi-tsun_Chen/static/media/Landing01.640b0d6f52cef1b438ae.gif",
+    "static/media/landing01.gif": "/Yi-tsun_Chen/static/media/landing01.640b0d6f52cef1b438ae.gif",
     "static/media/CODEisLINK01.jpg": "/Yi-tsun_Chen/static/media/CODEisLINK01.ae99210c0e51846c90ec.jpg",
     "static/media/portrait-sketch-1.gif": "/Yi-tsun_Chen/static/media/portrait-sketch-1.7010485ab0c0f66c6a02.gif",
     "static/media/VTCAllSkratchedUpOne.ttf": "/Yi-tsun_Chen/static/media/VTCAllSkratchedUpOne.3cb2fc9118acdd5b7b89.ttf",
@@ -20,11 +20,11 @@
     "static/media/SqueakyChalkSound.ttf": "/Yi-tsun_Chen/static/media/SqueakyChalkSound.e54559e91cf03edda54f.ttf",
     "index.html": "/Yi-tsun_Chen/index.html",
     "main.f54a91a5.css.map": "/Yi-tsun_Chen/static/css/main.f54a91a5.css.map",
-    "main.823ad01b.js.map": "/Yi-tsun_Chen/static/js/main.823ad01b.js.map",
+    "main.bc3ff3dc.js.map": "/Yi-tsun_Chen/static/js/main.bc3ff3dc.js.map",
     "453.cc01dbe9.chunk.js.map": "/Yi-tsun_Chen/static/js/453.cc01dbe9.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f54a91a5.css",
-    "static/js/main.823ad01b.js"
+    "static/js/main.bc3ff3dc.js"
   ]
 }
