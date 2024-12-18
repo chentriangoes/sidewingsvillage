@@ -1,4 +1,4 @@
-# Yi-tsun_Chen_Portfolio
+# yitsun_chen_Portfolio
 Yi-tsun's react portfolio through React.js
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
@@ -59,7 +59,7 @@ npm run deploy
 
 ## ⛓ Links
 Depolyed to GitHub:
-https://chentriangoes.github.io/Yi-tsun_Chen/ 
+https://chentriangoes.github.io/yitsun_chen/ 
 
 # Getting Started with Create React App
 
