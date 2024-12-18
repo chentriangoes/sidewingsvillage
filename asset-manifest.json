@@ -1,13 +1,14 @@
 {
   "files": {
     "main.css": "/Yi-tsun_Chen/static/css/main.f54a91a5.css",
-    "main.js": "/Yi-tsun_Chen/static/js/main.7005298a.js",
+    "main.js": "/Yi-tsun_Chen/static/js/main.746f91a6.js",
     "static/js/453.cc01dbe9.chunk.js": "/Yi-tsun_Chen/static/js/453.cc01dbe9.chunk.js",
-    "static/media/landing01.gif": "/Yi-tsun_Chen/static/media/landing01.640b0d6f52cef1b438ae.gif",
+    "static/media/landing.mp4": "/Yi-tsun_Chen/static/media/landing.045e5a8a295f66524072.mp4",
+    "static/media/goodaymite.mp4": "/Yi-tsun_Chen/static/media/goodaymite.1a887c44b09ef5e602e1.mp4",
     "static/media/CODEisLINK01.jpg": "/Yi-tsun_Chen/static/media/CODEisLINK01.ae99210c0e51846c90ec.jpg",
     "static/media/portrait-sketch-1.gif": "/Yi-tsun_Chen/static/media/portrait-sketch-1.7010485ab0c0f66c6a02.gif",
     "static/media/VTCAllSkratchedUpOne.ttf": "/Yi-tsun_Chen/static/media/VTCAllSkratchedUpOne.3cb2fc9118acdd5b7b89.ttf",
-    "static/media/landing01.mp3": "/Yi-tsun_Chen/static/media/landing01.965e2f7ac01cad8200a3.mp3",
+    "static/media/landing.mp3": "/Yi-tsun_Chen/static/media/landing.965e2f7ac01cad8200a3.mp3",
     "static/media/CODEisLINK03.jpg": "/Yi-tsun_Chen/static/media/CODEisLINK03.f2aadfae130cc4112313.jpg",
     "static/media/CODEisLINK04.jpg": "/Yi-tsun_Chen/static/media/CODEisLINK04.ca2a43a8997b5bfcd778.jpg",
     "static/media/CODEisLINK05.jpg": "/Yi-tsun_Chen/static/media/CODEisLINK05.c39408e83f0da81275ca.jpg",
@@ -20,11 +21,11 @@
     "static/media/SqueakyChalkSound.ttf": "/Yi-tsun_Chen/static/media/SqueakyChalkSound.e54559e91cf03edda54f.ttf",
     "index.html": "/Yi-tsun_Chen/index.html",
     "main.f54a91a5.css.map": "/Yi-tsun_Chen/static/css/main.f54a91a5.css.map",
-    "main.7005298a.js.map": "/Yi-tsun_Chen/static/js/main.7005298a.js.map",
+    "main.746f91a6.js.map": "/Yi-tsun_Chen/static/js/main.746f91a6.js.map",
     "453.cc01dbe9.chunk.js.map": "/Yi-tsun_Chen/static/js/453.cc01dbe9.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f54a91a5.css",
-    "static/js/main.7005298a.js"
+    "static/js/main.746f91a6.js"
   ]
 }
