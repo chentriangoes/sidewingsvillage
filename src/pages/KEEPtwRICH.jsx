@@ -1,12 +1,17 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
-
-import logo from '../images/taiwan01.png';
 
 // Array of video sources (src URLs)
 const videoUrls = [
-  "https://drive.google.com/file/d/1Ke-_i-t7G6Y2I0LkURYz4CvWWiwmi7Nz/view?usp=sharing",
-  "https://drive.google.com/file/d/1tpErmuGbEDRxzqNZZCoselpGIw-rhDEU/view?usp=sharing",
+  "https://www.youtube.com/embed/W_N9w5e9NrE?si=a-0vDYgam_FGH2Tg",
+  "https://www.youtube.com/embed/cC3vNgxM_B8?si=YvlTqg3APyiRNDac",
+  "https://www.youtube.com/embed/KTi--TWTr9c?si=ZFVidJ9wNnKcaP1J",
+  "https://www.youtube.com/embed/Hb1WDxSoSec?si=2R3fRCn0bCGxpa6k",
+  "https://www.youtube.com/embed/d3L2uPuxOxU?si=OJgnr86-UWmrLtqr",
+  "https://www.youtube.com/embed/n8Bw94T-OqA?si=KjECnf_V-KFnOczu",
+  "https://www.youtube.com/embed/TNwnyA_N9ZM?si=wXaMgLW_sCVVGzEi",
+  "https://www.youtube.com/embed/Uh4QGey2zTk?si=mu0DnMoii-mbt-yl",
+  "https://www.youtube.com/embed/kSz9oD3snbg?si=FqlfQVfmd3NaiFTg",
+  "https://www.youtube.com/embed/bf1W-_x6Rvo?si=xbQQGKdJcRo3bXyt",
 ];
 
 export default function KEEEtwRICH () {
@@ -16,21 +21,12 @@ export default function KEEEtwRICH () {
   const videoIndex = today.getDate() % videoUrls.length; // Cycles through videos based on the date
 
   return (
-    <div className="page-container">
-
-      <header className="header">
-      <div className="X-Scroll-Bar">
-                      <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
-                      <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
-                      </Link>
-                      </div>
-        <h1 className="heading">KEEP tw RICH</h1>
-      </header>                       
+    <div>                  
 
       <main className="contents-container">
-      <a href="https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e2dd8852-2dd2-41db-b645-a7d8c7637c5d/content" target="_blank" rel="noreferrer">
-      😣 everyday struggles 😣 (videos👇) 
-                </a>
+      <p>
+      Selection for chip in with Taiwan
+                </p>
 
         <iframe
           className="contents"
@@ -41,11 +37,6 @@ export default function KEEEtwRICH () {
             allowFullScreen
           ></iframe>
         </main>
-
-        <footer className="acknowledgement">
-        <p>Thank you for visiting my page!</p>
-        <p>Copyright &copy; 2025. All Rights Reserved</p>
-      </footer>
 
     </div>
   );

@@ -1,7 +1,4 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
-
-import logo from '../images/taiwan01.png';
 
 // Array of video sources (src URLs)
 const videoUrls = [
@@ -28,23 +25,14 @@ export default function EYESonLIFE() {
   const videoIndex = today.getDate() % videoUrls.length; // Cycles through videos based on the date
 
   return (
-    <div className="page-container">
-
-      <header className="header">
-      <div className="X-Scroll-Bar">
-                      <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
-                      <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
-                      </Link>
-                      </div>
-        <h1 className="heading">EYES on LIFE</h1>
-      </header>      
+    <div>   
 
 
       <main className='contents-container'>
 
-                <a href="https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e2dd8852-2dd2-41db-b645-a7d8c7637c5d/content" target="_blank" rel="noreferrer">
-                🤫 keep secrets, keep normal 🤫
-                </a>
+                <p>
+                Interview project with 15 health providers for HIV/AIDS in Taiwan
+                </p>
 
           <iframe
             className="contents"       
@@ -55,11 +43,6 @@ export default function EYESonLIFE() {
             allowFullScreen
           ></iframe>
       </main>
-
-      <footer className="acknowledgement">
-        <p>Thank you for visiting my page!</p>
-        <p>Copyright &copy; 2025. All Rights Reserved</p>
-      </footer>
 
     </div>
   );

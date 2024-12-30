@@ -17,7 +17,7 @@ body {
   font-style: normal;
 }
 
-/*LIVEnoFEAR as HOME and BLOWurMIND Style*/
+/*STARinASIA as HOME and BLOWurMIND Style*/
 /* FREEurMINDSTYLE */
 
 .page-container {
@@ -28,12 +28,7 @@ body {
   margin: 0;
 }
 
-#landing-background-gif {
-  opacity: 50%;
-}
-
-
-.header {
+.navbar {
   display: flex;
   background-color: transparent;
   align-self: flex-start; /* Align to the left edge of the container */
@@ -66,7 +61,7 @@ transform: scale(1.1); /* Slight zoom effect on hover */
   font-size: 24px;
   font-weight: bold;
   text-align: center;
-  color: white;
+  color: transparent;
   margin-left: auto; /* Push the heading to the right */
   margin-right: auto; /* Move the heading slightly to the left */
   background-color: transparent;
@@ -74,13 +69,8 @@ transform: scale(1.1); /* Slight zoom effect on hover */
   margin-bottom: 80px;
 }
 
-
-#livenofear {
-  cursor: pointer;
-}
-
 .heading:hover {
-  color: #f37021;
+  color: silver;
 }
 
 /* X-Scroll-Menu */
@@ -105,7 +95,6 @@ background-color: transparent;
 height: 30px;
 overflow-y: hidden;
 }
-
 
 .X-Scroll-Bar::-webkit-scrollbar {
 height: 1px; /* Customize scrollbar height */
@@ -150,7 +139,7 @@ color: #f37021;
   align-items: center;
   justify-content: center;
   padding: 20px;
-  color: #d9dcd6;
+  color: rgba(192, 192, 192, 0.72);
   background-color: transparent;
 }
 
@@ -164,7 +153,7 @@ color: #f37021;
 }
 
 /* Acknowledgemet as Footer*/ 
-.acknowledgement {
+.footer {
   text-align: center;
   padding: 10px;
   background-color: transparent;
@@ -173,59 +162,19 @@ color: #f37021;
   box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
 }
 
-.logo-wrapper {
-  display: flex;
-  justify-content: center;
-  width: 100%;
-}
-
-#careofroot {
+#pushtofeel {
   position: relative;
-  top:30%;
-  cursor: pointer;
+  top:60%;
   align-self: normal;
+  cursor: pointer;
+  z-index: 3; /* Higher than videos */
 }
 
-.contents-container .TAIWAN-logo {
-  width: 50%;
-  height: 50%;
-  object-fit: contain;
-  cursor: pointer; /* Optional: gives visual feedback on hover */
-  transition: transform 0.2s ease; /* Optional: add a hover effect */
-
-  position: relative;
-
-
-  }
-
-/*.logo-wrapper .TAIWAN-logo {
-  width: auto; /* Allow width to adjust dynamically */
-/*  height: auto; /* Allow height to adjust dynamically */
-/*  max-width: 20%; /* Set a maximum width relative to the screen size */
-/*  max-height: 15%; /* Set a maximum height relative to the screen size */
-/*  min-width: 120px; /* Ensure the logo does not shrink below this size */
-/*  min-height: 90px; /* Ensure the logo does not shrink below this size */
-/*  object-fit: contain; /* Maintain the aspect ratio of the logo */
-/*  cursor: pointer; /* Optional: gives visual feedback on hover */
-/*  transition: transform 0.2s ease; /* Optional: add a hover effect 
-}*/
-
-
-/* margin:auto;   
-  width:500px;
-  height:500px;
-  border-radius:250px;
-  font-size:80px;
-  text-align:center;*/
 
   .contents-container h3 {
     background-color: transparent;
     align-self: flex-start; /* Align to the left edge of the container */
     color: white;
-  }
-
-  #test {
-    font-size: 1rem;
   }
 
   .contents-container a {
@@ -370,4 +319,364 @@ animation: swap-left-to-right 20s linear infinite;
 100% {
   left: 0%; /* Move to the original position */
 }
+}
+
+
+.qr-linktree {
+  width: 50%;
+  height: 50%;
+  transition: opacity 3s ease-out;
+}
+
+.qr-linktree.fade-out {
+  opacity: 0;
+}
+
+/* Common fade-out styles */
+.fade-element {
+  transition: opacity 3s ease-out;
+}
+
+.fade-element.fade-out {
+  opacity: 0;
+}
+
+.not-allowed {
+  cursor: not-allowed !important;
+}
+
+.replacement-paragraph {
+  color: silver;
+  font-weight: bold;
+}
+
+.fullscreen-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+#coloredheading {
+  color:rgba(192, 192, 192, 0.72);
+}
+
+#coloredheading:hover {
+cursor: pointer;
+color: #c0c0c0;
+}
+
+#blackbackground {
+  background-color: black;
+}
+
+    /* Scrollable container */
+    .star-trek {
+      display: flex;
+      flex-wrap: wrap; /* Allow wrapping to new rows */
+      justify-content: center;
+      gap: 15px; /* Spacing between account boxes */
+      max-width: 90%;
+      max-height: 100%;
+      overflow-y: auto; /* Vertical scrolling for overflow content */
+      padding: 10px;
+      background: transparent;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+/* Container for flipping */
+.star-box {
+  perspective: 1000px; /* Create a 3D space for the flip effect */
+  width: 120px;
+  height: 120px;
+}
+
+.star-box-inner {
+  width: 100px;
+  height: 100px;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.6s;
+}
+
+
+.star-box-front,
+.star-box-back {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  position: absolute;
+  backface-visibility: hidden;
+}
+
+.star-box-front {
+  background: radial-gradient(circle, #1e90ff, #000);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(192, 192, 192, 0.72);
+  font-size: smaller;
+}
+
+.star-box-front::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: #c0c0c0;
+  border-radius: 50%;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.7);
+}
+
+.star-box-front::before {
+  content: '';
+  position: absolute;
+  width: 140px;
+  height: 30px;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.star-box-back {
+  background: #282c34;
+  transform: rotateY(180deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.star-box-inner:hover {
+  transform: rotateY(180deg);
+}
+
+
+.special-effect-container {
+  opacity: 60%;
+  height: 380px;
+  width: 380px;
+}
+
+#small-page-logo {
+  height: 140px;
+  width: 140px;
+  margin-top: 20px;
+  margin-left: 20px;
+}
+
+/* Circle container */
+.special-text-effect {
+  font-family: "Archivo Black", Arial, sans-serif;
+  background: rgb(133, 133, 133);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  border-radius: 50%;
+  position: relative; /* For positioning the triangle and words inside */
+  overflow: hidden; /* Hide any overflowing content */
+}
+
+#colored-special-text-effect {
+  background-color: #e1c38b;
+}
+
+
+
+/* Animated Triangle */
+.triangle {
+  width: 0;
+  height: 0;
+  border-left: 80px solid transparent;
+  border-right: 80px solid transparent;
+  border-bottom: 160px solid #9b6b9fc0;
+  position: absolute;
+  bottom: 0; /* Start at the bottom */
+  transform-origin: 50% 100%; /* Set the origin to the bottom center of the circle */
+  animation: move-triangle 5s infinite;
+  color: black;
+}
+
+#smaller-triangle {
+  border-left: 28px solid transparent;
+  border-right: 28px solid transparent;
+  border-bottom: 56px solid #9b6b9fc0;
+}
+
+/* Animated Square */
+.square {
+  width: 80px;
+  height: 80px;
+  background-color: transparent;
+  position: absolute;
+  animation: move-square 6s infinite;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4); /* Added shadow for depth */
+  color: black;
+}
+
+#smaller-square {
+  width: 30px;
+  height: 30px;
+}
+
+/* Animated Circle */
+.circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: transparent;
+  position: absolute;
+  animation: move-circle 7s infinite;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4); /* Added shadow for depth */
+  color: black;
+}
+
+#smaller-circle {
+  width: 36px;
+  height: 36px;
+}
+
+/* Triangle movement */
+@keyframes move-triangle {
+  0% {
+    transform: translate(50%, 50%) rotate(0deg);
+  }
+  25% {
+    transform: translate(-50%, -50%) rotate(90deg);
+  }
+  50% {
+    transform: translate(-50%, 50%) rotate(180deg);
+  }
+  75% {
+    transform: translate(50%, -50%) rotate(270deg);
+  }
+  100% {
+    transform: translate(50%, 50%) rotate(360deg);
+  }
+}
+
+/* Square movement */
+@keyframes move-square {
+  0% {
+    transform: translate(50%, 50%);
+  }
+  25% {
+    transform: translate(-50%, -50%);
+  }
+  50% {
+    transform: translate(-50%, 50%);
+  }
+  75% {
+    transform: translate(50%, -50%);
+  }
+  100% {
+    transform: translate(50%, 50%);
+  }
+}
+
+/* Circle movement (for the green circle) */
+@keyframes move-circle {
+  0% {
+    transform: translate(-80%, -100%) rotate(0deg); /* Start from upper-left */
+  }
+  25% {
+    transform: translate(0%, 0%) rotate(90deg); /* Move towards the middle and rotate */
+  }
+  50% {
+    transform: translate(0%, 0%) rotate(180deg); /* Slightly above the middle */
+  }
+  75% {
+    transform: translate(100%, -100%) rotate(270deg); /* Move closer to the upper-right */
+  }
+  100% {
+    transform: translate(-80%, -100%) rotate(360deg); /* Return to upper-left */
+  }
+}
+
+/* Text styling inside the circle */
+.words {
+  color: rgb(133, 133, 133);
+  font-size: 0;
+  line-height: 1.5;
+  text-align: center;
+  z-index: 1; /* Ensure text is above triangle */
+}
+
+#smaller-words span {
+font-size: 32px;
+color: #e1c38b;
+}
+
+.words span {
+  font-size: 5.5rem;
+  display: inline-block;
+  animation: move 3s ease-in-out infinite;
+}
+
+@keyframes move {
+  0% {
+    transform: translate(-30%, 0);
+  }
+  50% {
+    text-shadow: 0 25px 50px rgba(0, 0, 0, 0.75);
+  }
+  100% {
+    transform: translate(30%, 0);
+  }
+}
+
+/* Delayed animation for each word */
+.words span:nth-child(2) {
+  animation-delay: 0.5s;
+}
+
+.words span:nth-child(3) {
+  animation-delay: 1s;
+}
+
+.words span:nth-child(4) {
+  animation-delay: 1.5s;
+}
+
+.words span:nth-child(5) {
+  animation-delay: 2s;
+}
+
+.words span:nth-child(6) {
+  animation-delay: 2.5s;
+}
+
+.words span:nth-child(7) {
+  animation-delay: 3s;
+}
+
+#pagelogoGif {
+  opacity: 50%;
+}
+
+.fade-out {
+  animation: fadeOut 1s forwards;
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+  }
+}
+
+.special-effect-container.fade-out {
+  animation: fadeOut 3s forwards;
 }

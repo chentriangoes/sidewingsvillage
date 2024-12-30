@@ -10,28 +10,38 @@ import HEARmeTALK from "./pages/HEARmeTALK";
 import KEEPtwRICH from "./pages/KEEPtwRICH";
 import OPENtoWORK from "./pages/OPENtoWORK";
 import MOREDrCHEN from "./pages/MOREDrCHEN";
-import LIVEnoFEAR from "./pages/LIVEnoFEAR";
+import STARinASIA from "./pages/STARinASIA";
 import BLOWurMIND from './pages/BLOWurMIND';
+import HOMOsaPIEN from './pages/HOMOsaPIEN';
+import GIVExiFIST from './pages/GIVExiFIST';
+import JUMPtoNEXT from './pages/JUMPtoNEXT';
+import TAKEitEASY from './pages/TAKEitEASY';
+import ROOMofSELF from './pages/ROOMofSELF';
 
 function App() {
   return (
     <Router>
       <Routes>
         {/* Landing page for https://chentriangoes.github.io/yitsun_chen/  */}
-        <Route path="/yitsun_chen" element={<MainLayout showFooter={false} showHeader={false}><Landing /></MainLayout>} />        
+        <Route path="/yitsun_chen" element={<MainLayout showHeader={false}><Landing /></MainLayout>} />        
         {/* Landing page for https://chentriangoes.github.io/  */}
-        <Route path="/" element={<MainLayout showFooter={false} showHeader={false}><Landing /></MainLayout>} />
+        <Route path="/" element={<MainLayout showHeader={false}><Landing /></MainLayout>} />
         
-        {/* Route for LIVEnoFEAR.jsx */}
-        <Route path="/GOODayMITE" element={<MainLayout showFooter={false} showHeader={false}><GOODayMITE /></MainLayout>} />
-        <Route path="/EYESonLIFE" element={<MainLayout showFooter={false} showHeader={false}><EYESonLIFE /></MainLayout>} />
-        <Route path="/CODEisLINK" element={<MainLayout showFooter={false} showHeader={false}><CODEisLINK /></MainLayout>} />
-        <Route path="/HEARmeTALK" element={<MainLayout showFooter={false} showHeader={false}><HEARmeTALK /></MainLayout>} />
-        <Route path="/KEEPtwRICH" element={<MainLayout showFooter={false} showHeader={false}><KEEPtwRICH /></MainLayout>} />
-        <Route path="/OPENtoWORK" element={<MainLayout showFooter={false} showHeader={false}><OPENtoWORK /></MainLayout>} />
-        <Route path="/MOREDrCHEN" element={<MainLayout showFooter={false} showHeader={false}><MOREDrCHEN /></MainLayout>} />
-        <Route path="/LIVEnoFEAR" element={<MainLayout showFooter={false} showHeader={false}><LIVEnoFEAR /></MainLayout>} />
-        <Route path="/BLOWurMIND" element={<MainLayout showFooter={false} showHeader={false}><BLOWurMIND /></MainLayout>} />
+        {/* Route for STARinASIA.jsx */}
+        <Route path="/GOODayMITE" element={<MainLayout><GOODayMITE /></MainLayout>} />
+        <Route path="/EYESonLIFE" element={<MainLayout><EYESonLIFE /></MainLayout>} />
+        <Route path="/CODEisLINK" element={<MainLayout><CODEisLINK /></MainLayout>} />
+        <Route path="/HEARmeTALK" element={<MainLayout><HEARmeTALK /></MainLayout>} />
+        <Route path="/KEEPtwRICH" element={<MainLayout><KEEPtwRICH /></MainLayout>} />
+        <Route path="/OPENtoWORK" element={<MainLayout><OPENtoWORK /></MainLayout>} />
+        <Route path="/MOREDrCHEN" element={<MainLayout><MOREDrCHEN /></MainLayout>} />
+        <Route path="/STARinASIA" element={<MainLayout><STARinASIA /></MainLayout>} />
+        <Route path="/BLOWurMIND" element={<MainLayout><BLOWurMIND /></MainLayout>} />
+        <Route path="/HOMOsaPIEN" element={<MainLayout><HOMOsaPIEN /></MainLayout>} />
+        <Route path="/GIVExiFIST" element={<MainLayout><GIVExiFIST /></MainLayout>} />
+        <Route path="/JUMPtoNEXT" element={<MainLayout><JUMPtoNEXT /></MainLayout>} />
+        <Route path="/TAKEitEASY" element={<MainLayout><TAKEitEASY /></MainLayout>} />
+        <Route path="/ROOMofSELF" element={<MainLayout><ROOMofSELF /></MainLayout>} />
       </Routes>
     </Router>
   );

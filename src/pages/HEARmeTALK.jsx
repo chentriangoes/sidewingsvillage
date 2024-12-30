@@ -1,7 +1,4 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
-
-import logo from '../images/taiwan01.png';
 
 // Array of video sources (src URLs)
 const videoUrls = [
@@ -19,16 +16,7 @@ export default function HEARmeTALK() {
   const videoIndex = today.getDate() % videoUrls.length; // Cycles through videos based on the date
 
   return (
-    <div className="page-container">
-
-      <header className="header">
-      <div className="X-Scroll-Bar">
-                      <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
-                      <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
-                      </Link>
-                      </div>
-        <h1 className="heading">HEAR me TALK</h1>
-      </header>
+    <div>
 
      <main className='contents-container'>
       
@@ -45,11 +33,6 @@ export default function HEARmeTALK() {
             allowFullScreen
           ></iframe>
         </main> 
-
-        <footer className="acknowledgement">
-        <p>Thank you for visiting my page!</p>
-        <p>Copyright &copy; 2025. All Rights Reserved</p>
-      </footer>
 
     </div>
   );

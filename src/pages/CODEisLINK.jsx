@@ -1,12 +1,9 @@
 import React, { useState, useEffect, useMemo } from 'react';
-import { Link } from 'react-router-dom';
-
-import logo from '../images/taiwan01.png';
 
 // Import images
-import CODEisLINK01 from '../images/CODEisLINK01.jpg';
+import CODEisLINK01 from '../images/CODEisLINK01.jpeg';
 import CODEisLINK02 from '../images/CODEisLINK02.jpeg';
-import CODEisLINK03 from '../images/CODEisLINK03.jpg';
+import CODEisLINK03 from '../images/CODEisLINK03.JPG';
 import CODEisLINK04 from '../images/CODEisLINK04.jpg';
 import CODEisLINK05 from '../images/CODEisLINK05.jpg';
 import CODEisLINK06 from '../images/CODEisLINK06.jpg';
@@ -89,16 +86,7 @@ export default function CODEisLINK() {
   if (!currentCODEisLINK) return null;
 
   return (
-    <div className="page-container">
-
-      <header className="header">
-      <div className="X-Scroll-Bar">
-                      <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
-                      <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
-                      </Link>
-                      </div>
-        <h1 className="heading">CODE is LINK</h1>
-      </header>
+    <div>
             
       <main className="contents-container">
         <div>
@@ -137,10 +125,6 @@ export default function CODEisLINK() {
     
 
       </main>
-      <footer className="acknowledgement">
-        <p>Thank you for visiting my page!</p>
-        <p>Copyright &copy; 2025. All Rights Reserved</p>
-      </footer>
 
     </div>
   );

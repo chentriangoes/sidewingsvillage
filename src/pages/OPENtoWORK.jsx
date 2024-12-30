@@ -1,9 +1,7 @@
 import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
 
 import Career from '../downloads/CV_Yi-Tsun.pdf';
 import portraitGif from '../images/portrait-sketch-1.gif';
-import logo from '../images/taiwan01.png';
 
 export default function OPENtoWORK() {
   const [downloaded, setDownloaded] = useState(false); // Track if the CV has been downloaded
@@ -29,22 +27,11 @@ export default function OPENtoWORK() {
   };
 
   return (
-    <div className="page-container">
-
-      <header className="header">
-      <div className="X-Scroll-Bar">
-                      <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
-                      <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
-                      </Link>
-                      </div>
-        <h1 className="heading">OPEN to WORK</h1>
-      </header>          
-                          
-            
+    <div>       
       <main className="contents-container">
-              <a href="https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e2dd8852-2dd2-41db-b645-a7d8c7637c5d/content" target="_blank" rel="noreferrer">
-              🙏 belief in consensus 🙏
-                </a>
+              <p>
+              Dr CHEN's independent work experience
+                </p>
                 {downloaded && <p className="thankyou">Thank you and have fun!</p>}
         <img
           className="contents"
@@ -55,11 +42,6 @@ export default function OPENtoWORK() {
           role="button" // Accessibility for the GIF
         />
       </main>
-
-      <footer className="acknowledgement">
-        <p>Thank you for visiting my page!</p>
-        <p>Copyright &copy; 2025. All Rights Reserved</p>
-      </footer>
     </div>
   );
 }

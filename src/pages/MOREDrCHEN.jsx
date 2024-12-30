@@ -1,8 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
 
 import Yitsun_PhD from '../images/YITSUNCHEN_PHD.jpeg';
-import logo from '../images/taiwan01.png';
 
 export default function MOREDrCHEN() {
   const [downloaded, setDownloaded] = useState(false); // Track if the action has been acknowledged
@@ -29,21 +27,12 @@ export default function MOREDrCHEN() {
   };
 
   return (
-    <div className="page-container">
-
-      <header className="header">
-      <div className="X-Scroll-Bar">
-                      <Link to="/LIVEnoFEAR" className="TAIWAN-logo-container">
-                      <img src={logo} className="TAIWAN-logo" alt="TAIWAN Logo" />
-                      </Link>
-                      </div>
-        <h1 className="heading">MORE Dr CHEN</h1>
-      </header>    
+    <div>
 
       <main className="contents-container">
-      <a href="https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e2dd8852-2dd2-41db-b645-a7d8c7637c5d/content" target="_blank" rel="noreferrer">
-      💙 love oneself, love others 💛
-                </a>
+      <p>
+      Free open resource
+                </p>
                 {downloaded && <p className="thankyou">Thank you and have fun!</p>}
         <img
           className="contents"
@@ -54,11 +43,6 @@ export default function MOREDrCHEN() {
           role="button" // Accessibility for the GIF
         />
         </main>
-
-        <footer className="acknowledgement">
-        <p>Thank you for visiting my page!</p>
-        <p>Copyright &copy; 2025. All Rights Reserved</p>
-      </footer>
     </div>
   );
 }
