@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/yitsun_chen/static/css/main.1ed1722d.css",
-    "main.js": "/yitsun_chen/static/js/main.beffa43c.js",
+    "main.css": "/yitsun_chen/static/css/main.2c814621.css",
+    "main.js": "/yitsun_chen/static/js/main.dcfcf197.js",
     "static/js/453.e56c0721.chunk.js": "/yitsun_chen/static/js/453.e56c0721.chunk.js",
     "static/media/mainbackground.gif": "/yitsun_chen/static/media/mainbackground.a2bde675be10d34f755e.gif",
     "static/media/landing.mp4": "/yitsun_chen/static/media/landing.8d3c94b34284733eac20.mp4",
@@ -25,12 +25,12 @@
     "static/media/archivo-black-latin-400-normal.woff": "/yitsun_chen/static/media/archivo-black-latin-400-normal.58a301a65404a4d6d932.woff",
     "static/media/archivo-black-latin-ext-400-normal.woff": "/yitsun_chen/static/media/archivo-black-latin-ext-400-normal.5ab5ba92ce4560043a3b.woff",
     "index.html": "/yitsun_chen/index.html",
-    "main.1ed1722d.css.map": "/yitsun_chen/static/css/main.1ed1722d.css.map",
-    "main.beffa43c.js.map": "/yitsun_chen/static/js/main.beffa43c.js.map",
+    "main.2c814621.css.map": "/yitsun_chen/static/css/main.2c814621.css.map",
+    "main.dcfcf197.js.map": "/yitsun_chen/static/js/main.dcfcf197.js.map",
     "453.e56c0721.chunk.js.map": "/yitsun_chen/static/js/453.e56c0721.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.1ed1722d.css",
-    "static/js/main.beffa43c.js"
+    "static/css/main.2c814621.css",
+    "static/js/main.dcfcf197.js"
   ]
 }
