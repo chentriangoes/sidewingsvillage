@@ -1,31 +1,36 @@
 {
   "files": {
-    "main.css": "/yitsun_chen/static/css/main.67ac4c52.css",
-    "main.js": "/yitsun_chen/static/js/main.0b445925.js",
+    "main.css": "/yitsun_chen/static/css/main.1ed1722d.css",
+    "main.js": "/yitsun_chen/static/js/main.beffa43c.js",
     "static/js/453.e56c0721.chunk.js": "/yitsun_chen/static/js/453.e56c0721.chunk.js",
-    "static/media/landing.mp4": "/yitsun_chen/static/media/landing.045e5a8a295f66524072.mp4",
+    "static/media/mainbackground.gif": "/yitsun_chen/static/media/mainbackground.a2bde675be10d34f755e.gif",
+    "static/media/landing.mp4": "/yitsun_chen/static/media/landing.8d3c94b34284733eac20.mp4",
+    "static/media/punchpooh.mp4": "/yitsun_chen/static/media/punchpooh.0a0375b8bc7a68feb158.mp4",
     "static/media/goodaymite.mp4": "/yitsun_chen/static/media/goodaymite.1a887c44b09ef5e602e1.mp4",
-    "static/media/CODEisLINK01.jpg": "/yitsun_chen/static/media/CODEisLINK01.ae99210c0e51846c90ec.jpg",
+    "static/media/fireworks.mp4": "/yitsun_chen/static/media/fireworks.03b1ad569733b77fcb80.mp4",
+    "static/media/CODEisLINK02.jpeg": "/yitsun_chen/static/media/CODEisLINK02.1bb178d2a91f81d2f16b.jpeg",
+    "static/media/CODEisLINK03.JPG": "/yitsun_chen/static/media/CODEisLINK03.cc21ef81d78b38586d4b.JPG",
     "static/media/portrait-sketch-1.gif": "/yitsun_chen/static/media/portrait-sketch-1.7010485ab0c0f66c6a02.gif",
     "static/media/VTCAllSkratchedUpOne.ttf": "/yitsun_chen/static/media/VTCAllSkratchedUpOne.3cb2fc9118acdd5b7b89.ttf",
-    "static/media/landing.mp3": "/yitsun_chen/static/media/landing.965e2f7ac01cad8200a3.mp3",
-    "static/media/CODEisLINK03.jpg": "/yitsun_chen/static/media/CODEisLINK03.f2aadfae130cc4112313.jpg",
     "static/media/CODEisLINK04.jpg": "/yitsun_chen/static/media/CODEisLINK04.ca2a43a8997b5bfcd778.jpg",
     "static/media/CODEisLINK05.jpg": "/yitsun_chen/static/media/CODEisLINK05.c39408e83f0da81275ca.jpg",
     "static/media/CODEisLINK06.jpg": "/yitsun_chen/static/media/CODEisLINK06.147d2fd74685e1478460.jpg",
+    "static/media/CODEisLINK01.jpeg": "/yitsun_chen/static/media/CODEisLINK01.efac6ef3adf7b98c1940.jpeg",
     "static/media/YITSUNCHEN_PHD.jpeg": "/yitsun_chen/static/media/YITSUNCHEN_PHD.4e9bbfc2d56608524531.jpeg",
-    "static/media/CODEisLINK02.jpeg": "/yitsun_chen/static/media/CODEisLINK02.043d7b727b475e24444b.jpeg",
-    "static/media/taiwan01.png": "/yitsun_chen/static/media/taiwan01.6628140c1449610fb35e.png",
     "static/media/CV_Yi-Tsun.pdf": "/yitsun_chen/static/media/CV_Yi-Tsun.e176e09b532a1a155b39.pdf",
     "static/media/EraserRegular.ttf": "/yitsun_chen/static/media/EraserRegular.3f8aecef660ae811b2bc.ttf",
     "static/media/SqueakyChalkSound.ttf": "/yitsun_chen/static/media/SqueakyChalkSound.e54559e91cf03edda54f.ttf",
+    "static/media/archivo-black-latin-400-normal.woff2": "/yitsun_chen/static/media/archivo-black-latin-400-normal.fc847a1f8d3d31390e0a.woff2",
+    "static/media/archivo-black-latin-ext-400-normal.woff2": "/yitsun_chen/static/media/archivo-black-latin-ext-400-normal.217614512cd6705b337c.woff2",
+    "static/media/archivo-black-latin-400-normal.woff": "/yitsun_chen/static/media/archivo-black-latin-400-normal.58a301a65404a4d6d932.woff",
+    "static/media/archivo-black-latin-ext-400-normal.woff": "/yitsun_chen/static/media/archivo-black-latin-ext-400-normal.5ab5ba92ce4560043a3b.woff",
     "index.html": "/yitsun_chen/index.html",
-    "main.67ac4c52.css.map": "/yitsun_chen/static/css/main.67ac4c52.css.map",
-    "main.0b445925.js.map": "/yitsun_chen/static/js/main.0b445925.js.map",
+    "main.1ed1722d.css.map": "/yitsun_chen/static/css/main.1ed1722d.css.map",
+    "main.beffa43c.js.map": "/yitsun_chen/static/js/main.beffa43c.js.map",
     "453.e56c0721.chunk.js.map": "/yitsun_chen/static/js/453.e56c0721.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.67ac4c52.css",
-    "static/js/main.0b445925.js"
+    "static/css/main.1ed1722d.css",
+    "static/js/main.beffa43c.js"
   ]
 }
