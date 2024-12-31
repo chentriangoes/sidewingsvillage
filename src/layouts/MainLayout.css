@@ -6,7 +6,6 @@ html, body {
   overflow-y: auto; /* Allow vertical scrolling only if absolutely needed */
   /* overflow: hidden; Disables scrolling */
   overflow-x: hidden; /* Disables horizontal scrolling*/
-  background-color: rgba(170, 170, 59, 0.626);
   background-image: url("../images/mainbackground.gif");
   background-size: cover;
 }
