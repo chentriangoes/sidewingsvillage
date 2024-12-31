@@ -16,6 +16,7 @@ const pageItems = [
   { title: 'TAKE it EASY', link: '/TAKEitEASY' },
   { title: 'ROOM of SELF', link: '/ROOMofSELF' },
   { title: 'JUMP to NEXT', link: '/JUMPtoNEXT' },
+  { title: 'GIVE xi FIST', link: '/GIVExiFIST' },
 ];
 
 export default function Navbar() {

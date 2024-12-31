@@ -73,8 +73,6 @@ export default function JUMPtoNEXT() {
   }, []);
 
   return (
-    <div>
-
       <main className="contents-container">
         <p>WHERE DO YOU WANNA LAND?</p>
         <div className="star-trek">
@@ -101,7 +99,6 @@ export default function JUMPtoNEXT() {
           ))}
         </div>
       </main>
-    </div>
   );
 }
 

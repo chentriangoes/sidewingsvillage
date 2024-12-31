@@ -85,9 +85,7 @@ export default function CODEisLINK() {
 
   if (!currentCODEisLINK) return null;
 
-  return (
-    <div>
-            
+  return (  
       <main className="contents-container">
         <div>
             <h3>
@@ -120,12 +118,6 @@ export default function CODEisLINK() {
             </span>
             </div>
           </div>
-
-
-    
-
       </main>
-
-    </div>
   );
 }

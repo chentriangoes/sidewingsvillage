@@ -26,8 +26,7 @@ export default function OPENtoWORK() {
     setDownloaded(true); // Set download state to true once the CV is downloaded
   };
 
-  return (
-    <div>       
+  return (     
       <main className="contents-container">
               <p>
               Dr CHEN's independent work experience
@@ -42,6 +41,5 @@ export default function OPENtoWORK() {
           role="button" // Accessibility for the GIF
         />
       </main>
-    </div>
   );
 }

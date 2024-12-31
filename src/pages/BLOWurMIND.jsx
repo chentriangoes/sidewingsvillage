@@ -2,11 +2,8 @@
 import React from 'react';
 
 
-const FREEurMIND = () => {
+const BLOWurMIND = () => {
   return (
-    <div>
-                           
-
       <main className="contents-container" id="youtube-container">
       <p>
       China's United Front Exposed - ep1
@@ -21,9 +18,7 @@ const FREEurMIND = () => {
           allowFullScreen
         ></iframe>
       </main>
-
-    </div>
   );
 };
 
-export default FREEurMIND;
+export default BLOWurMIND;

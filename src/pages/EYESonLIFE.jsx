@@ -25,15 +25,10 @@ export default function EYESonLIFE() {
   const videoIndex = today.getDate() % videoUrls.length; // Cycles through videos based on the date
 
   return (
-    <div>   
-
-
       <main className='contents-container'>
-
                 <p>
                 Interview project with 15 health providers for HIV/AIDS in Taiwan
                 </p>
-
           <iframe
             className="contents"       
             src={videoUrls[videoIndex]}
@@ -43,7 +38,5 @@ export default function EYESonLIFE() {
             allowFullScreen
           ></iframe>
       </main>
-
-    </div>
   );
 }

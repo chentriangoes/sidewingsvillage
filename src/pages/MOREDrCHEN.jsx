@@ -27,8 +27,6 @@ export default function MOREDrCHEN() {
   };
 
   return (
-    <div>
-
       <main className="contents-container">
       <p>
       Free open resource
@@ -43,6 +41,5 @@ export default function MOREDrCHEN() {
           role="button" // Accessibility for the GIF
         />
         </main>
-    </div>
   );
 }

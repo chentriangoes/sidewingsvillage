@@ -6,8 +6,6 @@ import goodaymite from '../videos/goodaymite.mp4'
 export default function GOODayMITE () {
 
   return (
-    <div>
-
      <main className='contents-container'>
      <a href="https://drive.google.com/file/d/1nfMnu2VPNnO-oLzgNUfKAPxxBReyV-vt/view?usp=sharing" target="_blank" rel="noreferrer">
      Digital movements - access upon request
@@ -22,7 +20,5 @@ export default function GOODayMITE () {
             allowFullScreen
           ></iframe>
         </main>   
-
-    </div>
   );
 }

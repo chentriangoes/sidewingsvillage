@@ -1,8 +1,8 @@
 import React, { useState, useRef } from 'react';
 import { useNavigate } from 'react-router-dom'; // Assuming you're using React Router
-import GIVExiFIST from '../videos/punchpooh.mp4';
+import PUNCHxiFACE from '../videos/punchpooh.mp4';
 
-export default function GOODayMITE() {
+export default function GIVExiFIST() {
   const [playVideo, setPlayVideo] = useState(false); // Track if video should play
   const videoRef = useRef(null); // Reference to the video element
   const navigate = useNavigate(); // React Router navigation
@@ -19,12 +19,12 @@ export default function GOODayMITE() {
   };
 
   return (
-    <div className={`page-container ${playVideo ? 'video-playing' : ''}`}>
+      <main className={playVideo ? 'video-playing' : ''}>
       {!playVideo && (
         <header className="header">
-          <div className="X-Scroll-Bar"></div>
+      
           <h1 className="heading" id="coloredheading" onClick={handlePlayVideo}>
-            GIVE xi FIST
+            PUNCH NOW!
           </h1>
         </header>
       )}
@@ -33,7 +33,7 @@ export default function GOODayMITE() {
       {playVideo && (
         <video
           className="fullscreen-video"
-          src={GIVExiFIST}
+          src={PUNCHxiFACE}
           ref={videoRef}
           onEnded={handleVideoEnd}
           autoPlay
@@ -51,7 +51,7 @@ export default function GOODayMITE() {
       )}
 
       {!playVideo && (
-        <main className="contents-container">
+        <div className='contents-container'>
           <div className="ticker-wrap-right-to-left">
             <div className="ticker-right-to-left">
               <span className="item-collection-1">
@@ -85,15 +85,8 @@ export default function GOODayMITE() {
               </span>
             </div>
           </div>
-        </main>
+        </div>
       )}
-
-      {!playVideo && (
-        <footer className="acknowledgement">
-          <p>Thank you for visiting my page!</p>
-          <p>Copyright &copy; 2025. All Rights Reserved</p>
-        </footer>
-      )}
-    </div>
+</main>
   );
 }

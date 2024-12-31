@@ -21,8 +21,6 @@ export default function KEEEtwRICH () {
   const videoIndex = today.getDate() % videoUrls.length; // Cycles through videos based on the date
 
   return (
-    <div>                  
-
       <main className="contents-container">
       <p>
       Selection for chip in with Taiwan
@@ -37,7 +35,5 @@ export default function KEEEtwRICH () {
             allowFullScreen
           ></iframe>
         </main>
-
-    </div>
   );
 }

@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom";
 import landingVideo from "../videos/landing.mp4";
 import '@fontsource/archivo-black'; // Defaults to weight 400
 
-export default function STARinASIA() {
+export default function LANDING() {
   const [showVideo, setShowVideo] = useState(false);
   const [fadeState, setFadeState] = useState({ Push: false, To: false, Feel: false });
   const [disableClick, setDisableClick] = useState(false);
@@ -34,7 +34,7 @@ export default function STARinASIA() {
   const handleLandingVideoEnd = () => navigate("/GIVExiFIST");
 
   return (
-    <div>
+      <main className="showvideo">
       {showVideo && (
         <video
           ref={videoRef}
@@ -55,21 +55,21 @@ export default function STARinASIA() {
 
       {!showVideo && (
         <header
-          className="header"
-          id="pushtofeel"
           style={{
             zIndex: 2,
             position: "relative",
-            cursor: disableClick ? "not-allowed" : "pointer",
           }}
         >
-          <h1 className="heading">
+          <h1 className="pushtofeel">
             <p className={`fade-element ${fadeState.Push ? "fade-out" : ""}`}>PUSH</p>
             <div
               className={`special-effect-container ${fadeState.Push ? "fade-out" : ""}`}
               onClick={handleHeaderClick}
+              style={{
+                cursor: disableClick ? "not-allowed" : "pointer",
+              }}
             >
-              <div className="special-text-effect" >
+              <div className="special-text-effect">
                 <div className="triangle">點</div>
                 <div className="square">關</div>
                 <div className="circle">陳</div>
@@ -97,9 +97,9 @@ export default function STARinASIA() {
         </header>
       )}
 
-    <p className="replacement-paragraph">TREK us BACK</p>
-
-
-    </div>
+      {showVideo && (
+        <p className="replacement-paragraph">TREK us BACK</p>
+      )}
+      </main>
   );
 }

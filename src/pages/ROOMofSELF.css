@@ -27,13 +27,13 @@
 .text-container > div:nth-child(2) {
     left: 70vw;
     top: 30vh;
-    animation-delay: 4s;
+    animation-delay: 2s;
 }
 
 .text-container > div:nth-child(3) {
     left: 50vw;
     top: 50vh;
-    animation-delay: 8s;
+    animation-delay: 4s;
 }
 
 .text-container > div:nth-child(4) {
@@ -43,10 +43,35 @@
 }
 
 .text-container > div:nth-child(5) {
-    left: 70vw;
-    top: 70vh;
-    animation-delay: 2s;
+    left: 50vw;
+    top: 20vh;
+    animation-delay: 8s;
 }
+
+.text-container > div:nth-child(6) {
+    left: 40vw;
+    top: 30vh;
+    animation-delay: 10s;
+}
+
+.text-container > div:nth-child(7) {
+    left: 20vw;
+    top: 20vh;
+    animation-delay: 12s;
+}
+
+.text-container > div:nth-child(8) {
+    left: 30vw;
+    top: 10vh;
+    animation-delay: 14s;
+}
+
+.text-container > div:nth-child(9) {
+    left: 10vw;
+    top: 60svh;
+    animation-delay: 16s;
+}
+
 
 @keyframes come2life {
     0% {

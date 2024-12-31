@@ -12,7 +12,6 @@ export default function STARinASIA() {
   const videoIndex = today.getDate() % videoUrls.length;
 
   return (
-    <div>      
       <main className="contents-container">
         <p>
           Where Dr Chen is from (randomised content)
@@ -27,6 +26,5 @@ export default function STARinASIA() {
           allowFullScreen
         ></iframe>
       </main>
-    </div>
   );
 }

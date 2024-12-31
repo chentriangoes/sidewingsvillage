@@ -7,7 +7,7 @@ export default function MainLayout({ children, showHeader = true, showFooter = t
   console.log("Rendering MainLayout with showFooter:", showFooter);
   console.log("Children in MainLayout:", React.Children.toArray(children));
   return (
-    <div>
+    <div className='container'>
 
       {/* Conditionally render the header */}
       {showHeader && <Navbar/>}

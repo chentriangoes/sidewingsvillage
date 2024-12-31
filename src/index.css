@@ -37,26 +37,6 @@ body {
   padding-top: 10px;
 }
 
-/* Logo styles */
-.TAIWAN-logo-container {
-background-color: transparent;
-position: absolute;
-left:20px;
-padding-top: 3px;
-}
-
-.TAIWAN-logo {
-width: 120px;
-height: 100px;
-object-fit: contain;
-cursor: pointer; /* Optional: gives visual feedback on hover */
-transition: transform 0.2s ease; /* Optional: add a hover effect */
-}
-
-.TAIWAN-logo:hover {
-transform: scale(1.1); /* Slight zoom effect on hover */
-}
-
 .heading {
   font-size: 24px;
   font-weight: bold;
@@ -71,64 +51,6 @@ transform: scale(1.1); /* Slight zoom effect on hover */
 
 .heading:hover {
   color: silver;
-}
-
-/* X-Scroll-Menu */
-.X-Scroll-Bar {
-  display: flex;
-  position: relative; /* Ensure it stays below the logo */
-  border-radius: 5px;
-  color: silver;
-  width: 50%;
-  background-color: transparent;
-  overflow-x: auto; /* Enable horizontal scrolling */
-  white-space: nowrap; /* Prevent items from wrapping */
-  scroll-behavior: smooth; /* Smooth scrolling experience */
-  background-color: transparent;
-  margin: 10px auto; /* Center horizontally and add spacing from the top */
-  padding-bottom: 60px;
-}
-
-#bar-style {
-top:30px;
-background-color: transparent;
-height: 30px;
-overflow-y: hidden;
-}
-
-.X-Scroll-Bar::-webkit-scrollbar {
-height: 1px; /* Customize scrollbar height */
-}
-
-.X-Scroll-Bar::-webkit-scrollbar-thumb {
-background-color: #f37021; /* Style scrollbar thumb */
-border-radius: 5px;
-}
-
-.X-Scroll-Bar::-webkit-scrollbar-track {
-background-color: rgba(0, 0, 0, 0.2); /* Style scrollbar track */
-}
-
-.X-Scroll-Bar-Item {
-text-decoration: none;
-padding: 8px 15px;
-flex-shrink: 0; /* Prevent items from shrinking */
-font-size: smaller;
-visibility: hidden;
-position: relative;
-top: 60px;
-color: silver;
-}
-
-/* Visible state: shown */
-.X-Scroll-Bar-Item.visible {
-  visibility: visible;
-  opacity: 1;
-  transition-delay: 0s;
-}
-
-.X-Scroll-Bar-Item:hover {
-color: #f37021;
 }
 
 /* Video Container CSS*/
@@ -152,8 +74,16 @@ color: #f37021;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
-/* Acknowledgemet as Footer*/ 
+/* Container for content */
+.container {
+  min-height: 100vh; /* Full viewport height */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Footer */
 .footer {
+  margin-top: auto;
   text-align: center;
   padding: 10px;
   background-color: transparent;
@@ -162,14 +92,14 @@ color: #f37021;
   box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
 }
 
-#pushtofeel {
-  position: relative;
-  top:60%;
-  align-self: normal;
-  cursor: pointer;
-  z-index: 3; /* Higher than videos */
+.pushtofeel {
+ color: transparent;
+ justify-self: center;
 }
 
+.pushtofeel:hover {
+  color: silver;
+}
 
   .contents-container h3 {
     background-color: transparent;
@@ -321,20 +251,10 @@ animation: swap-left-to-right 20s linear infinite;
 }
 }
 
-
-.qr-linktree {
-  width: 50%;
-  height: 50%;
-  transition: opacity 3s ease-out;
-}
-
-.qr-linktree.fade-out {
-  opacity: 0;
-}
-
 /* Common fade-out styles */
 .fade-element {
   transition: opacity 3s ease-out;
+  justify-self: center;
 }
 
 .fade-element.fade-out {
@@ -348,6 +268,7 @@ animation: swap-left-to-right 20s linear infinite;
 .replacement-paragraph {
   color: silver;
   font-weight: bold;
+  justify-self: center;
 }
 
 .fullscreen-video {
@@ -365,12 +286,7 @@ animation: swap-left-to-right 20s linear infinite;
 }
 
 #coloredheading:hover {
-cursor: pointer;
 color: #c0c0c0;
-}
-
-#blackbackground {
-  background-color: black;
 }
 
     /* Scrollable container */
@@ -466,6 +382,8 @@ color: #c0c0c0;
   opacity: 60%;
   height: 380px;
   width: 380px;
+  border-radius: 50%;
+  background-color: transparent;
 }
 
 #small-page-logo {
@@ -488,13 +406,22 @@ color: #c0c0c0;
   border-radius: 50%;
   position: relative; /* For positioning the triangle and words inside */
   overflow: hidden; /* Hide any overflowing content */
+  animation: rotate-counter-clockwise 5s linear infinite; /* Add animation */
+}
+
+/* Keyframes for rotation */
+@keyframes rotate-counter-clockwise {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
 }
 
 #colored-special-text-effect {
   background-color: #e1c38b;
 }
-
-
 
 /* Animated Triangle */
 .triangle {
@@ -679,4 +606,26 @@ color: #e1c38b;
 
 .special-effect-container.fade-out {
   animation: fadeOut 3s forwards;
+}
+
+.countdown-container {
+  margin-top: 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  color: red;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.countdown span {
+  padding: 5px 10px;
+  border-radius: 5px;
+  background-color: #f3f3f3;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }

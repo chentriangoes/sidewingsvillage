@@ -1,10 +1,8 @@
 // FREEurMIND.jsx
 import React from 'react';
 
-const FREEurMIND = () => {
+const HOMOsaPIEN = () => {
   return (
-    <div>
-
       <main className="contents-container" id="youtube-container">
       <p>
       Through lens of medical anthropology
@@ -19,9 +17,7 @@ const FREEurMIND = () => {
           allowFullScreen
         ></iframe>
       </main>
-
-    </div>
   );
 };
 
-export default FREEurMIND;
+export default HOMOsaPIEN;
