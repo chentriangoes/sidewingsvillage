@@ -1,24 +1,19 @@
 import React from 'react';
 
-import goodaymite from '../videos/goodaymite.mp4'
-
-
 export default function GOODayMITE () {
 
   return (
      <main className='contents-container'>
-     <a href="https://drive.google.com/file/d/1nfMnu2VPNnO-oLzgNUfKAPxxBReyV-vt/view?usp=sharing" target="_blank" rel="noreferrer">
-     Digital movements - access upon request
-                </a>
+     <p>No Choice but China</p>
 
-          <iframe
-            className="contents"
-            src={goodaymite}
-            title="YouTube video player of the day"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerPolicy="strict-origin-when-cross-origin"
-            allowFullScreen
-          ></iframe>
+                <iframe
+        className="contents"
+        src="https://www.youtube.com/embed/oFEE8G28bAI?autoplay=1&si=eR2Q_vMGdsROwLX6"
+        title="YouTube video"
+        frameBorder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowFullScreen
+      ></iframe>
         </main>   
   );
 }
