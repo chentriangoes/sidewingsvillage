@@ -1,57 +1,91 @@
-import React, { useState, useRef } from 'react';
-import { useNavigate } from 'react-router-dom'; // Assuming you're using React Router
-import PUNCHxiFACE from '../videos/punchpooh.mp4';
+import React, { useState, useRef, useEffect, useCallback } from "react";
+import { useNavigate } from "react-router-dom";
 
 export default function GIVExiFIST() {
-  const [playVideo, setPlayVideo] = useState(false); // Track if video should play
-  const videoRef = useRef(null); // Reference to the video element
-  const navigate = useNavigate(); // React Router navigation
+  const [playVideo, setPlayVideo] = useState(false);
+  const videoRef = useRef(null);
+  const navigate = useNavigate();
+
+  const onPunchStateChange = useCallback(
+    (event) => {
+      if (event.data === window.YT.PlayerState.ENDED) {
+        navigate("/BLOWurMIND"); // Navigate when video ends
+      }
+    },
+    [navigate]
+  );
+
+  useEffect(() => {
+    const initializeYouTubePlayer = () => {
+      videoRef.current = new window.YT.Player("youtube-video", {
+        videoId: "EnS5BQPKlOQ", // Your YouTube video ID
+        events: {
+          onStateChange: onPunchStateChange,
+        },
+        playerVars: {
+          autoplay: 1,
+          controls: 1,
+          rel: 0,
+          modestbranding: 1,
+        },
+      });
+    };
+
+    if (playVideo) {
+      if (!window.YT || !window.YT.Player) {
+        // Load the API script dynamically if not already loaded
+        const tag = document.createElement("script");
+        tag.src = "https://www.youtube.com/iframe_api";
+        const firstScriptTag = document.getElementsByTagName("script")[0];
+        firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+
+        window.onYouTubeIframeAPIReady = initializeYouTubePlayer;
+      } else {
+        // If the API is already loaded, initialize the player directly
+        initializeYouTubePlayer();
+      }
+    }
+
+    // Cleanup player when the component unmounts
+    return () => {
+      if (videoRef.current) {
+        videoRef.current.destroy();
+      }
+    };
+  }, [playVideo, onPunchStateChange]);
 
   const handlePlayVideo = () => {
-    setPlayVideo(true); // Trigger video playback mode
-    if (videoRef.current) {
-      videoRef.current.play();
-    }
-  };
-
-  const handleVideoEnd = () => {
-    navigate('/BLOWurMIND'); // Navigate to the target page
+    setPlayVideo(true);
   };
 
   return (
-      <main className={playVideo ? 'video-playing' : ''}>
+    <main className={playVideo ? "video-playing" : ""}>
       {!playVideo && (
         <header className="header">
-      
           <h1 className="heading" id="coloredheading" onClick={handlePlayVideo}>
             PUNCH NOW!
           </h1>
         </header>
       )}
 
-      {/* Fullscreen video */}
       {playVideo && (
-        <video
-          className="fullscreen-video"
-          src={PUNCHxiFACE}
-          ref={videoRef}
-          onEnded={handleVideoEnd}
-          autoPlay
-          playsInline
+        <div
+          id="youtube-video"
           style={{
-            position: 'fixed',
+            position: "absolute",
             top: 0,
             left: 0,
-            width: '100%',
-            height: '100%',
-            objectFit: 'cover',
-            zIndex: 1000, // Ensure it covers all other elements
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
+            zIndex: 1,
+            opacity: "88%",
           }}
-        ></video>
+        ></div>
       )}
 
       {!playVideo && (
-        <div className='contents-container'>
+        <div className="contents-container">
           <div className="ticker-wrap-right-to-left">
             <div className="ticker-right-to-left">
               <span className="item-collection-1">
@@ -87,6 +121,6 @@ export default function GIVExiFIST() {
           </div>
         </div>
       )}
-</main>
+    </main>
   );
 }

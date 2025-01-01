@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import './ROOMofSELF.css';
-import FireWorks from '../videos/fireworks.mp4';
 
 const ROOMofSELF = () => {
   const [isJanuaryFirst, setIsJanuaryFirst] = useState(false); // Tracks if today is January 1st
@@ -33,22 +32,18 @@ const ROOMofSELF = () => {
     <main className="contents-container">
       {/* Video positioned behind the text-container */}
       {isJanuaryFirst && (
-        <video
-          className="fullscreen-video"
-          src={FireWorks}
-          autoPlay
-          loop
-          playsInline
-          style={{
-            position: 'fixed',
-            top: 0,
-            left: 0,
-            width: '100%',
-            height: '100%',
-            objectFit: 'cover',
-            zIndex: 0, // Behind the text-container
-          }}
-        ></video>
+      <iframe
+      id="youtube-video"
+      src="https://www.youtube.com/embed/T_fL7dfc2ds?autoplay=1&si=P0SjFKinLzOSJpMD"
+      title="YouTube video"
+      frameBorder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowFullScreen
+      //width="100%"
+      //height="100%"
+      //object-fit="cover"
+      //border= "none"
+    ></iframe>
       )}
 
       {isJanuaryFirst && (
@@ -74,7 +69,7 @@ const ROOMofSELF = () => {
 
       {!isJanuaryFirst && (
         <div className="countdown-container">
-          <h2>Countdown to New Year of {nextYear}:</h2>
+          <h2>Countdown to New Year of {nextYear}</h2>
           <div className="countdown">
             <span>{timeRemaining.days}d</span>
             <span>{timeRemaining.hours}h</span>
@@ -85,8 +80,8 @@ const ROOMofSELF = () => {
       )}
                 <iframe
           className="contents"
-          src="https://www.youtube.com/embed/Fl7uOVJqE_0?si=uDbdrNPiGdcGBgnn"
-          title="YouTube video"
+          src="https://youtube.com/embed/kG8DCX9PHm8?autoplay=1&si=8mbDfX-EvlXE4JqY"
+          title="YouTube Reel"
           frameBorder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen

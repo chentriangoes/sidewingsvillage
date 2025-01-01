@@ -1,4 +1,4 @@
-body {
+body, html {
   margin: 0;
   font-family: 'ChalkFont', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
@@ -6,6 +6,9 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   background-color: #d9dcd6;
+  width: 100%;
+  height: 100%;
+  overflow: hidden; /* Disable scrolling */
 }
 
 @font-face {
@@ -629,3 +632,29 @@ color: #e1c38b;
   background-color: #f3f3f3;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
+
+/* Video styling */
+#youtube-video {
+  position: absolute; /* Positioning inside the container */
+  top: 0;
+  left: 0;
+  width: 100%; /* Full width of the container */
+  height: 100%; /* Full height of the container */
+  object-fit: cover; /* Ensure video fills the space */
+  border: none; /* Remove iframe border */
+}
+
+/*.youtube-wrapper {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 aspect ratio (9 / 16 = 0.5625 * 100)
+}*/
+
+/*iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+} */
