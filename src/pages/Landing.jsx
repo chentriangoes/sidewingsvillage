@@ -138,10 +138,6 @@ export default function LANDING() {
           </h1>
         </header>
       )}
-
-      {showVideo && (
-        <p className="replacement-paragraph">TREK us BACK</p>
-      )}
       </main>
   );
 }

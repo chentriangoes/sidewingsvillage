@@ -30,9 +30,9 @@ export default function Navbar() {
       <Link to="/JUMPtoNEXT">
         <div className="special-effect-container" id="small-page-logo">
           <div className="special-text-effect" id="colored-special-text-effect">
-            <div className="triangle" id="smaller-triangle">點</div>
-            <div className="square" id="smaller-square">關</div>
-            <div className="circle" id="smaller-circle">陳</div>
+            <div className="triangle" id="smaller-triangle">翼</div>
+            <div className="square" id="smaller-square">側</div>
+            <div className="circle" id="smaller-circle">村</div>
             <div className="words" id="smaller-words">
               <span>L</span>
               <span>E</span>

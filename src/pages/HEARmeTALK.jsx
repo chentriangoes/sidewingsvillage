@@ -1,30 +1,15 @@
 import React from 'react';
 
-// Array of video sources (src URLs)
-const videoUrls = [
-  "https://drive.google.com/file/d/1EylC4srhxblZgpMQZVwa6MMC4gwF-Ew6/view?usp=sharing",
-  "https://drive.google.com/file/d/1hk2ejOv8Z-o2wNT9-ljRuDHO2FTvXC3g/view?usp=sharing",
-  "https://drive.google.com/file/d/1k79rGM7GSXlZv5b-WX5beVFWHUwh28kS/view?usp=sharing",
-  "https://drive.google.com/file/d/1X9YBX_sTgjOmSEWEjWThgN9uQ4NDOX7V/view?usp=sharing",
-  "https://drive.google.com/file/d/13LcXFEVJ9ORJTMMh7OZWWaE9NYYgNzM9/view?usp=sharing",
-];
-
 export default function HEARmeTALK() {
-
-  // Calculate the current day's video index
-  const today = new Date();
-  const videoIndex = today.getDate() % videoUrls.length; // Cycles through videos based on the date
 
   return (
      <main className='contents-container'>
       
-     <a href="https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e2dd8852-2dd2-41db-b645-a7d8c7637c5d/content" target="_blank" rel="noreferrer">
-     😷 empathetic peer educators 😷
-                </a>
+     <p> Empathetic peer educators 😷 </p>
 
           <iframe
             className="contents"
-            src={videoUrls[videoIndex]}
+            src="https://www.youtube.com/embed/4Mt5j7DtxZU?autoply=1&si=TQ2h2TU0kJ3W62ZW"
             title="YouTube video player of the day"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             referrerPolicy="strict-origin-when-cross-origin"
@@ -33,3 +18,4 @@ export default function HEARmeTALK() {
         </main> 
   );
 }
+

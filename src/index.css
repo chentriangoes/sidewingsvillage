@@ -658,3 +658,13 @@ color: #e1c38b;
   height: 100%;
   border: none;
 } */
+
+.punchnow {
+  color: silver;
+  justify-self: center;
+}
+
+.punchnow:hover {
+  cursor: pointer;
+  color: transparent;
+}

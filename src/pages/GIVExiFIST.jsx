@@ -61,8 +61,8 @@ export default function GIVExiFIST() {
   return (
     <main className={playVideo ? "video-playing" : ""}>
       {!playVideo && (
-        <header className="header">
-          <h1 className="heading" id="coloredheading" onClick={handlePlayVideo}>
+        <header className="punchnow">
+          <h1 onClick={handlePlayVideo}>
             PUNCH NOW!
           </h1>
         </header>
