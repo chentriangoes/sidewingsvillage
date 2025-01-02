@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
+import { HashRouter as Router, Route, Routes } from "react-router-dom";
 import MainLayout from "./layouts/MainLayout";
 
 import Landing from "./pages/Landing";
@@ -22,12 +22,12 @@ function App() {
   return (
     <Router>
       <Routes>
-        {/* Landing page for https://chentriangoes.github.io/sidewingsvillage/  */}
-        <Route path="/sidewingsvillage" element={<MainLayout showHeader={false}><Landing /></MainLayout>} />        
-        {/* Landing page for https://chentriangoes.github.io/  */}
+        {/* Landing page for https://chentriangoes.github.io/sidewingsvillage/ */}
+        <Route path="/sidewingsvillage" element={<MainLayout showHeader={false}><Landing /></MainLayout>} />
+        {/* Landing page for https://chentriangoes.github.io/ */}
         <Route path="/" element={<MainLayout showHeader={false}><Landing /></MainLayout>} />
-        
-        {/* Route for STARinASIA.jsx */}
+
+        {/* Route for other pages */}
         <Route path="/GOODayMITE" element={<MainLayout><GOODayMITE /></MainLayout>} />
         <Route path="/EYESonLIFE" element={<MainLayout><EYESonLIFE /></MainLayout>} />
         <Route path="/CODEisLINK" element={<MainLayout><CODEisLINK /></MainLayout>} />

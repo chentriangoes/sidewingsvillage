@@ -63,7 +63,7 @@ export default function GIVExiFIST() {
       {!playVideo && (
         <header className="punchnow">
           <h1 onClick={handlePlayVideo}>
-            PUNCH NOW!
+            KICK in HARD!
           </h1>
         </header>
       )}

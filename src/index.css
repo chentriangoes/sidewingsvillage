@@ -1,3 +1,9 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 body, html {
   margin: 0;
   font-family: 'ChalkFont', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
@@ -17,11 +23,15 @@ body, html {
        url('../public/fonts/VTCAllSkratchedUpOne.ttf') format('truetype'),
        url('../public/fonts/EraserRegular.ttf') format('truetype');
   font-weight: normal;
-  font-style: normal;
 }
 
 /*STARinASIA as HOME and BLOWurMIND Style*/
 /* FREEurMINDSTYLE */
+
+.showvideo {
+  text-align: center;
+  align-self: center;
+}
 
 .page-container {
   display: flex;
@@ -97,7 +107,7 @@ body, html {
 
 .pushtofeel {
  color: transparent;
- justify-self: center;
+ margin-top: 100px;
 }
 
 .pushtofeel:hover {
@@ -168,7 +178,8 @@ body, html {
   overflow: hidden;
   white-space: nowrap;
   position: sticky;
-  height: 1.6rem;
+  height: 3.0rem;
+  margin-bottom: 60px;
 }
 
 .ticker-right-to-left {
@@ -185,7 +196,7 @@ body, html {
 .item {
   display: inline-block;
   padding: 0 1rem;
-  font-size: 1rem;
+  font-size: 2rem;
   color: silver;   
   font-weight: 800;
   font-family: sans-serif;
@@ -218,7 +229,7 @@ body, html {
   margin: 0 auto;
   overflow: hidden;
   white-space: nowrap;
-  height: 1.6rem;
+  height: 3.0rem;
   position: relative;
   bottom: 50px;
 }
@@ -661,7 +672,8 @@ color: #e1c38b;
 
 .punchnow {
   color: silver;
-  justify-self: center;
+  text-align: center;
+  margin-bottom: 169px;
 }
 
 .punchnow:hover {
