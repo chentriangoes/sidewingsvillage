@@ -1,45 +1,20 @@
-import React, { useState, useEffect } from 'react';
-
-import Career from '../downloads/CV_Yi-Tsun.pdf';
-import portraitGif from '../images/portrait-sketch-1.gif';
+import React from 'react';
 
 export default function OPENtoWORK() {
-  const [downloaded, setDownloaded] = useState(false); // Track if the CV has been downloaded
-
-  useEffect(() => {
-    let timer;
-    if (downloaded) {
-      timer = setTimeout(() => setDownloaded(false), 3000); // Hide the message after 3 seconds
-    }
-    return () => clearTimeout(timer); // Cleanup timer on unmount
-  }, [downloaded]);
-
-  // Function to handle the CV download
-  const handleDownload = () => {
-    const link = document.createElement('a');
-    link.href = Career;
-    link.download = 'CV_Yi-Tsun.pdf';
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-
-    setDownloaded(true); // Set download state to true once the CV is downloaded
-  };
 
   return (     
       <main className="contents-container">
-              <p>
-              Dr CHEN's independent work experience
-                </p>
-                {downloaded && <p className="thankyou">Thank you and have fun!</p>}
-        <img
-          className="contents"
-          id="contents-gif"
-          src={portraitGif}
-          alt="Download CV"
-          onClick={handleDownload} // Trigger the download only when the GIF is clicked
-          role="button" // Accessibility for the GIF
-        />
+              <a href="https://drive.google.com/file/d/1a3u0JgiLUqo2FwZgv24OMvkegkx0m172/view?usp=sharing"> 履歷 Dr CHEN's CV (請登入估狗帳號 Google access required)</a>
+
+              <iframe
+            className="contents"
+            src="https://www.youtube.com/embed/RbEflh-R1G4?autoplay=1&si=F_GuenFyNhmQa_xp"
+            title="YouTube video player of the day"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          ></iframe>
       </main>
   );
 }
+
