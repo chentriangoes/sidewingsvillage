@@ -1,29 +1,29 @@
 {
   "files": {
-    "main.css": "/yitsun_chen/static/css/main.613f227b.css",
-    "main.js": "/yitsun_chen/static/js/main.16fab999.js",
-    "static/js/453.e56c0721.chunk.js": "/yitsun_chen/static/js/453.e56c0721.chunk.js",
-    "static/media/mainbackground.gif": "/yitsun_chen/static/media/mainbackground.a2bde675be10d34f755e.gif",
-    "static/media/CODEisLINK02.jpeg": "/yitsun_chen/static/media/CODEisLINK02.1bb178d2a91f81d2f16b.jpeg",
-    "static/media/CODEisLINK03.JPG": "/yitsun_chen/static/media/CODEisLINK03.cc21ef81d78b38586d4b.JPG",
-    "static/media/VTCAllSkratchedUpOne.ttf": "/yitsun_chen/static/media/VTCAllSkratchedUpOne.3cb2fc9118acdd5b7b89.ttf",
-    "static/media/CODEisLINK04.jpg": "/yitsun_chen/static/media/CODEisLINK04.b3fc55b89f710b8ba2b9.jpg",
-    "static/media/CODEisLINK05.jpg": "/yitsun_chen/static/media/CODEisLINK05.c39408e83f0da81275ca.jpg",
-    "static/media/CODEisLINK06.jpg": "/yitsun_chen/static/media/CODEisLINK06.147d2fd74685e1478460.jpg",
-    "static/media/CODEisLINK01.jpeg": "/yitsun_chen/static/media/CODEisLINK01.efac6ef3adf7b98c1940.jpeg",
-    "static/media/EraserRegular.ttf": "/yitsun_chen/static/media/EraserRegular.3f8aecef660ae811b2bc.ttf",
-    "static/media/SqueakyChalkSound.ttf": "/yitsun_chen/static/media/SqueakyChalkSound.e54559e91cf03edda54f.ttf",
-    "static/media/archivo-black-latin-400-normal.woff2": "/yitsun_chen/static/media/archivo-black-latin-400-normal.fc847a1f8d3d31390e0a.woff2",
-    "static/media/archivo-black-latin-ext-400-normal.woff2": "/yitsun_chen/static/media/archivo-black-latin-ext-400-normal.217614512cd6705b337c.woff2",
-    "static/media/archivo-black-latin-400-normal.woff": "/yitsun_chen/static/media/archivo-black-latin-400-normal.58a301a65404a4d6d932.woff",
-    "static/media/archivo-black-latin-ext-400-normal.woff": "/yitsun_chen/static/media/archivo-black-latin-ext-400-normal.5ab5ba92ce4560043a3b.woff",
-    "index.html": "/yitsun_chen/index.html",
-    "main.613f227b.css.map": "/yitsun_chen/static/css/main.613f227b.css.map",
-    "main.16fab999.js.map": "/yitsun_chen/static/js/main.16fab999.js.map",
-    "453.e56c0721.chunk.js.map": "/yitsun_chen/static/js/453.e56c0721.chunk.js.map"
+    "main.css": "/sidewingsvillage/static/css/main.982c2fcb.css",
+    "main.js": "/sidewingsvillage/static/js/main.42218baa.js",
+    "static/js/453.19193f99.chunk.js": "/sidewingsvillage/static/js/453.19193f99.chunk.js",
+    "static/media/mainbackground.gif": "/sidewingsvillage/static/media/mainbackground.a2bde675be10d34f755e.gif",
+    "static/media/CODEisLINK02.jpeg": "/sidewingsvillage/static/media/CODEisLINK02.1bb178d2a91f81d2f16b.jpeg",
+    "static/media/CODEisLINK03.JPG": "/sidewingsvillage/static/media/CODEisLINK03.cc21ef81d78b38586d4b.JPG",
+    "static/media/VTCAllSkratchedUpOne.ttf": "/sidewingsvillage/static/media/VTCAllSkratchedUpOne.3cb2fc9118acdd5b7b89.ttf",
+    "static/media/CODEisLINK04.jpg": "/sidewingsvillage/static/media/CODEisLINK04.b3fc55b89f710b8ba2b9.jpg",
+    "static/media/CODEisLINK05.jpg": "/sidewingsvillage/static/media/CODEisLINK05.c39408e83f0da81275ca.jpg",
+    "static/media/CODEisLINK06.jpg": "/sidewingsvillage/static/media/CODEisLINK06.147d2fd74685e1478460.jpg",
+    "static/media/CODEisLINK01.jpeg": "/sidewingsvillage/static/media/CODEisLINK01.efac6ef3adf7b98c1940.jpeg",
+    "static/media/EraserRegular.ttf": "/sidewingsvillage/static/media/EraserRegular.3f8aecef660ae811b2bc.ttf",
+    "static/media/SqueakyChalkSound.ttf": "/sidewingsvillage/static/media/SqueakyChalkSound.e54559e91cf03edda54f.ttf",
+    "static/media/archivo-black-latin-400-normal.woff2": "/sidewingsvillage/static/media/archivo-black-latin-400-normal.fc847a1f8d3d31390e0a.woff2",
+    "static/media/archivo-black-latin-ext-400-normal.woff2": "/sidewingsvillage/static/media/archivo-black-latin-ext-400-normal.217614512cd6705b337c.woff2",
+    "static/media/archivo-black-latin-400-normal.woff": "/sidewingsvillage/static/media/archivo-black-latin-400-normal.58a301a65404a4d6d932.woff",
+    "static/media/archivo-black-latin-ext-400-normal.woff": "/sidewingsvillage/static/media/archivo-black-latin-ext-400-normal.5ab5ba92ce4560043a3b.woff",
+    "index.html": "/sidewingsvillage/index.html",
+    "main.982c2fcb.css.map": "/sidewingsvillage/static/css/main.982c2fcb.css.map",
+    "main.42218baa.js.map": "/sidewingsvillage/static/js/main.42218baa.js.map",
+    "453.19193f99.chunk.js.map": "/sidewingsvillage/static/js/453.19193f99.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.613f227b.css",
-    "static/js/main.16fab999.js"
+    "static/css/main.982c2fcb.css",
+    "static/js/main.42218baa.js"
   ]
 }
