@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/yitsun_chen/static/css/main.613f227b.css",
-    "main.js": "/yitsun_chen/static/js/main.044a6507.js",
+    "main.js": "/yitsun_chen/static/js/main.16fab999.js",
     "static/js/453.e56c0721.chunk.js": "/yitsun_chen/static/js/453.e56c0721.chunk.js",
     "static/media/mainbackground.gif": "/yitsun_chen/static/media/mainbackground.a2bde675be10d34f755e.gif",
     "static/media/CODEisLINK02.jpeg": "/yitsun_chen/static/media/CODEisLINK02.1bb178d2a91f81d2f16b.jpeg",
@@ -19,11 +19,11 @@
     "static/media/archivo-black-latin-ext-400-normal.woff": "/yitsun_chen/static/media/archivo-black-latin-ext-400-normal.5ab5ba92ce4560043a3b.woff",
     "index.html": "/yitsun_chen/index.html",
     "main.613f227b.css.map": "/yitsun_chen/static/css/main.613f227b.css.map",
-    "main.044a6507.js.map": "/yitsun_chen/static/js/main.044a6507.js.map",
+    "main.16fab999.js.map": "/yitsun_chen/static/js/main.16fab999.js.map",
     "453.e56c0721.chunk.js.map": "/yitsun_chen/static/js/453.e56c0721.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.613f227b.css",
-    "static/js/main.044a6507.js"
+    "static/js/main.16fab999.js"
   ]
 }
