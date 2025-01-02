@@ -112,9 +112,9 @@ export default function LANDING() {
               }}
             >
               <div className="special-text-effect">
-                <div className="triangle">點</div>
-                <div className="square">關</div>
-                <div className="circle">陳</div>
+                <div className="triangle">翼</div>
+                <div className="square">側</div>
+                <div className="circle">村</div>
                 <div className="words">
                   <span>L</span>
                   <span>E</span>
