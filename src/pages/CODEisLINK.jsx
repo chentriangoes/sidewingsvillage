@@ -3,10 +3,10 @@ import React, { useState, useEffect, useMemo } from 'react';
 // Import images
 import CODEisLINK01 from '../images/CODEisLINK01.jpeg';
 import CODEisLINK02 from '../images/CODEisLINK02.jpeg';
-import CODEisLINK03 from '../images/CODEisLINK03.JPG';
+import CODEisLINK03 from '../images/CODEisLINK03.jpg';
 import CODEisLINK04 from '../images/CODEisLINK04.jpg';
-import CODEisLINK05 from '../images/CODEisLINK05.jpg';
-import CODEisLINK06 from '../images/CODEisLINK06.jpg';
+import CODEisLINK05 from '../images/CODEisLINK05.jpeg';
+import CODEisLINK06 from '../images/CODEisLINK06.png';
 
 // CODEisLINK Component
 export default function CODEisLINK() {
@@ -43,14 +43,14 @@ export default function CODEisLINK() {
       {
         id: 5,
         title: 'Text Editor',
-        image: CODEisLINK06,
+        image: CODEisLINK02,
         link: 'https://lit-cliffs-86624.herokuapp.com/',
         code: 'https://github.com/chentriangoes/textEditor',
       },
       {
         id: 6,
         title: 'Cocktail Diversifier',
-        image: CODEisLINK02,
+        image: CODEisLINK06,
         link: 'https://chentriangoes.github.io/Cocktail_Diversifier/index.html',
         code: 'https://github.com/chentriangoes/Cocktail_Diversifier',
       },
